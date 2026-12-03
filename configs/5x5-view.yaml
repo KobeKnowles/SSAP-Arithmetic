@@ -1,0 +1,7 @@
+# The 5x5 view: the main configuration, seeing 5x5 cells around the hand, at its own
+# searched rate.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: 5x5 view
+factors: {protocol: D0, utterances: U1, view: 5x5, latents: "16", batches: windows}
+learning_rate: 1.0e-4

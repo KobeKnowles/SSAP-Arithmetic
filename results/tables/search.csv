@@ -1,0 +1,10 @@
+Configuration,Search runs,Selected rate,GPU-h,Rates searched,Rate beyond the range,Widths searched,Blocks searched,Selected width,Selected blocks
+Main,36,3e-4,105.44906922789446,"1e-4, 3e-4, 1e-3",,"128, 256","1, 2, 4",128,1
+Staged curriculum,6,3e-4,5.039763216024423,"1e-4, 3e-4, 1e-3",,,,128,1
+No utterances,6,3e-4,9.19433687346095,"1e-4, 3e-4, 1e-3",,,,128,1
+5×5 view,8,1e-4,24.912183165595764,"1e-4, 3e-4, 1e-3",3e-5,,,128,1
+13×13 view,6,3e-4,18.87510643016803,"1e-4, 3e-4, 1e-3",,,,128,1
+64 latents,6,3e-4,18.4038090439199,"1e-4, 3e-4, 1e-3",,,,128,1
+Burn-in,6,3e-4,20.959211408579705,"1e-4, 3e-4, 1e-3",,,,128,1
+Whole episodes,6,3e-4,25.804736558550207,"1e-4, 3e-4, 1e-3",,,,128,1
+Total,80,,228.63821592419347,,,,,,

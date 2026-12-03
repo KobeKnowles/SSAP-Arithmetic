@@ -1,0 +1,7 @@
+Interpretation,Measure,Value,Rival explanation
+Solves unseen problems,Holds against 0.99 on,"addition, subtraction, multiplication",Recall of training problems
+Solves unseen problems,"In-range accuracy, division",0.85,Recall of training problems
+Accuracy holds on longer problems,"Scope, every operation",5,Rules tied to the digit positions seen in training
+Accuracy holds on longer problems,Every prediction borne out,yes,A competence limited to the body movement that the demonstrations contain
+Accuracy holds on each structural family,Families that hold,7 of 10,A step of the written calculation is skipped
+Written work follows the taught procedure,Least teacher agreement,0.9836603261608075,Correct answers come from different written work

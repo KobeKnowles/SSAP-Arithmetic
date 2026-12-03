@@ -1,0 +1,326 @@
+# The paper's figures, drawn by `ssap-arithmetic analyse` from the per-run records, the curves
+# and the problems file: for each, figures/<name>.json (every number it shows), .pdf and .png
+# in the analysis file's results folder. src/ssap_arithmetic/evidence/figures.py says what each
+# setting does. Settings, never code: change, add or drop them freely.
+#
+# A difference is the main configuration less the variation, a ratio main over variation; the
+# accuracy-against-length figures show held-out problems only, so their lines start at L = 2;
+# the U0 row adds steps in total and on workspace actions; training cost on workspace actions is
+# the supervised steps that aren't NoOps (U0's are all its supervised steps).
+
+delta: 0.05     # the paper's δ: the floor, and "equal or higher accuracy"
+main: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+
+# Every text the figures show, by the name the settings or the data give: the paper's table
+# spellings, so a figure and a table never name one thing two ways. Math is matplotlib's
+# mathtext.
+labels:
+  # The configurations, and the batches' levels (the cost figure's legend). D1 and U0 by the
+  # paper's names.
+  main: Main
+  D1: Staged curriculum
+  U0: No utterances
+  5x5 view: $5\times5$ view
+  13x13 view: $13\times13$ view
+  64 latents: 64 latents
+  burn-in: Burn-in
+  whole episodes: Whole episodes
+  windows: Windows
+  episodes: Whole episodes
+  # The operations and the collections
+  addition: Addition
+  subtraction: Subtraction
+  multiplication: Multiplication
+  division: Division
+  in-range: In-range
+  longer-length: Longer-length
+  holdout: Holdout              # the first holdout, in `families` once it is tested
+  # The rounds, as the redesign's figures of both rounds name them
+  redesign: Redesign
+  baseline: Baseline
+  # The comparison figure's panels and the U0 row's extra measures
+  in-range accuracy: In-range accuracy
+  longer-length accuracy: Longer-length accuracy
+  processed steps: Processed steps
+  efficiency: Efficiency
+  teacher agreement: Teacher agreement
+  workspace steps (supervised): Workspace steps (supervised)
+  steps: Steps
+  workspace steps: Workspace steps
+  # The accuracy-against-length figure's failures
+  no submission: No submission
+  malformed: Malformed
+  incorrect: Incorrect
+  # The structural families (the paper's names)
+  isolated-carry: Isolated carry
+  full-length-carry: Full-length carry
+  borrowing-without-crossing-zero: Borrowing without crossing zero
+  borrowing-through-zero: Borrowing through zero
+  partial-product-carry: "Partial-product\ncarry"
+  running-total-carry: "Running-total\ncarry"
+  zero-quotient: Zero quotient
+  internal-quotient-zero: "Internal quotient\nzero"
+  trailing-quotient-zero: "Trailing quotient\nzero"
+  positive-quotient-zero-remainder: "Positive quotient,\nzero remainder"
+  # The drawing's fixed texts
+  L: $L$
+  difference: main − variation       # U+2212, a minus sign
+  ratio: main / variation
+  failures: share failed
+  mean: Mean
+  run: One run
+  shade: formation range
+  accuracy: accuracy
+  training problems: training problems
+  # The learning curves' stages: D1's earlier stages, and the solid line's key, named by its
+  # validation test
+  L2: $L=2$ stage
+  L3: $L=3$ stage
+  L4: $L=4$ stage
+  validation: full collection
+  # The agreement figure's blocks
+  solved: Solved problems
+  unsolved: Unsolved problems
+  # The axes' labels the figures below name
+  exact-answer accuracy: exact-answer accuracy
+  validation accuracy: validation accuracy
+  training problems (thousands): training problems (thousands)
+  steps against the teacher's: steps against the teacher's, $T^{\mathrm{exec}}/T^{\mathrm{teach}}$
+  processed steps (millions): processed steps (millions)
+  in-range accuracy axis: in-range accuracy
+  longer-length accuracy axis: longer-length accuracy
+  teacher agreement axis: teacher agreement
+
+figures:
+  # The comparisons: the seven variations against the main configuration, over seed pairs.
+  variations:
+    kind: forest
+    marker: operation
+    where: {operation: [multiplication, division]}
+    rows:
+      D1: {factor: protocol, level: D1}
+      U0: {factor: utterances, level: U0}
+      5x5 view: {factor: view, level: 5x5}
+      13x13 view: {factor: view, level: 13x13}
+      64 latents: {factor: latents, level: "64"}
+      burn-in: {factor: batches, level: burn-in}
+      whole episodes: {factor: batches, level: episodes}
+    panels:
+      # +-0.5, so no interval of the redesign's forest is cut (its ends reach +-0.49), the same
+      # here as in the redesign's copy; teacher agreement symmetric at +-0.35.
+      in-range accuracy: {field: in_range_accuracy, method: difference,
+                               limits: [-0.5, 0.5]}
+      longer-length accuracy: {field: longer_length_accuracy, method: difference,
+                               limits: [-0.5, 0.5]}
+      processed steps: {field: trained_steps_total, method: ratio}
+      efficiency: {problems: efficiency, method: ratio}     # the agent's steps over the teacher's
+      teacher agreement: {problems: agreement, method: difference,
+                          limits: [-0.35, 0.35]}
+    # Each variation's primary measure is accuracy: longer-length, read on in-range where both
+    # configurations' mean longer-length accuracies lie below δ.
+    primary: {panel: longer-length accuracy, at_floor: in-range accuracy}
+    # Efficiency, steps and teacher agreement are over the uniform-sample problems both agents
+    # of a pair solve. A pair counts only if they share at least 20, and the measures are read
+    # on the in-range set where fewer than two pairs share 20 longer-length problems, and where
+    # the comparison is at floor. Each pair's shared count is in the figure's data.
+    both_solve: {final: longer-length, fallback: in-range, group: uniform, at_least: 20}
+    # Drawn: the four panels below, without the U0 row's extra measures, which a table gives;
+    # the efficiency panel and the extra measures stay declared, since the report reads them
+    # from this figure's data (the U0 share).
+    drawn:
+      panels: [in-range accuracy, longer-length accuracy, processed steps, teacher agreement]
+      extra: false
+    size: [6.05, 4.2]
+    extra:
+      U0:
+        processed steps:
+          workspace steps (supervised): {field: workspace_steps_total, method: ratio}
+        efficiency:
+          steps: {problems: steps, method: ratio}
+          workspace steps: {problems: workspace_steps, method: ratio}
+
+  # Accuracy against L, the main configuration, one thin line per run.
+  results-length:
+    kind: lengths
+    panels: operation
+    regions:
+      in-range: {field: in_range_accuracy_by_lengths}
+      longer-length: {field: longer_length_accuracy_by_lengths}
+      holdout: {field: holdout_accuracy_by_lengths}       # there once the holdout test has run
+    bounds: [0, 1]
+    shade: [1, 5]             # the formation range
+    # From L = 2, the first held-out length, to 12, the first holdout's longest.
+    x: [2, 12]
+    layout: grid
+    size: [6.05, 5.0]
+    # No divisor-length lines: a table gives division by divisor length.
+    failures:
+      no submission:
+        in-range: in_range_reached_step_limit_by_lengths
+        longer-length: longer_length_reached_step_limit_by_lengths
+        holdout: holdout_reached_step_limit_by_lengths
+      malformed:
+        in-range: in_range_malformed_by_lengths
+        longer-length: longer_length_malformed_by_lengths
+        holdout: holdout_malformed_by_lengths
+    y_label: exact-answer accuracy
+
+  # Learning curves, with each stage's end marked: a panel per configuration and operation.
+  # D1's solid curve is its last stage's, the whole validation set; each earlier stage is drawn
+  # too, on the validation its unit selects on in configs/shared/curricula.yaml, within that
+  # stage alone, in its own hue and line style. The stored parameters' curves need stored.json,
+  # which `records` writes once `test-stored-checkpoints` has run.
+  learning-curves:
+    kind: curves
+    y: validation.exact_equal
+    panels: operation
+    configurations: &configurations
+      main: {}
+      D1: {protocol: D1}
+      U0: {utterances: U0}
+      5x5 view: {view: 5x5}
+      13x13 view: {view: 13x13}
+      64 latents: {latents: "64"}
+      burn-in: {batches: burn-in}
+      whole episodes: {batches: episodes}
+    marks: stages
+    stage_curves:          # each earlier stage's own validation, by stage
+      L2: validation-L2
+      L3: validation-L3
+      L4: validation-L4
+    y_label: validation accuracy
+    # D1 on two lines here only; its rows are too close for "Staged curriculum" on one, and
+    # the heatmap's for it on two.
+    labels: {D1: "Staged\ncurriculum"}
+    # main's four operations on two rows of two, then a row per variation
+    columns: 2
+    x_range: [0, 200000]
+    x_unit: 1000
+    x_label: training problems (thousands)
+    size: [6.05, 7.7]     # any taller, with its caption, overruns the page
+  # The stored parameters' accuracy on each collection, one image of two rows (each row's y
+  # label is its part's label).
+  stored:
+    kind: combined
+    arrange: rows
+    size: [6.05, 3.6]
+    parts:
+      in-range accuracy: &stored
+        kind: curves
+        y: in-range.exact_equal
+        y_label: in-range accuracy axis        # its row's label, in lower case
+        stored: true
+        panels: operation
+        where: {protocol: [D0], utterances: [U1], view: [9x9], latents: ["16"], batches: [windows]}
+        x_range: [0, 200000]
+        y_range: [0, 1]
+        x_unit: 1000
+        x_label: training problems (thousands)
+      longer-length accuracy:
+        <<: *stored
+        y: longer-length.exact_equal
+        y_label: longer-length accuracy axis
+
+  # Accuracy against L by variation: small multiples, a row per variation with main in grey in
+  # every panel.
+  length-by-variation: &by_variation
+    kind: lengths
+    panels: operation
+    where: {operation: [multiplication, division]}
+    series: configuration
+    configurations: *configurations
+    regions:
+      in-range: {field: in_range_accuracy_by_lengths}
+      longer-length: {field: longer_length_accuracy_by_lengths}
+      holdout: {field: holdout_accuracy_by_lengths}
+    bounds: [0, 1]
+    shade: [1, 5]
+    x: [2, 12]                # to 12: the first holdout's lengths too
+    x_ticks: [2, 4, 6, 8, 10, 12]     # every L labelled would run together
+    reference: main
+    y_label: exact-answer accuracy
+    size: [6.05, 7.5]
+  # Agreement and efficiency by L are means over their problems, not over length pairs: each
+  # pair weighs by the problems its value is over. The agreement on solved (correct) and
+  # unsolved (incorrect) problems, one image of two blocks side by side.
+  agreement-by-variation:
+    kind: combined
+    arrange: columns
+    size: [6.05, 7.5]
+    widths: [1.18, 1]   # the second block has no row labels: equal panels
+    parts:
+      solved:
+        <<: *by_variation
+        regions:
+          in-range: {field: in_range_agreement_if_correct_by_lengths,
+                          counts: in_range_agreement_if_correct_count_by_lengths}
+          longer-length: {field: longer_length_agreement_if_correct_by_lengths,
+                          counts: longer_length_agreement_if_correct_count_by_lengths}
+        x: [2, 8]             # to 8: the per-run records have no field for the holdout's agreement
+        y_label: teacher agreement axis
+      unsolved:
+        <<: *by_variation
+        regions:
+          in-range: {field: in_range_agreement_if_incorrect_by_lengths,
+                          counts: in_range_agreement_if_incorrect_count_by_lengths}
+          longer-length: {field: longer_length_agreement_if_incorrect_by_lengths,
+                          counts: longer_length_agreement_if_incorrect_count_by_lengths}
+        x: [2, 8]
+        y_label: teacher agreement axis
+  # Drawn but not in the paper: efficiency by L, a row per variation against main, to L = 8
+  # (efficiency is only on the test sets, not the holdouts).
+  efficiency-by-variation:
+    <<: *by_variation
+    x: [2, 8]
+    x_ticks: null               # each L labelled: seven fit
+    regions:
+      in-range: {field: in_range_efficiency_by_lengths,
+                      counts: in_range_efficiency_count_by_lengths}
+      longer-length: {field: longer_length_efficiency_by_lengths,
+                      counts: longer_length_efficiency_count_by_lengths}
+    bounds: null                # a ratio of steps, not a rate
+    y_label: steps against the teacher's
+  families:
+    kind: families
+    panels: operation
+    finals: {in-range: in-range, longer-length: longer-length, holdout: holdout-1}
+    size: [6.05, 8.0]           # the panels in one column
+  # A heatmap of each family's difference from its uniform-sample reference, a row per
+  # configuration.
+  families-by-variation:
+    kind: families
+    panels: operation
+    where: {operation: [multiplication, division]}
+    finals: {in-range: in-range, longer-length: longer-length}
+    configurations: *configurations
+    show: heatmap
+    size: [6.05, 2.6]
+
+  # Cost against attainment, a point per run.
+  cost-against-accuracy:
+    kind: scatter
+    x: trained_steps_total
+    y: longer_length_accuracy
+    colour: batches
+    panels: operation
+    where: {operation: [multiplication, division]}
+    log_x: true
+    x_unit: 1000000                                         # in millions
+    x_ticks: [30000000, 50000000, 100000000, 200000000]
+    x_label: processed steps (millions)
+    y_label: longer-length accuracy axis
+    size: [6.05, 2.6]
+
+  # Each counted run's accuracy as a strip plot, a row per configuration and operation, against
+  # the 0.99 threshold.
+  reliability:
+    kind: strip
+    fields:
+      in-range accuracy: in_range_accuracy
+      longer-length accuracy: longer_length_accuracy
+    rows: operation
+    configurations: *configurations
+    reference: 0.99     # rules.yaml's `reaching`
+    x_label: exact-answer accuracy
+    x_range: [-0.02, 1.02]
+    size: [6.05, 4.0]

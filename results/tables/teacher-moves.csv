@@ -1,0 +1,25 @@
+Operation,L,Row width,5×5 Walk,5×5 Later,9×9 Walk,9×9 Later,13×13 Walk,13×13 Later
+Addition,1,3,0,0,0,0,0,0
+Addition,2,4,1,0,0,0,0,0
+Addition,3,5,2,0,0,0,0,0
+Addition,4,6,3,1,1,0,0,0
+Addition,5,7,4,2,2,0,0,0
+Addition,6,8,5,3,3,0,1,0
+Addition,7,9,6,4,4,0,2,0
+Addition,8,10,7,5,5,1,3,0
+Addition,9,11,8,6,6,2,4,0
+Addition,10,12,9,7,7,3,5,0
+Addition,11,13,10,8,8,4,6,0
+Addition,12,14,11,9,9,5,7,1
+Subtraction,1,3,0,0,0,0,0,0
+Subtraction,2,4,1,0,0,0,0,0
+Subtraction,3,5,2,0,0,0,0,0
+Subtraction,4,6,3,1,1,0,0,0
+Subtraction,5,7,4,2,2,0,0,0
+Subtraction,6,8,5,3,3,0,1,0
+Subtraction,7,9,6,4,4,0,2,0
+Subtraction,8,10,7,5,5,1,3,0
+Subtraction,9,11,8,6,6,2,4,0
+Subtraction,10,12,9,7,7,3,5,0
+Subtraction,11,13,10,8,8,4,6,0
+Subtraction,12,14,11,9,9,5,7,1

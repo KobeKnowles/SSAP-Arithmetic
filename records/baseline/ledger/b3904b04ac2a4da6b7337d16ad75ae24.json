@@ -1,0 +1,37 @@
+{
+ "id": "b3904b04ac2a4da6b7337d16ad75ae24",
+ "configuration": {
+  "operation": "addition",
+  "protocol": "D0",
+  "utterances": "U1",
+  "view": "9x9",
+  "latents": "16",
+  "batches": "windows"
+ },
+ "run": 6,
+ "wave": 1,
+ "seed": 106,
+ "sub_seeds": {
+  "initialisation": 1887674502,
+  "training_stream": 2138679071,
+  "window_offsets": 609884736,
+  "batch_order": 4226895366
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-22T04:24:47.453810+00:00",
+ "status": "completed",
+ "interruptions": [],
+ "ended": "2026-11-22T04:37:22.542400+00:00",
+ "stage": "all",
+ "outcome": "mastery",
+ "checkpoint": "best/best-all/132",
+ "phase": null,
+ "resources": {
+  "device": "NVIDIA GB10",
+  "wall_clock_seconds": 751.4064235870028,
+  "peak_memory_bytes": 14510395392
+ },
+ "invalidation": null
+}

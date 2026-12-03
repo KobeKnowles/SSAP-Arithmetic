@@ -1,0 +1,42 @@
+{
+ "id": "0ed77607e865461fad3c32069ecd2d21",
+ "configuration": {
+  "operation": "addition",
+  "protocol": "D0",
+  "utterances": "U1",
+  "view": "5x5",
+  "latents": "16",
+  "batches": "windows"
+ },
+ "run": 8,
+ "wave": 1,
+ "seed": 108,
+ "sub_seeds": {
+  "initialisation": 2961192213,
+  "training_stream": 335353542,
+  "window_offsets": 1601780806,
+  "batch_order": 3178927327
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-30T08:30:40.998942+00:00",
+ "status": "completed",
+ "interruptions": [
+  {
+   "at": "2026-11-30T09:15:09.434786+00:00",
+   "reason": "resumed: its launch stopped before the run ended"
+  }
+ ],
+ "ended": "2026-11-30T09:26:44.794504+00:00",
+ "stage": "all",
+ "outcome": "mastery",
+ "checkpoint": "best/best-all/89",
+ "phase": null,
+ "resources": {
+  "device": "Quadro RTX 8000",
+  "wall_clock_seconds": 686.135246516671,
+  "peak_memory_bytes": 7319203328
+ },
+ "invalidation": null
+}

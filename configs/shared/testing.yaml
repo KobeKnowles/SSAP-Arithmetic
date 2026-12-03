@@ -1,0 +1,104 @@
+# The paper's test settings: one workspace assessment per test collection, keyed by its name, so
+# a test never pools the in-range set with the longer-length set. Each entry is a full
+# WorkspaceAssessmentSettings (src/ssap_arithmetic/evaluate/assessment.py); longer-length is
+# in-range's with its own collection (a YAML merge). The workspace itself comes from the
+# condition the collections are loaded for. The validation settings are in validation.yaml, and
+# the holdouts' in holdout.yaml.
+#
+# - The agent's steps count the Submit: the measurements are steps and steps_if_correct, so a
+#   perfect imitation takes as many steps as the teacher.
+# - A length pair with no value is left out of an equal weight and reported (as None among the
+#   groups): SSAPling's `weighting: equal`.
+# - Primary and pooled values cover the uniform sample (`where: {group: uniform}`); a family's
+#   rate covers its targeted problems (`where: {group: targeted}`, by `family`), not every
+#   problem with the label.
+#
+# The step limit is 1.5 times the teacher's steps; no aggregation excludes truncated attempts,
+# so a problem that reaches the step limit counts 0.
+
+in-range: &assessment
+  collections: [in-range]
+  measurements: [exact, submitted, malformed, truncated, non_canonical, steps, steps_noop,
+                 agreement, steps_if_correct, steps_noop_if_correct, agreement_if_correct,
+                 agreement_if_incorrect, efficiency_if_correct, t_teach]
+  step_limit: {times_teacher_steps: 1.5}
+  lanes: 32
+  aggregations:
+    # Accuracy: exact_equal is the primary accuracy, equal weight over uniform-sample length
+    # pairs.
+    exact_equal: {measurement: exact, aggregator: mean, where: {group: uniform}, group_by: lengths,
+                  weighting: equal}
+    exact_pooled: {measurement: exact, aggregator: mean, where: {group: uniform}}
+    exact_by_family: {measurement: exact, aggregator: mean, where: {group: targeted},
+                      group_by: family}
+    exact_by_divisor_length: {measurement: exact, aggregator: mean, where: {group: uniform},
+                              group_by: divisor_length}
+    exact_by_group: {measurement: exact, aggregator: mean, group_by: group}
+    exact_by_equal_lengths: {measurement: exact, aggregator: mean, group_by: equal_lengths}
+
+    # Agreement, aggregated as accuracy is, for correct and incorrect problems apart.
+    agreement_if_correct_equal: {measurement: agreement_if_correct, aggregator: mean,
+                                 where: {group: uniform}, group_by: lengths, weighting: equal}
+    agreement_if_correct_pooled: {measurement: agreement_if_correct, aggregator: mean,
+                                  where: {group: uniform}}
+    agreement_if_correct_by_family: {measurement: agreement_if_correct, aggregator: mean,
+                                     where: {group: targeted}, group_by: family}
+    agreement_if_correct_by_divisor_length: {measurement: agreement_if_correct, aggregator: mean,
+                                             where: {group: uniform}, group_by: divisor_length}
+    agreement_if_correct_by_group: {measurement: agreement_if_correct, aggregator: mean,
+                                    group_by: group}
+    agreement_if_correct_by_equal_lengths: {measurement: agreement_if_correct, aggregator: mean,
+                                            group_by: equal_lengths}
+    agreement_if_incorrect_equal: {measurement: agreement_if_incorrect, aggregator: mean,
+                                   where: {group: uniform}, group_by: lengths, weighting: equal}
+    agreement_if_incorrect_pooled: {measurement: agreement_if_incorrect, aggregator: mean,
+                                    where: {group: uniform}}
+    agreement_if_incorrect_by_family: {measurement: agreement_if_incorrect, aggregator: mean,
+                                       where: {group: targeted}, group_by: family}
+    agreement_if_incorrect_by_divisor_length: {measurement: agreement_if_incorrect,
+                                               aggregator: mean, where: {group: uniform},
+                                               group_by: divisor_length}
+    agreement_if_incorrect_by_group: {measurement: agreement_if_incorrect, aggregator: mean,
+                                      group_by: group}
+    agreement_if_incorrect_by_equal_lengths: {measurement: agreement_if_incorrect,
+                                              aggregator: mean, group_by: equal_lengths}
+
+    # Reaching the step limit (`truncated`) and malformed, by any descriptor, as accuracy is.
+    truncated_equal: {measurement: truncated, aggregator: mean, where: {group: uniform},
+                      group_by: lengths, weighting: equal}
+    truncated_pooled: {measurement: truncated, aggregator: mean, where: {group: uniform}}
+    truncated_by_family: {measurement: truncated, aggregator: mean, where: {group: targeted},
+                          group_by: family}
+    truncated_by_divisor_length: {measurement: truncated, aggregator: mean, where: {group: uniform},
+                                  group_by: divisor_length}
+    truncated_by_group: {measurement: truncated, aggregator: mean, group_by: group}
+    truncated_by_equal_lengths: {measurement: truncated, aggregator: mean, group_by: equal_lengths}
+    malformed_equal: {measurement: malformed, aggregator: mean, where: {group: uniform},
+                      group_by: lengths, weighting: equal}
+    malformed_pooled: {measurement: malformed, aggregator: mean, where: {group: uniform}}
+    malformed_by_family: {measurement: malformed, aggregator: mean, where: {group: targeted},
+                          group_by: family}
+    malformed_by_divisor_length: {measurement: malformed, aggregator: mean, where: {group: uniform},
+                                  group_by: divisor_length}
+    malformed_by_group: {measurement: malformed, aggregator: mean, group_by: group}
+    malformed_by_equal_lengths: {measurement: malformed, aggregator: mean, group_by: equal_lengths}
+
+    # The agent's steps on correct problems and their NoOp part, per length pair and pooled over
+    # uniform-sample problems (the Submit counted).
+    steps_if_correct_by_lengths: {measurement: steps_if_correct, aggregator: mean,
+                                  where: {group: uniform}, group_by: lengths}
+    steps_noop_if_correct_by_lengths: {measurement: steps_noop_if_correct, aggregator: mean,
+                                       where: {group: uniform}, group_by: lengths}
+    # Efficiency: the mean ratio of the agent's steps to the teacher's over correct problems, as
+    # the steps above.
+    efficiency_if_correct_by_lengths: {measurement: efficiency_if_correct, aggregator: mean,
+                                       where: {group: uniform}, group_by: lengths}
+
+    # Over every item: how often the model submits, and correct answers with a leading zero
+    # (the count is the mean times contributed).
+    submitted_pooled: {measurement: submitted, aggregator: mean}
+    non_canonical_pooled: {measurement: non_canonical, aggregator: mean}
+
+longer-length:
+  <<: *assessment
+  collections: [longer-length]

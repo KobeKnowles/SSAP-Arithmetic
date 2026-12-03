@@ -1,0 +1,233 @@
+# The paper's per-run records: one row per run. Their builder
+# (src/ssap_arithmetic/evidence/per_run_records.py) adds its own columns first: id, configuration
+# (each factor's level), run, wave, status, invalidation, restarts and counted. Each field below
+# reads the run's ledger entry, or a document the paper's run function leaves in the run's store:
+# - results/final-<test>: the selected agent's final test, saved by SSAPling's save_results with
+#   run id final-<test>; in-range and longer-length with configs/shared/testing.yaml, the
+#   shortest problems with configs/shared/validation.yaml;
+# - costs: the cost ledger's costs() once training has ended (src/ssap_arithmetic/train/
+#   ledgers.py).
+# A path that leads nowhere is an absent value (None).
+#
+# A run counts toward N when it is done (completed or phase_budget) and not invalidated (the
+# `counted` column). Every cost stream is given as total, selected path and overhead; the
+# summary covers the totals of training problems (`problems`), supervised steps
+# (`generated_steps`) and processed steps (`trained_steps`). Each run's device, wall-clock time
+# and peak memory come from the ledger entry's resources, which the paper's run function
+# measures over its sessions. Agreement reads the pooled aggregates: agreement uses no equal
+# weighting.
+
+fields:
+  # The run: its number and wave are the per-run records' own columns.
+  seed: {source: entry, path: seed}
+  sub_seeds: {source: entry, path: sub_seeds}
+
+  # Outcome: how the run ended, where and on what (the ledger).
+  stage: {source: entry, path: stage}
+  outcome: {source: entry, path: outcome}
+  checkpoint: {source: entry, path: checkpoint}
+  phase: {source: entry, path: phase}
+  # Each stage's outcome: every unit's name, reason, training problems and best, in order, from
+  # the run's stages document.
+  stages: {source: stages, path: stages}
+  interruptions: {source: entry, path: interruptions}
+  # The start and end times (a run's final tests run just before it ends).
+  started: {source: entry, path: started}
+  ended: {source: entry, path: ended}
+  machine: {source: entry, path: machine}
+  # The run's resources: the GPU's name (or cpu), the session's wall-clock seconds and the peak
+  # memory PyTorch allocated on the GPU, in bytes (none on the CPU).
+  device: {source: entry, path: resources.device}
+  wall_clock_seconds: {source: entry, path: resources.wall_clock_seconds}
+  peak_memory_bytes: {source: entry, path: resources.peak_memory_bytes}
+
+  # Attainment: the primary accuracy (equal weight over uniform-sample length pairs), pooled
+  # accuracy, and accuracy by length pair, family, divisor length, group and equal lengths.
+  in_range_accuracy:
+    {source: results/final-in-range, path: aggregates.exact_equal.value}
+  in_range_accuracy_pooled:
+    {source: results/final-in-range, path: aggregates.exact_pooled.value}
+  in_range_accuracy_by_lengths:
+    {source: results/final-in-range, path: aggregates.exact_equal.groups.*.value}
+  in_range_accuracy_by_family:
+    {source: results/final-in-range, path: aggregates.exact_by_family.groups.*.value}
+  in_range_accuracy_by_divisor_length:
+    {source: results/final-in-range, path: aggregates.exact_by_divisor_length.groups.*.value}
+  in_range_accuracy_by_group:
+    {source: results/final-in-range, path: aggregates.exact_by_group.groups.*.value}
+  in_range_accuracy_by_equal_lengths:
+    {source: results/final-in-range, path: aggregates.exact_by_equal_lengths.groups.*.value}
+  longer_length_accuracy:
+    {source: results/final-longer-length, path: aggregates.exact_equal.value}
+  longer_length_accuracy_pooled:
+    {source: results/final-longer-length, path: aggregates.exact_pooled.value}
+  longer_length_accuracy_by_lengths:
+    {source: results/final-longer-length, path: aggregates.exact_equal.groups.*.value}
+  longer_length_accuracy_by_family:
+    {source: results/final-longer-length, path: aggregates.exact_by_family.groups.*.value}
+  longer_length_accuracy_by_divisor_length:
+    {source: results/final-longer-length, path: aggregates.exact_by_divisor_length.groups.*.value}
+  longer_length_accuracy_by_group:
+    {source: results/final-longer-length, path: aggregates.exact_by_group.groups.*.value}
+  longer_length_accuracy_by_equal_lengths:
+    {source: results/final-longer-length, path: aggregates.exact_by_equal_lengths.groups.*.value}
+  shortest_accuracy:
+    {source: results/final-shortest, path: aggregates.exact_equal.value}
+  # The first holdout: `later` fields, None until the holdout test has run, so the per-run
+  # records are built without them.
+  holdout_accuracy:
+    {source: results/holdout-1, path: aggregates.exact_equal.value, later: true}
+  holdout_accuracy_by_lengths:
+    {source: results/holdout-1, path: aggregates.exact_equal.groups.*.value, later: true}
+  holdout_accuracy_by_family:
+    {source: results/holdout-1, path: aggregates.exact_by_family.groups.*.value, later: true}
+  holdout_reached_step_limit_by_lengths:
+    {source: results/holdout-1, path: aggregates.truncated_equal.groups.*.value, later: true}
+  holdout_malformed_by_lengths:
+    {source: results/holdout-1, path: aggregates.malformed_equal.groups.*.value, later: true}
+  # The redesign's draw: the baseline's main-configuration agents tested on the redesign's
+  # longer-length set, L = 6 to 8 (`python -m ssap_arithmetic.study.redesign test-main-agents`),
+  # with configs/shared/testing.yaml's longer-length settings: `later` fields, None for every
+  # other run, and until that test has run.
+  longer_length_redesign_accuracy:
+    {source: results/final-longer-length-redesign, path: aggregates.exact_equal.value, later: true}
+  longer_length_redesign_accuracy_by_lengths:
+    {source: results/final-longer-length-redesign, path: aggregates.exact_equal.groups.*.value,
+     later: true}
+  # The control's test problems: the baseline's main agents and the redesign's 5x5 view agents
+  # tested on the control's longer-length set, L = 6 to 8 (`python -m
+  # ssap_arithmetic.study.control test-reused-agents`), with the same settings: `later` fields,
+  # None for every other run, and until that test has run.
+  longer_length_control_accuracy:
+    {source: results/final-longer-length-control, path: aggregates.exact_equal.value, later: true}
+  longer_length_control_accuracy_by_lengths:
+    {source: results/final-longer-length-control, path: aggregates.exact_equal.groups.*.value,
+     later: true}
+  # The 13x13 view agents' traces, by L, and their mismatches, once traced.
+  traces_13x13: {source: results/final-traces-13x13, path: by_length, later: true}
+  traces_13x13_mismatches: {source: results/final-traces-13x13, path: mismatches, later: true}
+
+  # Other measurements: teacher agreement on correct and on incorrect problems (pooled over
+  # uniform-sample problems: no equal weighting); the agent's steps on correct problems (`t_exec`,
+  # the Submit counted), their NoOp part and efficiency (the agent's steps over the teacher's);
+  # the rates of reaching the step limit, malformed answers, submissions and non-canonical
+  # answers.
+  in_range_agreement_if_correct:
+    {source: results/final-in-range, path: aggregates.agreement_if_correct_pooled.value}
+  in_range_agreement_if_incorrect:
+    {source: results/final-in-range, path: aggregates.agreement_if_incorrect_pooled.value}
+  in_range_t_exec:
+    {source: results/final-in-range, path: aggregates.steps_if_correct_by_lengths.value}
+  in_range_t_exec_noop:
+    {source: results/final-in-range, path: aggregates.steps_noop_if_correct_by_lengths.value}
+  in_range_efficiency:
+    {source: results/final-in-range, path: aggregates.efficiency_if_correct_by_lengths.value}
+  in_range_reached_step_limit:
+    {source: results/final-in-range, path: aggregates.truncated_equal.value}
+  in_range_malformed:
+    {source: results/final-in-range, path: aggregates.malformed_equal.value}
+  in_range_submitted:
+    {source: results/final-in-range, path: aggregates.submitted_pooled.value}
+  in_range_non_canonical:
+    {source: results/final-in-range, path: aggregates.non_canonical_pooled.value}
+  # By length pair: what the accuracy-against-length figure's failure bars and the by-variation
+  # figures read.
+  in_range_reached_step_limit_by_lengths:
+    {source: results/final-in-range, path: aggregates.truncated_equal.groups.*.value}
+  in_range_malformed_by_lengths:
+    {source: results/final-in-range, path: aggregates.malformed_equal.groups.*.value}
+  in_range_agreement_if_correct_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.agreement_if_correct_equal.groups.*.value}
+  in_range_agreement_if_incorrect_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.agreement_if_incorrect_equal.groups.*.value}
+  # Efficiency by length pair.
+  in_range_efficiency_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.efficiency_if_correct_by_lengths.groups.*.value}
+  longer_length_efficiency_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.efficiency_if_correct_by_lengths.groups.*.value}
+  # The problems each pair's agreement and efficiency are over: the by-variation figures weigh
+  # each pair by them, so a value at L is the mean over the problems there.
+  in_range_agreement_if_correct_count_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.agreement_if_correct_equal.groups.*.contributed}
+  in_range_agreement_if_incorrect_count_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.agreement_if_incorrect_equal.groups.*.contributed}
+  in_range_efficiency_count_by_lengths:
+    {source: results/final-in-range,
+     path: aggregates.efficiency_if_correct_by_lengths.groups.*.contributed}
+  longer_length_agreement_if_correct_count_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.agreement_if_correct_equal.groups.*.contributed}
+  longer_length_agreement_if_incorrect_count_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.agreement_if_incorrect_equal.groups.*.contributed}
+  longer_length_efficiency_count_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.efficiency_if_correct_by_lengths.groups.*.contributed}
+  longer_length_reached_step_limit_by_lengths:
+    {source: results/final-longer-length, path: aggregates.truncated_equal.groups.*.value}
+  longer_length_malformed_by_lengths:
+    {source: results/final-longer-length, path: aggregates.malformed_equal.groups.*.value}
+  longer_length_agreement_if_correct_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.agreement_if_correct_equal.groups.*.value}
+  longer_length_agreement_if_incorrect_by_lengths:
+    {source: results/final-longer-length,
+     path: aggregates.agreement_if_incorrect_equal.groups.*.value}
+  longer_length_agreement_if_correct:
+    {source: results/final-longer-length, path: aggregates.agreement_if_correct_pooled.value}
+  longer_length_agreement_if_incorrect:
+    {source: results/final-longer-length, path: aggregates.agreement_if_incorrect_pooled.value}
+  longer_length_t_exec:
+    {source: results/final-longer-length, path: aggregates.steps_if_correct_by_lengths.value}
+  longer_length_t_exec_noop:
+    {source: results/final-longer-length, path: aggregates.steps_noop_if_correct_by_lengths.value}
+  longer_length_efficiency:
+    {source: results/final-longer-length, path: aggregates.efficiency_if_correct_by_lengths.value}
+  longer_length_reached_step_limit:
+    {source: results/final-longer-length, path: aggregates.truncated_equal.value}
+  longer_length_malformed:
+    {source: results/final-longer-length, path: aggregates.malformed_equal.value}
+  longer_length_submitted:
+    {source: results/final-longer-length, path: aggregates.submitted_pooled.value}
+  longer_length_non_canonical:
+    {source: results/final-longer-length, path: aggregates.non_canonical_pooled.value}
+
+  # Cost: every stream the stages add, as total, selected path and overhead; updates are every
+  # stage's (the paper reports them beside the totals).
+  problems_total: {source: costs, path: total.problems}
+  problems_selected_path: {source: costs, path: selected_path.problems}
+  problems_overhead: {source: costs, path: overhead.problems}
+  generated_steps_total: {source: costs, path: total.generated_steps}
+  generated_steps_selected_path: {source: costs, path: selected_path.generated_steps}
+  generated_steps_overhead: {source: costs, path: overhead.generated_steps}
+  # The supervised steps that are workspace actions, not NoOps: under U0 they are all the
+  # supervised steps.
+  workspace_steps_total: {source: costs, path: total.workspace_steps}
+  workspace_steps_selected_path: {source: costs, path: selected_path.workspace_steps}
+  workspace_steps_overhead: {source: costs, path: overhead.workspace_steps}
+  trained_steps_total: {source: costs, path: total.trained_steps}
+  trained_steps_selected_path: {source: costs, path: selected_path.trained_steps}
+  trained_steps_overhead: {source: costs, path: overhead.trained_steps}
+  replay_problems_total: {source: costs, path: total.replay_problems}
+  replay_problems_selected_path: {source: costs, path: selected_path.replay_problems}
+  replay_problems_overhead: {source: costs, path: overhead.replay_problems}
+  replay_steps_total: {source: costs, path: total.replay_steps}
+  replay_steps_selected_path: {source: costs, path: selected_path.replay_steps}
+  replay_steps_overhead: {source: costs, path: overhead.replay_steps}
+  updates_total: {source: costs, path: total.updates}
+  updates_selected_path: {source: costs, path: selected_path.updates}
+  updates_overhead: {source: costs, path: overhead.updates}
+
+summary:                  # the fields summarised per configuration, in this order
+  - in_range_accuracy
+  - longer_length_accuracy
+  - shortest_accuracy
+  - problems_total
+  - generated_steps_total
+  - trained_steps_total

@@ -1,0 +1,24 @@
+# The control's launch file: its design and run settings, with a ledger of its own, as the
+# redesign's, so no command on the baseline's or the redesign's launch file reaches a control
+# run. As the baseline's (configs/baseline/launch.yaml):
+#
+#   ssap-arithmetic train configs/control/launch.yaml
+#   ssap-arithmetic train configs/control/launch.yaml --configuration control-9x9-view-1e-4 \
+#       --operation subtraction --run 3
+#
+# Main trained longer continues the baseline's main configuration runs; it has its own command
+# (configs/main-trained-longer.yaml).
+run: ssap_arithmetic.study.run:paper_run
+settings: configs/control/run.yaml
+design: configs/control/design.yaml
+ledger: outputs/control/ledger            # your runs, one entry per run started; the paper's
+                                          # are in records/control/ledger
+outputs: outputs/control                  # each run's whole output, by its entry's id
+collected: outputs/collected              # what the analysis reads of each of your runs, by id
+problems:                                 # the redesign's block (keep them equal)
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]
+  double_limit: [in-range, longer-length]
+  later: [longer-length-redesign, longer-length-control]

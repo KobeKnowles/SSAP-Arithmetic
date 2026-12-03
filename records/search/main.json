@@ -1,0 +1,495 @@
+{
+ "configuration": "main",
+ "rule": {
+  "score": "validation.exact_equal",
+  "evaluations": 3,
+  "delta": 0.05,
+  "rates": [
+   "1e-4",
+   "3e-4",
+   "1e-3"
+  ]
+ },
+ "settings": [
+  {
+   "width": "128",
+   "blocks": "1",
+   "learning_rate": "1e-4",
+   "score": 0.6110494387148799,
+   "parameters": 1877909,
+   "executions": {
+    "multiplication": {
+     "entry": "0059dbddcd6245d6bd115ac305d22969",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.7629689754689756,
+     "seconds": 5008.010410315008
+    },
+    "division": {
+     "entry": "ac55d96ecc304f728bdf905e4ebdb2f1",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.45912990196078435,
+     "seconds": 5117.044718516001
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "1",
+   "learning_rate": "3e-4",
+   "score": 0.7326628947033358,
+   "parameters": 1877909,
+   "executions": {
+    "multiplication": {
+     "entry": "46033bef5e5549de9711557563705f7d",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.8818903318903318,
+     "seconds": 4944.037623702025
+    },
+    "division": {
+     "entry": "eec5a6aa03374808a0f1093d5e03c887",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5834354575163399,
+     "seconds": 5123.595738582022
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "1",
+   "learning_rate": "1e-3",
+   "score": 0.6604884188523894,
+   "parameters": 1877909,
+   "executions": {
+    "multiplication": {
+     "entry": "d675d88948ef4f9399c3b0e5e512c79b",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6131132756132756,
+     "seconds": 4997.479054716998
+    },
+    "division": {
+     "entry": "293c89ccf25046128daa1c6f3660b364",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.7078635620915033,
+     "seconds": 5152.9253266160085
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "2",
+   "learning_rate": "1e-4",
+   "score": 0.44064184385875566,
+   "parameters": 2075797,
+   "executions": {
+    "multiplication": {
+     "entry": "24cea7db1efe4dd8b944ed6e700a68e4",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.35283189033189033,
+     "seconds": 6269.200038665906
+    },
+    "division": {
+     "entry": "9a79a78131454f9dac7c03c8ce321a98",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.528451797385621,
+     "seconds": 6599.326051551005
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "2",
+   "learning_rate": "3e-4",
+   "score": 0.6052721277905102,
+   "parameters": 2075797,
+   "executions": {
+    "multiplication": {
+     "entry": "e19eea0de5d14212a619c73c5c19c3fe",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6961038961038962,
+     "seconds": 6264.904591280036
+    },
+    "division": {
+     "entry": "947bc9672e1941c190d455510d1381c5",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5144403594771242,
+     "seconds": 6609.779903980001
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "2",
+   "learning_rate": "1e-3",
+   "score": 0.48462924942704355,
+   "parameters": 2075797,
+   "executions": {
+    "multiplication": {
+     "entry": "cd41dee1ccc34eccafd0a4945f1a89b6",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.35449134199134197,
+     "seconds": 6383.391992514953
+    },
+    "division": {
+     "entry": "ed6e5d8f48204208899d1ec27363114f",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6147671568627451,
+     "seconds": 5145.7695080790145
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "4",
+   "learning_rate": "1e-4",
+   "score": 0.5181019756387404,
+   "parameters": 2471573,
+   "executions": {
+    "multiplication": {
+     "entry": "e35f2f68c1f7433cbe06840d218ff381",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5698232323232323,
+     "seconds": 9150.742556421086
+    },
+    "division": {
+     "entry": "621e579487e9499f9042a1597ac69acd",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.4663807189542484,
+     "seconds": 7283.7010361540015
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "4",
+   "learning_rate": "3e-4",
+   "score": 0.6449498928359223,
+   "parameters": 2471573,
+   "executions": {
+    "multiplication": {
+     "entry": "db8453adee8c475b9076ee6eff912138",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.7866522366522366,
+     "seconds": 9058.757406757213
+    },
+    "division": {
+     "entry": "7bab1270abfe4f74b4845a3b99fead39",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5032475490196079,
+     "seconds": 7247.717993975006
+    }
+   }
+  },
+  {
+   "width": "128",
+   "blocks": "4",
+   "learning_rate": "1e-3",
+   "score": 0.4334093296409473,
+   "parameters": 2471573,
+   "executions": {
+    "multiplication": {
+     "entry": "e1536b99d4094c759827e58a2fd7e6a5",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.46181457431457434,
+     "seconds": 6828.401764689945
+    },
+    "division": {
+     "entry": "51ec08c788e9473fbc1d6cd4de7e2e67",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.40500408496732027,
+     "seconds": 7304.567863996985
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "1",
+   "learning_rate": "1e-4",
+   "score": 0.6953740397674221,
+   "parameters": 6968981,
+   "executions": {
+    "multiplication": {
+     "entry": "f8adf8149b634da4990b4623c476f7ee",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.8256132756132756,
+     "seconds": 12992.197649150621
+    },
+    "division": {
+     "entry": "5ee341d45db64f9cac5a60b6b7feea63",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5651348039215686,
+     "seconds": 16441.02533313306
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "1",
+   "learning_rate": "3e-4",
+   "score": 0.7367278350734232,
+   "parameters": 6968981,
+   "executions": {
+    "multiplication": {
+     "entry": "52a9fdd07db54d5b8a687becdb8738cc",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.834199134199134,
+     "seconds": 12658.107821585145
+    },
+    "division": {
+     "entry": "369a03d241ef4189ba3d4534c98c9f26",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6392565359477124,
+     "seconds": 16410.681520021986
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "1",
+   "learning_rate": "1e-3",
+   "score": 0.12962529708853238,
+   "parameters": 6968981,
+   "executions": {
+    "multiplication": {
+     "entry": "d038940e964a40299006158c5d62e1fe",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.20479797979797978,
+     "seconds": 12998.137436954305
+    },
+    "division": {
+     "entry": "0e427b31a8a74b909f65ae98161c57d4",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.05445261437908497,
+     "seconds": 16683.191256255843
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "2",
+   "learning_rate": "1e-4",
+   "score": 0.6040535342925049,
+   "parameters": 7760021,
+   "executions": {
+    "multiplication": {
+     "entry": "33ad3cc668c840f08ab069a1c6924647",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5342712842712842,
+     "seconds": 8941.954973633401
+    },
+    "division": {
+     "entry": "9ad03c97c1584282b5507a56fb1491d5",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6738357843137255,
+     "seconds": 16792.69279597001
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "2",
+   "learning_rate": "3e-4",
+   "score": 0.6458664905356082,
+   "parameters": 7760021,
+   "executions": {
+    "multiplication": {
+     "entry": "713dd1f6000c4e5493329a4c9dd1c4b1",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.683603896103896,
+     "seconds": 14032.553180637013
+    },
+    "division": {
+     "entry": "17ee32b251d040deaaa01f83386707cb",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6081290849673203,
+     "seconds": 17071.68020474678
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "2",
+   "learning_rate": "1e-3",
+   "score": 0.007584776334776336,
+   "parameters": 7760021,
+   "executions": {
+    "multiplication": {
+     "entry": "3a1611c1a2164164825d22451721eb71",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.015169552669552671,
+     "seconds": 9222.188349140808
+    },
+    "division": {
+     "entry": "1d24214f7c8c40578bfd0ac275692333",
+     "outcome": "patience",
+     "stage": "all",
+     "evaluations": 13,
+     "score": 0.0,
+     "seconds": 14787.66354738595
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "4",
+   "learning_rate": "1e-4",
+   "score": 0.6252580956625075,
+   "parameters": 9342101,
+   "executions": {
+    "multiplication": {
+     "entry": "88e25417463d474b94aa7d682b1d7463",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.7036616161616162,
+     "seconds": 14826.102807696996
+    },
+    "division": {
+     "entry": "252a652f1d5d4cf3b394c2c9e985ddb7",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5468545751633987,
+     "seconds": 18040.50933627598
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "4",
+   "learning_rate": "3e-4",
+   "score": 0.5204894268313387,
+   "parameters": 9342101,
+   "executions": {
+    "multiplication": {
+     "entry": "b670b08f751b4a8c8c513d5da8766b5c",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5048881673881674,
+     "seconds": 14883.188219037023
+    },
+    "division": {
+     "entry": "b357032ea85547fda53747a4844e00a8",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5360906862745098,
+     "seconds": 17734.953285682015
+    }
+   }
+  },
+  {
+   "width": "256",
+   "blocks": "4",
+   "learning_rate": "1e-3",
+   "score": 0.005555555555555556,
+   "parameters": 9342101,
+   "executions": {
+    "multiplication": {
+     "entry": "bbac4e85fba64d59aee3f20deae3378d",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.0,
+     "seconds": 14825.252523308998
+    },
+    "division": {
+     "entry": "46eb2b1db6224524a00d94b6e4f223c5",
+     "outcome": "patience",
+     "stage": "all",
+     "evaluations": 13,
+     "score": 0.011111111111111112,
+     "seconds": 15785.2153992909
+    }
+   }
+  }
+ ],
+ "best": {
+  "width": "256",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ },
+ "edge_rates": null,
+ "eligible": [
+  {
+   "width": "128",
+   "blocks": "1",
+   "learning_rate": "3e-4"
+  },
+  {
+   "width": "256",
+   "blocks": "1",
+   "learning_rate": "1e-4"
+  },
+  {
+   "width": "256",
+   "blocks": "1",
+   "learning_rate": "3e-4"
+  }
+ ],
+ "selected": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ },
+ "executions": 36,
+ "gpu_hours": 105.44906922789446
+}

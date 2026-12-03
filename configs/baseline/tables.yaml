@@ -1,0 +1,31 @@
+# The baseline's analysis tables, made by src/ssap_arithmetic/evidence/analysis.py's `analyse`
+# from the per-run records (configs/per-run-records.yaml's fields): factor contrasts as the mean
+# of matched-pair differences with a t-interval over pairs, and cost as log ratios. The figures
+# are in figures.yaml, and the paper's tables come from rules.yaml.
+#
+# The contrasts are the main configuration against each of its seven variations, the main
+# configuration's level first. Each contrast is the first level minus the second, the
+# configurations paired on every other factor by their run means, and is made of every value
+# below: the primary accuracies (differences) and the total training problems, supervised steps
+# and processed steps (ratios), over runs 1-10. Variability is given for the two primary
+# accuracies.
+
+runs: [1, 10]
+
+contrasts:
+  D0-D1: {factor: protocol, levels: [D0, D1]}
+  U1-U0: {factor: utterances, levels: [U1, U0]}
+  9x9-5x5: {factor: view, levels: [9x9, 5x5]}
+  9x9-13x13: {factor: view, levels: [9x9, 13x13]}
+  16-64: {factor: latents, levels: ["16", "64"]}
+  windows-burn-in: {factor: batches, levels: [windows, burn-in]}
+  windows-episodes: {factor: batches, levels: [windows, episodes]}
+
+values:
+  in_range_accuracy: difference
+  longer_length_accuracy: difference
+  problems_total: ratio               # training problems
+  generated_steps_total: ratio        # supervised steps, the steps demonstrated
+  trained_steps_total: ratio          # processed steps, the steps trained on
+
+variability: [in_range_accuracy, longer_length_accuracy]

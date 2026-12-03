@@ -1,0 +1,32 @@
+# The control's analysis file: the per-run records over the three rounds' ledgers, each row with
+# its round, because the control's cells are a round and a configuration: the 9x9 view at 1e-4
+# has the main configuration's levels, the 5x5 view at 3e-4 the 5x5 view's (the rate is a run
+# setting). Its own results folder, so the baseline's and the redesign's are never touched.
+# Tables only: no figures file. Each round's model costs and main trained longer's records are
+# the control's report's constants (src/ssap_arithmetic/study/control/report.py: MODEL_COSTS,
+# CONTINUATIONS).
+#
+#   ssap-arithmetic records configs/control/analysis.yaml      # per-run-records.json, problems.json
+#   python -m ssap_arithmetic.study.control analyse configs/control/analysis.yaml
+#
+# Run after the reused agents are tested on the control's test problems (`python -m
+# ssap_arithmetic.study.control test-reused-agents`), and the control's model costs written.
+design: configs/control/design.yaml
+ledgers:
+  - records/baseline/ledger
+  - records/redesign/ledger
+  - records/control/ledger
+rounds:
+  records/baseline/ledger: 2
+  records/redesign/ledger: 3
+  records/control/ledger: 4
+runs: records/collected               # every round's collected runs, by entry id
+per_run_records: configs/per-run-records.yaml
+results: outputs/analysis/control
+problems:                                         # launch.yaml's block (keep them equal)
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]
+  double_limit: [in-range, longer-length]
+  later: [longer-length-redesign, longer-length-control]   # reused agents' tests on later draws

@@ -1,0 +1,10 @@
+# The search's launch file for the edge rates. The three search launch files share their
+# folders, so one ledger and one set of collected runs hold the whole search. Only the runs
+# `plan` names are ever trained, by `python -m ssap_arithmetic.study.search train`; never
+# `ssap-arithmetic train` on this file, which would train all 52.
+run: ssap_arithmetic.study.search.search:search_run
+settings: {}                              # run.yaml and search.yaml, the factory's defaults
+design: configs/search/edge-rates.yaml
+ledger: outputs/search/ledger             # your runs, one entry per run started
+outputs: outputs/search                   # each run's whole output, by its entry's id
+collected: outputs/search/collected       # the validation curves the scores read

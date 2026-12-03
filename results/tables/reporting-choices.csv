@@ -1,0 +1,8 @@
+Choice,Variant,Accuracies that differ
+One run in place of all,The first run,6 of 18
+One run in place of all,The best of the first three runs,11 of 18
+Stricter stopping rule,No warm-up,0 of 4
+Stricter stopping rule,"A patience of 8,000 problems",4 of 4
+Stricter stopping rule,"A stop at 48,000 problems that keeps the last checkpoint",4 of 4
+Checkpoint selection,Selected on the test set,0 of 4
+Step limit,Three times the teacher's steps,0 of 18

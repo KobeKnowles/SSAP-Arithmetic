@@ -1,0 +1,37 @@
+{
+ "id": "099e9fefcf874faa87753ec3b351230f",
+ "configuration": {
+  "operation": "multiplication",
+  "protocol": "D0",
+  "utterances": "U1",
+  "view": "9x9",
+  "latents": "64",
+  "batches": "windows"
+ },
+ "run": 9,
+ "wave": 1,
+ "seed": 109,
+ "sub_seeds": {
+  "initialisation": 3369702751,
+  "training_stream": 2298465555,
+  "window_offsets": 1815729419,
+  "batch_order": 4046858321
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-25T02:32:31.182201+00:00",
+ "status": "completed",
+ "interruptions": [],
+ "ended": "2026-11-25T08:14:55.605418+00:00",
+ "stage": "all",
+ "outcome": "patience",
+ "checkpoint": "best/best-all/364",
+ "phase": null,
+ "resources": {
+  "device": "NVIDIA A100-SXM4-80GB",
+  "wall_clock_seconds": 20536.423286822625,
+  "peak_memory_bytes": 17305528832
+ },
+ "invalidation": null
+}

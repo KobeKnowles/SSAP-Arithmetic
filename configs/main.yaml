@@ -1,0 +1,7 @@
+# The main configuration: every length from the start, the teacher's utterances, a 9x9
+# view, 16 working-memory latents and 40-step windows, at the rate the search selected.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: main configuration
+factors: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+learning_rate: 3.0e-4

@@ -1,0 +1,39 @@
+# Main trained longer: each of the baseline's main-configuration runs on addition and subtraction,
+# continued from its selected checkpoint at 3e-4, with that checkpoint's optimiser state, until its
+# processed steps up to the selected checkpoint plus the continuation's reach those of the 5x5 view
+# (1e-4) run of the same seed; its final state is the agent. Each row: the baseline's run it
+# continues (`source`, its ledger entry), its processed steps up to its selected checkpoint
+# (`start`), the target (`target`) and the 5x5 view run whose steps set it (`partner`).
+#
+#   python -m ssap_arithmetic.study.control train-longer addition 3
+#
+# trains, tests and records one row's run; its source, the baseline's main configuration run on
+# that operation with that run number, is trained first (ssap-arithmetic train
+# configs/baseline/launch.yaml --configuration main --operation addition --run 3).
+# Its factor identifiers are the main configuration's: the runs it continues.
+name: main trained longer
+factors: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+learning_rate: 3.0e-4
+runs:
+  addition:
+    1: {source: d7a0dacedc884cb0b015e850bf8bb008, start: 1063504, target: 1738997, partner: 25b017776f5d4837823173fb438d9f4b}
+    2: {source: 3c1f5a30d2af4f638813a5ecbfdedfa9, start: 1148938, target: 1625982, partner: 4e92d11ce5c34f52af2bf06ea9a83aef}
+    3: {source: 9a2d1f2c43e1410ca9de67f9dfe43d70, start: 1505184, target: 1629575, partner: 02e74847500a49d280288fbe15f8695a}
+    4: {source: 368f2b9099ca4858904eeebb25961b20, start: 1328670, target: 1739003, partner: 2c969230a9cb436d9973997488fd106d}
+    5: {source: aa72dd01bb2243e4b04e133a9cdca697, start: 1062864, target: 1629632, partner: a14e9467ddd94442b4dd0bd1ecaaeac6}
+    6: {source: b3904b04ac2a4da6b7337d16ad75ae24, start: 974497, target: 1521206, partner: 6772b192aa264f1c9ed25ae442848d76}
+    7: {source: 4f332f47fe9e49d89f0d28367d59835d, start: 976428, target: 1523332, partner: 2eb4afb7092449a8813e7e8284883bf0}
+    8: {source: 75fac6f07ea142d394d96f5fb21b8420, start: 1150238, target: 1736434, partner: d9a7d996378a458d97294fea43573107}
+    9: {source: fbf89da717434ecc812fac8882ebda66, start: 1148683, target: 1735090, partner: 23b0b83363cd409587f8f0a0dcc34cc7}
+    10: {source: 6675137466c6474a871afeea20faf5bb, start: 1332160, target: 1850599, partner: 86f46a28faf34f88adf93f2f726215a0}
+  subtraction:
+    1: {source: 6c38d5af892143f68de334147f25cbef, start: 2290296, target: 5923007, partner: e134b32d83ef43ed9b0a45bd3e15ae65}
+    2: {source: 7bd6477c3ece4260a12482a656e6de95, start: 2834728, target: 3991674, partner: a0ad93596f4e43d59d7b99bc0c8dc89e}
+    3: {source: b713a1243a9c4039b981cf875f2b52d0, start: 3165423, target: 5148534, partner: ae67167c2e184e1a85e76f1cbc985211}
+    4: {source: 055e91ff8a7d4f7c875cb84bcf75a738, start: 3924830, target: 5917929, partner: bbf8a01e8d0b4d7cbd88923087e3c615}
+    5: {source: a4bdf74d4f6047758bbdefcdf469c90c, start: 2175845, target: 4627370, partner: 7b91c7010a1c4eae93f7beca08e67d5e}
+    6: {source: a8c9be8d11ea4c2e96473034985b33e3, start: 3377332, target: 4890265, partner: 6ae8c430590c4d2cbd2eae8cb78180ca}
+    7: {source: a3e6ec8cd1c64c55bc8e74dfa1680a32, start: 1525933, target: 5154577, partner: ca8a43d31bc64cd5ac20b379b5e3b271}
+    8: {source: 2a8641b5974a47968ff12d1906b6f51b, start: 2178902, target: 4889878, partner: fcc8515951074fed907f938c31044b66}
+    9: {source: f9f1125e0fd243469e548daf03fb4238, start: 2179782, target: 4894884, partner: 06f1c6e3216240eca6b0a575a7856307}
+    10: {source: f37738d220da4388a010a5b48914f92a, start: 3057155, target: 4770724, partner: f70d7b1423fa4b579928a0ea5aeda981}

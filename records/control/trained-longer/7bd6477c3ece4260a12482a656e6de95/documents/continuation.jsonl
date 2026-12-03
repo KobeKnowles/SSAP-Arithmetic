@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"continuation"}
+{"document":{"source":"7bd6477c3ece4260a12482a656e6de95","part":"baseline","start":2834728,"target":3991674,"final":4009552,"steps_added":1174824,"overshoot":17878,"problems_added":43000,"updates_added":1118,"stream":{"part":"baseline","seed":4042889568,"reserved":"edc11e8cb99f180465a857c52780adcd08f3294d29b6d315134c46cb61bd041b"},"device":"NVIDIA GeForce RTX 4090","wall_clock_seconds":349.24651464098133,"peak_memory_bytes":12355461120}}

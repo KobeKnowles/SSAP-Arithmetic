@@ -1,0 +1,22 @@
+# Your own runs: each run's output, ledgers, collected records and stored checkpoints
+/outputs/
+
+# The run stores, unpacked from records/collected.tar.xz by the analysis
+/records/collected/
+
+# Python and tools
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

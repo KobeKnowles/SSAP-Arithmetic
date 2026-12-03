@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"costs"}
+{"document":{"total":{"problems":69000,"generated_steps":1527474,"workspace_steps":837328,"trained_steps":1526571,"updates":1645},"selected_path":{"problems":69000,"generated_steps":1527474,"workspace_steps":837328,"trained_steps":1526571,"updates":1645},"overhead":{"problems":0,"generated_steps":0,"workspace_steps":0,"trained_steps":0,"updates":0}}}

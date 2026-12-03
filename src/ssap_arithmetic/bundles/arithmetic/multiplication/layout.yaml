@@ -1,0 +1,72 @@
+fields:
+  carries:
+    at: ['len(a) + len(b) - 1', 2]
+    grows: left
+    length: len(a)
+    note: "the multiplication's carries, over a's digits but the ones and one more on the left; each written, 0 included, over a's next digit, and erased when used"
+  a:
+    at: ['len(a) + len(b)', 1]
+    grows: left
+    holds: a
+    note: "a, right-aligned on the ones column, x = len(a) + len(b)"
+  b:
+    at: ['len(a) + len(b)', 0]
+    grows: left
+    holds: b
+    note: "b, under a, right-aligned the same way"
+  marks:
+    at: ['len(a) + len(b)', -1]
+    grows: left
+    length: len(b)
+    note: "a ^ under each digit of b once it is used, worked or skipped: the next digit is the first unmarked one"
+  answer:
+    at: ['len(a) + len(b)', -3]
+    grows: left
+    length: len(a) + len(b)
+    note: "the answer, under the line: the running total, as wide as the widest product"
+  addcarry:
+    at: ['len(a) + len(b) - 1', -4]
+    grows: left
+    length: len(a) + len(b) - 1
+    note: "the addition's carries, over the partial product"
+  partial:
+    at: ['len(a) + len(b)', -5]
+    grows: left
+    length: len(a) + len(b)
+    note: "the partial product, its zeros written first; the addition's top number"
+  total:
+    at: ['len(a) + len(b)', -6]
+    grows: left
+    length: len(a) + len(b) + 1
+    note: "the running total moved down, and the + one left of the partial product's first digit"
+  addline:
+    at: ['len(a) + len(b)', -7]
+    grows: left
+    length: len(a) + len(b) + 1
+    note: "the addition's line, drawn by the teacher from under the + to the ones column"
+  sum:
+    at: ['len(a) + len(b)', -8]
+    grows: left
+    length: len(a) + len(b)
+    note: "the addition's sum, moved up into the answer row"
+marks:
+- at: [0, 0]
+  symbol: '*'
+  note: "the times sign, on b's row where the body starts, at the left of the widest row"
+- at: ['len(a) + len(b)', -2]
+  grows: left
+  length: len(a) + len(b) + 1
+  symbol: '-'
+  note: "the line under the marks, from under the * to the ones column"
+answer: [answer]
+examples:
+- inputs: {a: 47, b: 26}
+  note: "two rounds, carries in both and in the addition"
+- inputs: {a: 3, b: 12}
+  note: "an addition with a gap between the + and a shorter total"
+- inputs: {a: 7, b: 0}
+  note: "b = 0, the smallest layout"
+- inputs: {a: 1234, b: 5}
+  note: "a longer than b"
+- inputs: {a: 123, b: 4567}
+  note: "b longer than a; the rows reach len(a) + len(b) = 7 columns left of the ones"

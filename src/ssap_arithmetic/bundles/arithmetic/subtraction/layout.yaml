@@ -1,0 +1,44 @@
+fields:
+  borrows:
+    at: ['len(a)', 2]
+    grows: left
+    length: len(a)
+    note: the borrows, a cell over each digit of a, for its new value once a borrow changes it (a crossed 0 becomes 9, the digit lent from goes down by 1); nothing lends to the ones digit, so its cell stays empty
+  a:
+    at: ['len(a)', 1]
+    grows: left
+    holds: a
+    note: a, right-aligned so its ones digit is in the ones column; never shorter than b, as a >= b
+  b:
+    at: ['len(a)', 0]
+    grows: left
+    holds: b
+    note: b, under a, right-aligned the same way
+  answer:
+    at: ['len(a)', -2]
+    grows: left
+    length: len(a)
+    note: the answer, under the line, under a's digits (a - b never has more digits than a)
+marks:
+- at: [0, 0]
+  symbol: '-'
+  note: the minus, on b's row where the body starts, one left of a's first digit
+- at: ['len(a)', -1]
+  grows: left
+  length: len(a) + 1
+  symbol: '-'
+  note: the line under b, from under the minus to the ones column
+answer: [answer]
+examples:
+- inputs: {a: 47, b: 23}
+  note: the same length
+- inputs: {a: 402, b: 7}
+  note: a longer, borrowing through a zero
+- inputs: {a: 7, b: 2}
+  note: single digits
+- inputs: {a: 5, b: 5}
+  note: single digits, a zero result
+- inputs: {a: 10000, b: 1}
+  note: lengths far apart, borrowing through every zero
+- inputs: {a: 123456789012, b: 98765432109}
+  note: 12 digits

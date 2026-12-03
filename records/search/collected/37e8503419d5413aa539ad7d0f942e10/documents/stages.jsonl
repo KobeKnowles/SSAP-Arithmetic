@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"stages"}
+{"document":{"stages":[{"unit":"shortest","reason":"budget","trained":40000,"best":0.197979797979798},{"unit":"L2","reason":"budget","trained":20000,"best":0.1}]}}

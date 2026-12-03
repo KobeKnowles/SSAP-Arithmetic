@@ -1,0 +1,353 @@
+Round,Operation,Configuration,L,Test set,Runs,Mean,Low,High,Mean as reported
+Baseline,Multiplication,Main,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,Main,3,in-range test set,10,0.9970000000000001,0.9921717088806683,1.0,yes
+Baseline,Multiplication,Main,4,in-range test set,10,0.9914285714285714,0.9828108298560069,1.0,yes
+Baseline,Multiplication,Main,5,in-range test set,10,0.9738888888888889,0.9514034875594352,0.9963742902183427,yes
+Baseline,Multiplication,Main,6,longer-length test set,10,0.2968181818181818,0.17731596254577486,0.41632040109058877,yes
+Baseline,Multiplication,Main,7,longer-length test set,10,0.05884615384615385,0.0,0.1195851256667696,yes
+Baseline,Multiplication,Main,8,longer-length test set,10,0.003333333333333333,0.0,0.006887970377609621,yes
+Baseline,Multiplication,Main,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Multiplication,Main,10,first holdout,10,0.008421052631578947,0.005642964887791681,0.011199140375366214,yes
+Baseline,Multiplication,Main,11,first holdout,10,0.006904761904761905,0.004309235974043145,0.009500287835480663,yes
+Baseline,Multiplication,Main,12,first holdout,10,0.001956521739130435,0.0008090507145226511,0.003103992763738219,yes
+Baseline,Multiplication,Staged curriculum,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,Staged curriculum,3,in-range test set,10,0.9630000000000001,0.8891914047953481,1.0,yes
+Baseline,Multiplication,Staged curriculum,4,in-range test set,10,0.9371428571428572,0.8145859672125988,1.0,yes
+Baseline,Multiplication,Staged curriculum,5,in-range test set,10,0.9033333333333333,0.7787631530950745,1.0,yes
+Baseline,Multiplication,Staged curriculum,6,longer-length test set,10,0.14181818181818182,0.03662318880579002,0.2470131748305736,yes
+Baseline,Multiplication,Staged curriculum,7,longer-length test set,10,0.03538461538461539,0.0015677187988719019,0.06920151197035887,yes
+Baseline,Multiplication,Staged curriculum,8,longer-length test set,10,0.0023333333333333335,7.117617053513077e-05,0.004595490496131536,yes
+Baseline,Multiplication,Staged curriculum,9,first holdout,10,0.0014705882352941176,0.0,0.002958334468177894,yes
+Baseline,Multiplication,Staged curriculum,10,first holdout,10,0.01131578947368421,0.009321544024425468,0.013310034922942951,yes
+Baseline,Multiplication,Staged curriculum,11,first holdout,10,0.008333333333333335,0.006493633883170157,0.010173032783496513,yes
+Baseline,Multiplication,Staged curriculum,12,first holdout,10,0.0030434782608695656,0.0015410860242885066,0.0045458704974506246,yes
+Baseline,Multiplication,No utterances,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,No utterances,3,in-range test set,10,0.9640000000000001,0.9061587258172005,1.0,yes
+Baseline,Multiplication,No utterances,4,in-range test set,10,0.9364285714285714,0.8431558870610133,1.0,yes
+Baseline,Multiplication,No utterances,5,in-range test set,10,0.8988888888888888,0.784074784892683,1.0,yes
+Baseline,Multiplication,No utterances,6,longer-length test set,10,0.3827272727272727,0.33720972212700157,0.4282448233275438,yes
+Baseline,Multiplication,No utterances,7,longer-length test set,10,0.1526923076923077,0.11225451219788506,0.19313010318673035,yes
+Baseline,Multiplication,No utterances,8,longer-length test set,10,0.01,0.0031625191253501356,0.016837480874649865,yes
+Baseline,Multiplication,No utterances,9,first holdout,10,0.0029411764705882353,0.0012232750945056355,0.004659077846670835,yes
+Baseline,Multiplication,No utterances,10,first holdout,10,0.014210526315789474,0.011240625593604395,0.017180427037974552,yes
+Baseline,Multiplication,No utterances,11,first holdout,10,0.010476190476190476,0.008177004228889603,0.012775376723491348,yes
+Baseline,Multiplication,No utterances,12,first holdout,10,0.003260869565217392,0.0015811439802857947,0.0049405951501489895,yes
+Baseline,Multiplication,5×5 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,5×5 view,3,in-range test set,10,0.9879999999999999,0.9769177384663245,0.9990822615336753,yes
+Baseline,Multiplication,5×5 view,4,in-range test set,10,0.8442857142857143,0.7567456196651636,0.931825808906265,yes
+Baseline,Multiplication,5×5 view,5,in-range test set,10,0.7744444444444445,0.7029038475896584,0.8459850412992306,yes
+Baseline,Multiplication,5×5 view,6,longer-length test set,10,0.037727272727272734,0.019394094203922508,0.056060451250622964,yes
+Baseline,Multiplication,5×5 view,7,longer-length test set,10,0.009230769230769232,0.002591904574811504,0.01586963388672696,yes
+Baseline,Multiplication,5×5 view,8,longer-length test set,10,0.003333333333333333,0.0005799233184745284,0.006086743348192138,yes
+Baseline,Multiplication,5×5 view,9,first holdout,10,0.001176470588235294,0.0,0.002950711500233884,yes
+Baseline,Multiplication,5×5 view,10,first holdout,10,0.0044736842105263155,0.0007034222725293116,0.008243946148523319,yes
+Baseline,Multiplication,5×5 view,11,first holdout,10,0.0028571428571428576,0.0007634080008165007,0.0049508777134692145,yes
+Baseline,Multiplication,5×5 view,12,first holdout,10,0.0026086956521739132,0.001179635584486369,0.004037755719861457,yes
+Baseline,Multiplication,13×13 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,13×13 view,3,in-range test set,10,0.9949999999999999,0.9880479804893993,1.0,yes
+Baseline,Multiplication,13×13 view,4,in-range test set,10,0.9857142857142858,0.9704801269531017,1.0,yes
+Baseline,Multiplication,13×13 view,5,in-range test set,10,0.9722222222222221,0.9485246419270469,0.9959198025173973,yes
+Baseline,Multiplication,13×13 view,6,longer-length test set,10,0.3959090909090909,0.3583485134078936,0.43346966841028817,yes
+Baseline,Multiplication,13×13 view,7,longer-length test set,10,0.2146153846153846,0.14660210406571397,0.28262866516505525,yes
+Baseline,Multiplication,13×13 view,8,longer-length test set,10,0.07733333333333334,0.024182296795855568,0.1304843698708111,yes
+Baseline,Multiplication,13×13 view,9,first holdout,10,0.015294117647058824,0.0,0.03462337108489304,yes
+Baseline,Multiplication,13×13 view,10,first holdout,10,0.015789473684210527,0.007277567382455162,0.02430137998596589,yes
+Baseline,Multiplication,13×13 view,11,first holdout,10,0.010952380952380953,0.009306903740887412,0.012597858163874494,yes
+Baseline,Multiplication,13×13 view,12,first holdout,10,0.0030434782608695656,0.001732082804174955,0.004354873717564176,yes
+Baseline,Multiplication,64 latents,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,64 latents,3,in-range test set,10,0.998,0.9949837904496024,1.0,yes
+Baseline,Multiplication,64 latents,4,in-range test set,10,0.9942857142857143,0.9875584919267918,1.0,yes
+Baseline,Multiplication,64 latents,5,in-range test set,10,0.9738888888888889,0.9629568147008729,0.9848209630769049,yes
+Baseline,Multiplication,64 latents,6,longer-length test set,10,0.3659090909090909,0.30737487179092826,0.42444331002725355,yes
+Baseline,Multiplication,64 latents,7,longer-length test set,10,0.08846153846153847,0.030254848578481097,0.14666822834459584,yes
+Baseline,Multiplication,64 latents,8,longer-length test set,10,0.003,0.0006287613342683398,0.00537123866573166,yes
+Baseline,Multiplication,64 latents,9,first holdout,10,0.001176470588235294,0.0,0.0026475934364346186,yes
+Baseline,Multiplication,64 latents,10,first holdout,10,0.010526315789473684,0.00708932356081373,0.013963308018133638,yes
+Baseline,Multiplication,64 latents,11,first holdout,10,0.008095238095238096,0.006264320076837823,0.00992615611363837,yes
+Baseline,Multiplication,64 latents,12,first holdout,10,0.0013043478260869566,0.00021699615567876036,0.002391699496495153,yes
+Baseline,Multiplication,Burn-in,2,in-range test set,10,1.0,1.0,1.0,yes
+Baseline,Multiplication,Burn-in,3,in-range test set,10,0.9650000000000001,0.885824499302063,1.0,yes
+Baseline,Multiplication,Burn-in,4,in-range test set,10,0.9478571428571427,0.8316860688249148,1.0,yes
+Baseline,Multiplication,Burn-in,5,in-range test set,10,0.9338888888888889,0.8161818780328126,1.0,yes
+Baseline,Multiplication,Burn-in,6,longer-length test set,10,0.09090909090909091,0.00807954849216079,0.17373863332602102,yes
+Baseline,Multiplication,Burn-in,7,longer-length test set,10,0.022692307692307692,0.0031745765271249636,0.04221003885749042,yes
+Baseline,Multiplication,Burn-in,8,longer-length test set,10,0.001,0.0,0.0021518340480454782,yes
+Baseline,Multiplication,Burn-in,9,first holdout,10,0.0017647058823529412,0.0,0.0037973542024331967,yes
+Baseline,Multiplication,Burn-in,10,first holdout,10,0.01263157894736842,0.009853491203581154,0.015409666691155687,yes
+Baseline,Multiplication,Burn-in,11,first holdout,10,0.010714285714285714,0.008874586264122537,0.012553985164448892,yes
+Baseline,Multiplication,Burn-in,12,first holdout,10,0.0026086956521739132,0.0013819975277931194,0.003835393776554707,yes
+Baseline,Multiplication,Whole episodes,2,in-range test set,8,1.0,1.0,1.0,yes
+Baseline,Multiplication,Whole episodes,3,in-range test set,8,0.91625,0.7861237108977744,1.0,yes
+Baseline,Multiplication,Whole episodes,4,in-range test set,8,0.8678571428571429,0.6651248020086262,1.0,yes
+Baseline,Multiplication,Whole episodes,5,in-range test set,8,0.8534722222222222,0.6408064375641127,1.0,yes
+Baseline,Multiplication,Whole episodes,6,longer-length test set,8,0.025,0.009397778156219803,0.0406022218437802,yes
+Baseline,Multiplication,Whole episodes,7,longer-length test set,8,0.014423076923076924,0.011572871758613953,0.017273282087539893,yes
+Baseline,Multiplication,Whole episodes,8,longer-length test set,8,0.0016666666666666668,0.0,0.0037732413804564156,yes
+Baseline,Multiplication,Whole episodes,9,first holdout,8,0.001838235294117647,0.0005656413715301829,0.003110829216705111,yes
+Baseline,Multiplication,Whole episodes,10,first holdout,8,0.011513157894736841,0.008900075635545042,0.01412624015392864,yes
+Baseline,Multiplication,Whole episodes,11,first holdout,8,0.010416666666666668,0.00859309527234861,0.012240238060984726,yes
+Baseline,Multiplication,Whole episodes,12,first holdout,8,0.00407608695652174,0.00255939422940945,0.00559277968363403,yes
+Baseline,Division,Main,2,in-range test set,10,0.86,0.7634341776133633,0.9565658223866367,yes
+Baseline,Division,Main,3,in-range test set,10,0.921,0.8880538642449001,0.9539461357551,yes
+Baseline,Division,Main,4,in-range test set,10,0.8166666666666667,0.7393992897598132,0.8939340435735201,yes
+Baseline,Division,Main,5,in-range test set,10,0.7616666666666667,0.677351680032504,0.8459816533008294,yes
+Baseline,Division,Main,6,longer-length test set,10,0.24250000000000002,0.1638423596905383,0.32115764030946176,yes
+Baseline,Division,Main,7,longer-length test set,10,0.0225,0.0,0.04736658533108714,yes
+Baseline,Division,Main,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,Main,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Main,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Main,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Main,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Staged curriculum,2,in-range test set,10,0.9199999999999999,0.8199636463224459,1.0,yes
+Baseline,Division,Staged curriculum,3,in-range test set,10,0.882,0.8141520439050202,0.9498479560949799,yes
+Baseline,Division,Staged curriculum,4,in-range test set,10,0.8433333333333334,0.7848706294810105,0.9017960371856563,yes
+Baseline,Division,Staged curriculum,5,in-range test set,10,0.8116666666666668,0.75573052496554,0.8676028083677935,yes
+Baseline,Division,Staged curriculum,6,longer-length test set,10,0.1025,0.05484681233949661,0.15015318766050337,yes
+Baseline,Division,Staged curriculum,7,longer-length test set,10,0.00125,0.0,0.004077696453497754,yes
+Baseline,Division,Staged curriculum,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,Staged curriculum,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Staged curriculum,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Staged curriculum,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Staged curriculum,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,No utterances,2,in-range test set,10,0.74,0.5609224799619401,0.9190775200380599,yes
+Baseline,Division,No utterances,3,in-range test set,10,0.8089999999999999,0.7432243253194137,0.8747756746805861,yes
+Baseline,Division,No utterances,4,in-range test set,10,0.4916666666666667,0.39124423812222003,0.5920890952111133,yes
+Baseline,Division,No utterances,5,in-range test set,10,0.40166666666666667,0.3047335328649939,0.49859980046833946,yes
+Baseline,Division,No utterances,6,longer-length test set,10,0.075,0.02999311498161618,0.12000688501838382,yes
+Baseline,Division,No utterances,7,longer-length test set,10,0.0037500000000000007,0.0,0.009785363899164791,yes
+Baseline,Division,No utterances,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,No utterances,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,No utterances,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,No utterances,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,No utterances,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,2,in-range test set,10,0.86,0.7634341776133633,0.9565658223866367,yes
+Baseline,Division,5×5 view,3,in-range test set,10,0.817,0.7721291307584947,0.8618708692415052,yes
+Baseline,Division,5×5 view,4,in-range test set,10,0.5233333333333333,0.451533184567827,0.5951334820988397,yes
+Baseline,Division,5×5 view,5,in-range test set,10,0.49333333333333335,0.4379220256649564,0.5487446410017103,yes
+Baseline,Division,5×5 view,6,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,7,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,5×5 view,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,2,in-range test set,10,0.82,0.6359123518718225,1.0,yes
+Baseline,Division,13×13 view,3,in-range test set,10,0.8620000000000001,0.7120667747019731,1.0,yes
+Baseline,Division,13×13 view,4,in-range test set,10,0.7566666666666666,0.4669473923278963,1.0,yes
+Baseline,Division,13×13 view,5,in-range test set,10,0.7133333333333334,0.43640223993075566,0.9902644267359111,yes
+Baseline,Division,13×13 view,6,longer-length test set,10,0.013750000000000002,0.0007918669594883677,0.026708133040511638,yes
+Baseline,Division,13×13 view,7,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,13×13 view,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,64 latents,2,in-range test set,10,0.8800000000000001,0.8061182564421643,0.953881743557836,yes
+Baseline,Division,64 latents,3,in-range test set,10,0.951,0.9217081946630847,0.9802918053369152,yes
+Baseline,Division,64 latents,4,in-range test set,10,0.8616666666666667,0.8163363328436898,0.9069970004896436,yes
+Baseline,Division,64 latents,5,in-range test set,10,0.8,0.7506814125361017,0.8493185874638984,yes
+Baseline,Division,64 latents,6,longer-length test set,10,0.10875000000000001,0.01639301066861304,0.201106989331387,yes
+Baseline,Division,64 latents,7,longer-length test set,10,0.0125,0.0005773849004889319,0.024422615099511068,yes
+Baseline,Division,64 latents,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,64 latents,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,64 latents,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,64 latents,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,64 latents,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Burn-in,2,in-range test set,10,0.9800000000000001,0.9347568567440361,1.0,yes
+Baseline,Division,Burn-in,3,in-range test set,10,0.962,0.9302222605309631,0.9937777394690368,yes
+Baseline,Division,Burn-in,4,in-range test set,10,0.8949999999999999,0.860330897622869,0.9296691023771309,yes
+Baseline,Division,Burn-in,5,in-range test set,10,0.8433333333333334,0.7830091423253813,0.9036575243412854,yes
+Baseline,Division,Burn-in,6,longer-length test set,10,0.12125,0.03312642799597648,0.2093735720040235,yes
+Baseline,Division,Burn-in,7,longer-length test set,10,0.0075,0.0,0.016138755360341088,yes
+Baseline,Division,Burn-in,8,longer-length test set,10,0.0,0.0,0.0,yes
+Baseline,Division,Burn-in,9,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Burn-in,10,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Burn-in,11,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Burn-in,12,first holdout,10,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,2,in-range test set,8,0.85,0.7317687874203608,0.9682312125796392,yes
+Baseline,Division,Whole episodes,3,in-range test set,8,0.91,0.8745306362261083,0.9454693637738918,yes
+Baseline,Division,Whole episodes,4,in-range test set,8,0.71875,0.6353347283881996,0.8021652716118004,yes
+Baseline,Division,Whole episodes,5,in-range test set,8,0.6625,0.5683647442699905,0.7566352557300094,yes
+Baseline,Division,Whole episodes,6,longer-length test set,8,0.03125,0.011899875673121011,0.05060012432687899,yes
+Baseline,Division,Whole episodes,7,longer-length test set,8,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,8,longer-length test set,8,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,9,first holdout,8,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,10,first holdout,8,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,11,first holdout,8,0.0,0.0,0.0,yes
+Baseline,Division,Whole episodes,12,first holdout,8,0.0,0.0,0.0,yes
+Redesign,Addition,Main,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Main,3,in-range test set,10,0.999,0.9967378428372018,1.0,yes
+Redesign,Addition,Main,4,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Main,5,in-range test set,10,0.9966666666666667,0.9933153227217805,1.0,yes
+Redesign,Addition,Main,6,longer-length test set,10,0.9340909090909092,0.8774332112565014,0.990748606925317,yes
+Redesign,Addition,Main,7,longer-length test set,10,0.7607692307692308,0.6609770102371882,0.8605614513012733,yes
+Redesign,Addition,Main,8,longer-length test set,10,0.005333333333333334,0.0,0.013454726094205414,yes
+Redesign,Addition,Main,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Main,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Main,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Main,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Staged curriculum,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Staged curriculum,3,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Staged curriculum,4,in-range test set,10,0.9985714285714286,0.9964169931782875,1.0,yes
+Redesign,Addition,Staged curriculum,5,in-range test set,10,0.9972222222222221,0.9933599891607774,1.0,yes
+Redesign,Addition,Staged curriculum,6,longer-length test set,10,0.9145454545454544,0.8640364563076507,0.9650544527832582,yes
+Redesign,Addition,Staged curriculum,7,longer-length test set,10,0.7326923076923076,0.5770173907032393,0.888367224681376,yes
+Redesign,Addition,Staged curriculum,8,longer-length test set,10,0.03666666666666667,0.0,0.08390456989724188,yes
+Redesign,Addition,Staged curriculum,9,first holdout,10,0.0002941176470588235,0.0,0.0009594579890582949,yes
+Redesign,Addition,Staged curriculum,10,first holdout,10,0.0002631578947368421,0.0,0.0008584624112626849,yes
+Redesign,Addition,Staged curriculum,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Staged curriculum,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,No utterances,2,in-range test set,10,0.96,0.8996758089920479,1.0,yes
+Redesign,Addition,No utterances,3,in-range test set,10,0.9890000000000001,0.976632621301475,1.0,yes
+Redesign,Addition,No utterances,4,in-range test set,10,0.9864285714285714,0.9659260310222513,1.0,yes
+Redesign,Addition,No utterances,5,in-range test set,10,0.9761111111111112,0.9583329895793383,0.993889232642884,yes
+Redesign,Addition,No utterances,6,longer-length test set,10,0.95,0.9085852287915349,0.991414771208465,yes
+Redesign,Addition,No utterances,7,longer-length test set,10,0.6680769230769231,0.49895737330481527,0.837196472849031,yes
+Redesign,Addition,No utterances,8,longer-length test set,10,0.0,0.0,0.0,yes
+Redesign,Addition,No utterances,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,No utterances,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,No utterances,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,No utterances,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,5×5 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,5×5 view,3,in-range test set,10,0.998,0.9949837904496024,1.0,yes
+Redesign,Addition,5×5 view,4,in-range test set,10,0.9964285714285716,0.9928154734344252,1.0,yes
+Redesign,Addition,5×5 view,5,in-range test set,10,0.9872222222222222,0.9747880474187751,0.9996563970256693,yes
+Redesign,Addition,5×5 view,6,longer-length test set,10,0.9813636363636364,0.9698469958817859,0.992880276845487,yes
+Redesign,Addition,5×5 view,7,longer-length test set,10,0.9673076923076923,0.9439525153793328,0.9906628692360518,yes
+Redesign,Addition,5×5 view,8,longer-length test set,10,0.9570000000000001,0.9310134393928988,0.9829865606071013,yes
+Redesign,Addition,5×5 view,9,first holdout,10,0.9529411764705882,0.9298504687813682,0.9760318841598081,yes
+Redesign,Addition,5×5 view,10,first holdout,10,0.9371052631578948,0.9068356561442598,0.9673748701715298,yes
+Redesign,Addition,5×5 view,11,first holdout,10,0.9147619047619047,0.867884022119664,0.9616397874041454,yes
+Redesign,Addition,5×5 view,12,first holdout,10,0.9028260869565218,0.8599978683401498,0.9456543055728938,yes
+Redesign,Addition,13×13 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,13×13 view,3,in-range test set,10,0.999,0.9967378428372018,1.0,yes
+Redesign,Addition,13×13 view,4,in-range test set,10,0.9978571428571428,0.9930096632225752,1.0,yes
+Redesign,Addition,13×13 view,5,in-range test set,10,0.9972222222222221,0.9929295901718413,1.0,yes
+Redesign,Addition,13×13 view,6,longer-length test set,10,0.3131818181818182,0.20716751678674208,0.4191961195768943,yes
+Redesign,Addition,13×13 view,7,longer-length test set,10,0.0,0.0,0.0,yes
+Redesign,Addition,13×13 view,8,longer-length test set,10,0.0,0.0,0.0,yes
+Redesign,Addition,13×13 view,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,13×13 view,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,13×13 view,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,13×13 view,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,64 latents,2,in-range test set,10,0.9800000000000001,0.9347568567440361,1.0,yes
+Redesign,Addition,64 latents,3,in-range test set,10,0.998,0.9949837904496024,1.0,yes
+Redesign,Addition,64 latents,4,in-range test set,10,0.9978571428571428,0.9953889270399024,1.0,yes
+Redesign,Addition,64 latents,5,in-range test set,10,0.9988888888888889,0.9972132169164458,1.0,yes
+Redesign,Addition,64 latents,6,longer-length test set,10,0.9809090909090908,0.9666282526981645,0.9951899291200171,yes
+Redesign,Addition,64 latents,7,longer-length test set,10,0.8403846153846153,0.7329263773011064,0.9478428534681241,yes
+Redesign,Addition,64 latents,8,longer-length test set,10,0.034,0.0,0.11007919836681525,yes
+Redesign,Addition,64 latents,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,64 latents,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,64 latents,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,64 latents,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Burn-in,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Burn-in,3,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Burn-in,4,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Burn-in,5,in-range test set,10,0.9988888888888889,0.9972132169164458,1.0,yes
+Redesign,Addition,Burn-in,6,longer-length test set,10,0.8963636363636363,0.7494373157773407,1.0,yes
+Redesign,Addition,Burn-in,7,longer-length test set,10,0.7426923076923078,0.5308368071282132,0.9545478082564023,yes
+Redesign,Addition,Burn-in,8,longer-length test set,10,0.005666666666666667,0.0,0.013698101423728643,yes
+Redesign,Addition,Burn-in,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Burn-in,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Burn-in,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Burn-in,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Whole episodes,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Whole episodes,3,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Whole episodes,4,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Addition,Whole episodes,5,in-range test set,10,0.9977777777777778,0.9944264338328915,1.0,yes
+Redesign,Addition,Whole episodes,6,longer-length test set,10,0.9077272727272726,0.7926215783401068,1.0,yes
+Redesign,Addition,Whole episodes,7,longer-length test set,10,0.6819230769230769,0.40487853065889673,0.958967623187257,yes
+Redesign,Addition,Whole episodes,8,longer-length test set,10,0.004333333333333333,0.0,0.012520581537721143,yes
+Redesign,Addition,Whole episodes,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Whole episodes,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Whole episodes,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Addition,Whole episodes,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Main,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,Main,3,in-range test set,10,0.9949999999999999,0.9892408297597726,1.0,yes
+Redesign,Subtraction,Main,4,in-range test set,10,0.9862500000000001,0.9707907766268438,1.0,yes
+Redesign,Subtraction,Main,5,in-range test set,10,0.977,0.956752605171549,0.9972473948284509,yes
+Redesign,Subtraction,Main,6,longer-length test set,10,0.9125,0.8858032203765855,0.9391967796234144,yes
+Redesign,Subtraction,Main,7,longer-length test set,10,0.7057142857142857,0.6448824756725687,0.7665460957560027,yes
+Redesign,Subtraction,Main,8,longer-length test set,10,0.01625,0.0005909261081911699,0.03190907389180883,yes
+Redesign,Subtraction,Main,9,first holdout,10,0.002777777777777778,0.0006831878122238867,0.0048723677433316695,yes
+Redesign,Subtraction,Main,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Main,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Main,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Staged curriculum,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,Staged curriculum,3,in-range test set,10,0.9983333333333334,0.9945630713953364,1.0,yes
+Redesign,Subtraction,Staged curriculum,4,in-range test set,10,0.9962500000000001,0.9919306223198295,1.0,yes
+Redesign,Subtraction,Staged curriculum,5,in-range test set,10,0.9869999999999999,0.9794218672928167,0.9945781327071831,yes
+Redesign,Subtraction,Staged curriculum,6,longer-length test set,10,0.905,0.8811216743926856,0.9288783256073144,yes
+Redesign,Subtraction,Staged curriculum,7,longer-length test set,10,0.6214285714285714,0.522611827491891,0.7202453153652519,yes
+Redesign,Subtraction,Staged curriculum,8,longer-length test set,10,0.030625000000000003,0.0,0.06241126539677862,yes
+Redesign,Subtraction,Staged curriculum,9,first holdout,10,0.002777777777777778,0.0006831878122238867,0.0048723677433316695,yes
+Redesign,Subtraction,Staged curriculum,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Staged curriculum,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Staged curriculum,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,No utterances,2,in-range test set,10,0.9800000000000001,0.9347568567440361,1.0,yes
+Redesign,Subtraction,No utterances,3,in-range test set,10,0.9866666666666667,0.9743530427403607,0.9989802905929727,yes
+Redesign,Subtraction,No utterances,4,in-range test set,10,0.98125,0.9715915778866433,0.9909084221133566,yes
+Redesign,Subtraction,No utterances,5,in-range test set,10,0.959,0.9218366139475889,0.9961633860524111,yes
+Redesign,Subtraction,No utterances,6,longer-length test set,10,0.9324999999999999,0.8980307870383435,0.9669692129616563,yes
+Redesign,Subtraction,No utterances,7,longer-length test set,10,0.7671428571428571,0.6376704314529973,0.896615282832717,yes
+Redesign,Subtraction,No utterances,8,longer-length test set,10,0.00625,0.0002886924502444677,0.012211307549755534,yes
+Redesign,Subtraction,No utterances,9,first holdout,10,0.0011111111111111111,0.0,0.0027867830835542244,yes
+Redesign,Subtraction,No utterances,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,No utterances,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,No utterances,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,5×5 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,5×5 view,3,in-range test set,10,0.9949999999999999,0.9892408297597726,1.0,yes
+Redesign,Subtraction,5×5 view,4,in-range test set,10,0.9925,0.9828876804033986,1.0,yes
+Redesign,Subtraction,5×5 view,5,in-range test set,10,0.985,0.9772732623093147,0.9927267376906853,yes
+Redesign,Subtraction,5×5 view,6,longer-length test set,10,0.9625,0.9501703531340254,0.9748296468659746,yes
+Redesign,Subtraction,5×5 view,7,longer-length test set,10,0.8971428571428571,0.8640107507254958,0.9302749635602184,yes
+Redesign,Subtraction,5×5 view,8,longer-length test set,10,0.865625,0.8302160123889649,0.901033987611035,yes
+Redesign,Subtraction,5×5 view,9,first holdout,10,0.835,0.7950795110294379,0.8749204889705621,yes
+Redesign,Subtraction,5×5 view,10,first holdout,10,0.7895,0.7396683180304043,0.8393316819695956,yes
+Redesign,Subtraction,5×5 view,11,first holdout,10,0.7727272727272727,0.7208369770646075,0.8246175683899379,yes
+Redesign,Subtraction,5×5 view,12,first holdout,10,0.75125,0.6855695733579196,0.8169304266420804,yes
+Redesign,Subtraction,13×13 view,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,13×13 view,3,in-range test set,10,0.9966666666666667,0.9916396507493374,1.0,yes
+Redesign,Subtraction,13×13 view,4,in-range test set,10,0.9974999999999999,0.9937297380620029,1.0,yes
+Redesign,Subtraction,13×13 view,5,in-range test set,10,0.984,0.9664126272068586,1.0,yes
+Redesign,Subtraction,13×13 view,6,longer-length test set,10,0.34833333333333333,0.19718809296531312,0.4994785737013535,yes
+Redesign,Subtraction,13×13 view,7,longer-length test set,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,13×13 view,8,longer-length test set,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,13×13 view,9,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,13×13 view,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,13×13 view,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,13×13 view,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,64 latents,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,64 latents,3,in-range test set,10,0.9949999999999999,0.9892408297597726,1.0,yes
+Redesign,Subtraction,64 latents,4,in-range test set,10,0.99375,0.9850599756117494,1.0,yes
+Redesign,Subtraction,64 latents,5,in-range test set,10,0.982,0.9582025080474563,1.0,yes
+Redesign,Subtraction,64 latents,6,longer-length test set,10,0.9266666666666667,0.9031885648048442,0.9501447685284893,yes
+Redesign,Subtraction,64 latents,7,longer-length test set,10,0.7364285714285714,0.6469011518896096,0.8259559909675332,yes
+Redesign,Subtraction,64 latents,8,longer-length test set,10,0.030000000000000006,0.0,0.07328623593740477,yes
+Redesign,Subtraction,64 latents,9,first holdout,10,0.002777777777777778,0.0006831878122238867,0.0048723677433316695,yes
+Redesign,Subtraction,64 latents,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,64 latents,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,64 latents,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Burn-in,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,Burn-in,3,in-range test set,10,0.9949999999999999,0.9836892141860089,1.0,yes
+Redesign,Subtraction,Burn-in,4,in-range test set,10,0.9925,0.984959476124006,1.0,yes
+Redesign,Subtraction,Burn-in,5,in-range test set,10,0.975,0.9497083140409758,1.0,yes
+Redesign,Subtraction,Burn-in,6,longer-length test set,10,0.8783333333333333,0.8312931141484774,0.9253735525181892,yes
+Redesign,Subtraction,Burn-in,7,longer-length test set,10,0.6807142857142857,0.5135189595364008,0.8479096118921706,yes
+Redesign,Subtraction,Burn-in,8,longer-length test set,10,0.03875,0.0007656634817382116,0.07673433651826178,yes
+Redesign,Subtraction,Burn-in,9,first holdout,10,0.0038888888888888888,0.001206504933704537,0.0065712728440732405,yes
+Redesign,Subtraction,Burn-in,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Burn-in,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Burn-in,12,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Whole episodes,2,in-range test set,10,1.0,1.0,1.0,yes
+Redesign,Subtraction,Whole episodes,3,in-range test set,10,0.9949999999999999,0.9892408297597726,1.0,yes
+Redesign,Subtraction,Whole episodes,4,in-range test set,10,0.9962500000000001,0.9919306223198295,1.0,yes
+Redesign,Subtraction,Whole episodes,5,in-range test set,10,0.985,0.9727249164622087,0.9972750835377913,yes
+Redesign,Subtraction,Whole episodes,6,longer-length test set,10,0.905,0.8726889553994425,0.9373110446005576,yes
+Redesign,Subtraction,Whole episodes,7,longer-length test set,10,0.6907142857142856,0.5354668836450163,0.845961687783555,yes
+Redesign,Subtraction,Whole episodes,8,longer-length test set,10,0.08499999999999999,0.0,0.1832531273774942,yes
+Redesign,Subtraction,Whole episodes,9,first holdout,10,0.002777777777777778,0.0006831878122238867,0.0048723677433316695,yes
+Redesign,Subtraction,Whole episodes,10,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Whole episodes,11,first holdout,10,0.0,0.0,0.0,yes
+Redesign,Subtraction,Whole episodes,12,first holdout,10,0.0,0.0,0.0,yes

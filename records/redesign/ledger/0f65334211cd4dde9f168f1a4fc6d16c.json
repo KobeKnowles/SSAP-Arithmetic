@@ -1,0 +1,37 @@
+{
+ "id": "0f65334211cd4dde9f168f1a4fc6d16c",
+ "configuration": {
+  "operation": "addition",
+  "protocol": "D0",
+  "utterances": "U1",
+  "view": "9x9",
+  "latents": "16",
+  "batches": "burn-in"
+ },
+ "run": 9,
+ "wave": 1,
+ "seed": 109,
+ "sub_seeds": {
+  "initialisation": 3369702751,
+  "training_stream": 2298465555,
+  "window_offsets": 1815729419,
+  "batch_order": 4046858321
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-26T04:45:21.737008+00:00",
+ "status": "completed",
+ "interruptions": [],
+ "ended": "2026-11-26T04:52:50.916551+00:00",
+ "stage": "all",
+ "outcome": "mastery",
+ "checkpoint": "best/best-all/144",
+ "phase": null,
+ "resources": {
+  "device": "NVIDIA GeForce RTX 4090",
+  "wall_clock_seconds": 447.43480517796706,
+  "peak_memory_bytes": 12861965312
+ },
+ "invalidation": null
+}

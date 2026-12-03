@@ -1,0 +1,17 @@
+Group,Setting,Value,Unit,Set in
+Optimisation,Batch,64,windows,configs/baseline/run.yaml: batches
+Optimisation,Window,40,steps,configs/baseline/run.yaml: batches
+Optimisation,Learning rate,0.0003,,configs/main.yaml
+Optimisation,Learning-rate rise,50,updates,configs/baseline/run.yaml: model
+Optimisation,Weight decay,0.1,,AgentSettings (src/ssap_arithmetic/models/torch/agent/settings.py)
+Optimisation,Gradient-norm clip,1.0,,AgentSettings (src/ssap_arithmetic/models/torch/agent/settings.py)
+Optimisation,Weight of the utterance loss,1.0,,configs/baseline/run.yaml: model
+Agent,Width,128,,configs/baseline/run.yaml: model
+Agent,Working-memory blocks,1,,configs/baseline/run.yaml: model
+Agent,Working-memory latents,16,,configs/baseline/run.yaml: model
+Agent,Short-term memory,16,entries,configs/baseline/run.yaml: model
+Agent,Utterance length,14,characters,data/specifications/baseline.yaml
+Stopping,Validation interval,4000,training problems,configs/shared/curricula.yaml
+Stopping,Warm-up,20000,problems,configs/shared/curricula.yaml
+Stopping,Patience,8,validations,configs/shared/curricula.yaml
+Stopping,Cap,200000,problems,configs/shared/curricula.yaml

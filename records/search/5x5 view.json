@@ -1,0 +1,136 @@
+{
+ "configuration": "5x5 view",
+ "rule": {
+  "score": "validation.exact_equal",
+  "evaluations": 3,
+  "delta": 0.05,
+  "rates": [
+   "1e-4",
+   "3e-4",
+   "1e-3"
+  ]
+ },
+ "settings": [
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "1e-4",
+   "score": 0.465955908878703,
+   "executions": {
+    "multiplication": {
+     "entry": "20cea4f38a4e4ffca1bc57c8d09c73b1",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6372835497835497,
+     "seconds": 8160.921171544003
+    },
+    "division": {
+     "entry": "97ecf3d5bcb0404f9b49868f424164e8",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.29462826797385616,
+     "seconds": 14918.17645616224
+    }
+   }
+  },
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "3e-4",
+   "score": 0.40698104999575585,
+   "executions": {
+    "multiplication": {
+     "entry": "cdcaf0f34c36457c9e830767102f8240",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6499098124098124,
+     "seconds": 8289.316125264013
+    },
+    "division": {
+     "entry": "e26f149c250f4095b61b98b195ad4b95",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.16405228758169935,
+     "seconds": 14787.970649679191
+    }
+   }
+  },
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "1e-3",
+   "score": 0.3209325396825397,
+   "executions": {
+    "multiplication": {
+     "entry": "3a23a25606e94cea9d371369b8b5b666",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.6390873015873016,
+     "seconds": 8304.051842012006
+    },
+    "division": {
+     "entry": "ebcb236a75e747d9b924aed7e7e8426b",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.002777777777777778,
+     "seconds": 14168.126223888714
+    }
+   }
+  },
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "3e-5",
+   "score": 0.30025186210847976,
+   "executions": {
+    "multiplication": {
+     "entry": "75a17a8c913e4302a2e17e45e3c8cde8",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5142496392496393,
+     "seconds": 8498.219627206214
+    },
+    "division": {
+     "entry": "1d26c49856224ced8c02c6254336b059",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.08625408496732027,
+     "seconds": 12557.077300388366
+    }
+   }
+  }
+ ],
+ "best": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "1e-4"
+ },
+ "edge_rates": "3e-5",
+ "eligible": [
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "1e-4"
+  }
+ ],
+ "selected": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "1e-4"
+ },
+ "executions": 8,
+ "gpu_hours": 24.912183165595764,
+ "main": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ }
+}

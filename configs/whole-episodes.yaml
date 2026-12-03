@@ -1,0 +1,7 @@
+# Whole episodes: the main configuration, trained on whole episodes in draw order, 32
+# problems an update.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: whole episodes
+factors: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: episodes}
+learning_rate: 3.0e-4

@@ -1,0 +1,37 @@
+{
+ "id": "c37f1fef6a8540dcbea7dc7fa605e620",
+ "configuration": {
+  "operation": "multiplication",
+  "protocol": "D0",
+  "utterances": "U1",
+  "view": "13x13",
+  "latents": "16",
+  "batches": "windows"
+ },
+ "run": 3,
+ "wave": 1,
+ "seed": 103,
+ "sub_seeds": {
+  "initialisation": 3242533414,
+  "training_stream": 4231901418,
+  "window_offsets": 1851967815,
+  "batch_order": 1056668846
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-23T01:50:02.653508+00:00",
+ "status": "failed",
+ "interruptions": [],
+ "ended": "2026-11-23T01:56:42.409785+00:00",
+ "stage": null,
+ "outcome": "OutOfMemoryError: CUDA out of memory. Tried to allocate 568.00 MiB. GPU 0 has a total capacity of 23.52 GiB of which 559.44 MiB is free. Including non-PyTorch memory, this process has 22.81 GiB memory in use. Of the allocated memory 21.33 GiB is allocated by PyTorch, with 773.34 MiB allocated in private pools (e.g., CUDA Graphs), and 604.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+ "checkpoint": null,
+ "phase": null,
+ "resources": null,
+ "invalidation": {
+  "fault": "out-of-memory",
+  "reason": "CUDA out of memory 6 minutes in on an RTX 4090 (23.52 GiB; this process held 22.81 GiB): the configuration needs more than a 24 GB card. Identified from the entry's error, not from outcomes; the run was started again with the same seed on a larger GPU.",
+  "at": "2026-11-27T05:42:01.684188+00:00"
+ }
+}

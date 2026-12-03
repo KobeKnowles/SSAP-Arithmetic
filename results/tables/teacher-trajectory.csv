@@ -1,0 +1,66 @@
+Problem,View,Utterances,Step,Utterance,Action,Kept without utterances
+47+5,9×9,with,1,add from right,NoOp,no
+47+5,9×9,with,2,7+5=12,NoOp,no
+47+5,9×9,with,3,move arm 2 -2,"MoveArm(2,-2)",yes
+47+5,9×9,with,4,write 2,Write(2),yes
+47+5,9×9,with,5,carry 1,NoOp,no
+47+5,9×9,with,6,move arm 1 2,"MoveArm(1,2)",yes
+47+5,9×9,with,7,write 1,Write(1),yes
+47+5,9×9,with,8,4+0+1=5,NoOp,no
+47+5,9×9,with,9,move arm 1 -2,"MoveArm(1,-2)",yes
+47+5,9×9,with,10,write 5,Write(5),yes
+47+5,9×9,with,11,carry 0,NoOp,no
+47+5,9×9,with,12,submit,Submit,yes
+47+5,9×9,without,1,,"MoveArm(2,-2)",
+47+5,9×9,without,2,,Write(2),
+47+5,9×9,without,3,,"MoveArm(1,2)",
+47+5,9×9,without,4,,Write(1),
+47+5,9×9,without,5,,"MoveArm(1,-2)",
+47+5,9×9,without,6,,Write(5),
+47+5,9×9,without,7,,Submit,
+123456+789,5×5,with,1,add from right,NoOp,
+123456+789,5×5,with,2,find end,NoOp,
+123456+789,5×5,with,3,move E,MoveBody(E),
+123456+789,5×5,with,4,move E,MoveBody(E),
+123456+789,5×5,with,5,move E,MoveBody(E),
+123456+789,5×5,with,6,move E,MoveBody(E),
+123456+789,5×5,with,7,move E,MoveBody(E),
+123456+789,5×5,with,8,end empty,NoOp,
+123456+789,5×5,with,9,6+9=15,NoOp,
+123456+789,5×5,with,10,move arm 1 -2,"MoveArm(1,-2)",
+123456+789,5×5,with,11,write 5,Write(5),
+123456+789,5×5,with,12,carry 1,NoOp,
+123456+789,5×5,with,13,move arm 0 2,"MoveArm(0,2)",
+123456+789,5×5,with,14,write 1,Write(1),
+123456+789,5×5,with,15,5+8+1=14,NoOp,
+123456+789,5×5,with,16,move arm 0 -2,"MoveArm(0,-2)",
+123456+789,5×5,with,17,write 4,Write(4),
+123456+789,5×5,with,18,carry 1,NoOp,
+123456+789,5×5,with,19,move arm -1 2,"MoveArm(-1,2)",
+123456+789,5×5,with,20,write 1,Write(1),
+123456+789,5×5,with,21,4+7+1=12,NoOp,
+123456+789,5×5,with,22,move arm -1 -2,"MoveArm(-1,-2)",
+123456+789,5×5,with,23,write 2,Write(2),
+123456+789,5×5,with,24,carry 1,NoOp,
+123456+789,5×5,with,25,move arm -2 2,"MoveArm(-2,2)",
+123456+789,5×5,with,26,write 1,Write(1),
+123456+789,5×5,with,27,3+0+1=4,NoOp,
+123456+789,5×5,with,28,move arm -2 -2,"MoveArm(-2,-2)",
+123456+789,5×5,with,29,write 4,Write(4),
+123456+789,5×5,with,30,carry 0,NoOp,
+123456+789,5×5,with,31,find a,NoOp,
+123456+789,5×5,with,32,move W,MoveBody(W),
+123456+789,5×5,with,33,a 2,NoOp,
+123456+789,5×5,with,34,2+0=2,NoOp,
+123456+789,5×5,with,35,write 2,Write(2),
+123456+789,5×5,with,36,carry 0,NoOp,
+123456+789,5×5,with,37,find a,NoOp,
+123456+789,5×5,with,38,move W,MoveBody(W),
+123456+789,5×5,with,39,a 1,NoOp,
+123456+789,5×5,with,40,1+0=1,NoOp,
+123456+789,5×5,with,41,write 1,Write(1),
+123456+789,5×5,with,42,carry 0,NoOp,
+123456+789,5×5,with,43,find a,NoOp,
+123456+789,5×5,with,44,move W,MoveBody(W),
+123456+789,5×5,with,45,a empty,NoOp,
+123456+789,5×5,with,46,submit,Submit,

@@ -1,0 +1,88 @@
+# The paper's run settings: what src/ssap_arithmetic/study/run.py's `paper_run` needs beyond the
+# run itself, shared by every run of design.yaml:
+#
+#   launch(design.yaml, paper_run(load_config("configs/baseline/run.yaml")), ...)
+#
+# Every path is relative to the repository's root, where runs are started from.
+#
+# The model is the agent (src/ssap_arithmetic/models/torch/agent/), `agent` in SSAPling's models
+# registry, collated by `steps`.
+#
+# - Batch construction is a factor of the design (`batches`): the main configuration trains on
+#   40-step windows from fresh memory, 64 a batch, drawn in blocks of 1,000 problems; the
+#   burn-in variation puts up to W earlier steps before each window; the whole-episode variation
+#   is the same stage with no window and no shuffle, 32 problems an update, with the model's
+#   `window` cutting the gradient (every W steps, the losses of the last W steps are
+#   backpropagated through the last 2W steps). It draws blocks of 1,000 as windows do (problems
+#   left over at a block's end join the next block), so every configuration counts problems by
+#   block.
+# - `latents` is a factor of the design too (`levels`): 16, or 64 in the working-memory variation.
+# - The search (configs/search/) selects d, wm_layers and each configuration's learning
+#   rate. It reads this file, with its own levels over it. Its record of the main
+#   configuration (records/search/main.json) selected d 128, wm_layers 1 and 3e-4.
+# - S, stm_context, is 16, fixed by design.
+# - Precision: strict fp32 in every run (models/torch/device.py's computing("fp32"), which
+#   switches TF32 off), so GPUs of different kinds compute alike up to rounding.
+# - No NoOp cap: the step limit bounds a run of thoughts.
+# - A learning rate per configuration (each variation uses its own learning rate from the same
+#   search): each configuration file's (configs/<name>.yaml), which the design names, so no rate
+#   is set here.
+# - `draws`, 10,000: how many of the training stream's draws the protected-sources guard tests
+#   (a check of the stream, which rejects reserved sources itself; it changes nothing in
+#   training).
+
+model:
+  name: agent
+  settings:
+    d: 128                          # the search's selection (records/search/main.json)
+    heads: 4
+    latents: 16                     # the main configuration's; the design's `latents` sets it
+    wm_layers: 1                    # working-memory blocks: the search's selection (main.json)
+    stm_context: 16                 # S, STM's window in entries: 16, fixed by design
+    window: 40                      # W: the model's gradient window, which whole episodes use;
+                                    # a 40-step window is one chunk, a burn-in's 80 steps two
+    utterance_weight: 1.0           # λ, L_TC's weight: 1, fixed by design
+    warmup: 50                      # updates over which the learning rate rises
+  condition: [fov, utterances, max_utterance_length, noop, end]  # copied from the workspace
+  seeds:                            # its setting: the run's sub-seed that sets it
+    seed: initialisation
+collator:                           # in SSAPling's collators registry
+  name: steps
+  condition: [fov, max_utterance_length]
+batches:                            # the design's `batches` levels: each a training stage
+  windows:                          # the main configuration: W 40, 64 windows a batch
+    stage: learn_from_windows
+    settings: {block: 1000, window: 40, batch_size: 64}
+  burn-in:                          # each window preceded by up to W earlier steps, no targets
+    stage: learn_from_windows
+    settings: {block: 1000, window: 40, batch_size: 64, burn_in: 40}
+  episodes:                         # whole episodes: uncut, in draw order, the next 32
+    stage: learn_from_windows       # problems an update; those a block leaves over join the next
+    settings: {block: 1000, window: null, shuffle: false, batch_size: 32}
+levels:                             # other design factors' levels, as model settings
+  latents: {"16": {latents: 16}, "64": {latents: 64}}
+batch_size: 32                      # learn_from_teacher's problems per update: no configuration
+                                    # of the paper's design uses that stage
+workers: 8                          # processes that make demonstrations: speed only, the
+                                    # demonstrations are the same with any number
+operand_digits: null                # every length pair of the formation range
+draws: 10000                        # protected-sources: the training stream's draws it tests
+protocols: configs/shared/curricula.yaml
+validation: configs/shared/validation.yaml
+finals:                             # each name: the file holding its test, keyed by the name
+  in-range: configs/shared/testing.yaml
+  longer-length: configs/shared/testing.yaml
+  shortest: configs/shared/validation.yaml
+# The records the checks on reporting choices need.
+parameters:                         # stored parameters: each main-configuration run stores its
+                                    # parameters at every validation
+  configurations: ["D0 U1 9x9 16 windows"]   # the main configuration's identifiers
+  finals: [in-range, longer-length]          # test-stored-checkpoints tests each one on these,
+  where: {group: uniform}                      # over their uniform-sample problems, at the usual
+                                               # step limit
+double_limit:                             # the longer step limit, in baseline runs: the problems
+  finals: [in-range, longer-length]          # of these finals that ended without a submission
+  step_limit: {times_teacher_steps: 3}       # are run again, up to three times the teacher's steps
+guards: configs/shared/guards.yaml
+collections: data
+specification: data/specifications/baseline.yaml

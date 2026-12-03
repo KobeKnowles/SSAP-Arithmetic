@@ -1,0 +1,6 @@
+# The 13x13 view: the main configuration, seeing 13x13 cells around the hand.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: 13x13 view
+factors: {protocol: D0, utterances: U1, view: 13x13, latents: "16", batches: windows}
+learning_rate: 3.0e-4

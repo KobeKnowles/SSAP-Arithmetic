@@ -1,0 +1,230 @@
+fields:
+  quotient:
+    at: ['len(a)', 2]
+    grows: left
+    length: len(a)
+    note: the quotient, over the line, one digit over each digit of a, a 0 included; its first empty cell shows the digit of a to bring down next
+  b:
+    at: [-1, 0]
+    grows: left
+    holds: b
+    note: the divisor b, left of the bracket, ending next to it
+  a:
+    at: ['len(a)', 0]
+    grows: left
+    holds: a
+    note: the dividend a, right of the bracket
+  ab:
+    at: ['len(a) + 1', 0]
+    grows: right
+    length: 1
+    note: "a against b, right of a, '<' when a < b (then q = 0 and r = a), else '>' or '='"
+  borrows:
+    at: ['len(a)', -3]
+    grows: left
+    length: len(b) + 1
+    note: the subtraction's borrows, over v's digits, as in subtraction's layout
+  v:
+    at: ['len(a)', -4]
+    grows: left
+    length: len(b) + 1
+    note: v, the partial dividend, right-aligned under a's ones digit and level with m1; r moved up one column left, then the next digit of a in its ones cell (v < 10b, so len(b) + 1 cells hold it)
+  s:
+    at: ['len(a)', -5]
+    grows: left
+    length: len(b) + 1
+    note: s, the multiple the quotient digit takes, copied from the table (m0's 0 when the digit is 0), under v
+  remainder:
+    at: ['len(a)', -7]
+    grows: left
+    length: len(b) + 1
+    note: r = v - s, under the subtraction's line; moved up into v before the next digit comes down; the last is the answer's remainder, leading zeros kept
+  addcarry:
+    at: ['len(a) + len(b) + 3', 2]
+    grows: left
+    length: len(b) + 1
+    note: the addition's carries, over its top number's digits but the ones, and one more on the left, as in addition's layout
+  top:
+    at: ['len(a) + len(b) + 4', 1]
+    grows: left
+    length: len(b) + 1
+    note: the addition's top number, the multiple above the one being formed, copied from the table
+  addb:
+    at: ['len(a) + len(b) + 4', 0]
+    grows: left
+    holds: b
+    note: b, under the addition's top, written at reset, so no step copies it; every multiple adds it
+  sum:
+    at: ['len(a) + len(b) + 4', -2]
+    grows: left
+    length: len(b) + 2
+    note: the addition's sum, the multiple being formed; moved down into its row once the top and carries are cleared
+  m1:
+    at: ['len(a) + len(b) + 4', -4]
+    grows: left
+    holds: b
+    note: m1 = b, written at reset (the first sum, 0 + b), level with v
+  m2:
+    at: ['len(a) + len(b) + 4', -5]
+    grows: left
+    length: len(b) + 1
+    note: m2 = m1 + b, empty until a digit first needs it, then kept
+  m3:
+    at: ['len(a) + len(b) + 4', -6]
+    grows: left
+    length: len(b) + 1
+    note: m3 = m2 + b, empty until a digit first needs it, then kept
+  m4:
+    at: ['len(a) + len(b) + 4', -7]
+    grows: left
+    length: len(b) + 1
+    note: m4 = m3 + b, empty until a digit first needs it, then kept
+  m5:
+    at: ['len(a) + len(b) + 4', -8]
+    grows: left
+    length: len(b) + 1
+    note: m5 = m4 + b, empty until a digit first needs it, then kept
+  m6:
+    at: ['len(a) + len(b) + 4', -9]
+    grows: left
+    length: len(b) + 1
+    note: m6 = m5 + b, empty until a digit first needs it, then kept
+  m7:
+    at: ['len(a) + len(b) + 4', -10]
+    grows: left
+    length: len(b) + 1
+    note: m7 = m6 + b, empty until a digit first needs it, then kept
+  m8:
+    at: ['len(a) + len(b) + 4', -11]
+    grows: left
+    length: len(b) + 1
+    note: m8 = m7 + b, empty until a digit first needs it, then kept
+  m9:
+    at: ['len(a) + len(b) + 4', -12]
+    grows: left
+    length: len(b) + 1
+    note: m9 = m8 + b, empty until a digit first needs it, then kept, the last (a quotient digit stops at 9)
+  vs1:
+    at: ['len(a) + 3', -4]
+    grows: right
+    length: 1
+    note: "v against m1, left of it, read v ? m1, '>' or '=' when m1 fits, '<' when it doesn't; erased after each digit"
+  vs2:
+    at: ['len(a) + 3', -5]
+    grows: right
+    length: 1
+    note: v against m2, as v against m1
+  vs3:
+    at: ['len(a) + 3', -6]
+    grows: right
+    length: 1
+    note: v against m3, as v against m1
+  vs4:
+    at: ['len(a) + 3', -7]
+    grows: right
+    length: 1
+    note: v against m4, as v against m1
+  vs5:
+    at: ['len(a) + 3', -8]
+    grows: right
+    length: 1
+    note: v against m5, as v against m1
+  vs6:
+    at: ['len(a) + 3', -9]
+    grows: right
+    length: 1
+    note: v against m6, as v against m1
+  vs7:
+    at: ['len(a) + 3', -10]
+    grows: right
+    length: 1
+    note: v against m7, as v against m1
+  vs8:
+    at: ['len(a) + 3', -11]
+    grows: right
+    length: 1
+    note: v against m8, as v against m1
+  vs9:
+    at: ['len(a) + 3', -12]
+    grows: right
+    length: 1
+    note: v against m9, as v against m1
+marks:
+- at: [0, 0]
+  symbol: ')'
+  note: the bracket, between b and a, where the body starts
+- at: ['len(a)', 1]
+  grows: left
+  length: len(a)
+  symbol: '-'
+  note: the line over a, from the bracket's right to a's ones digit
+- at: ['len(a) - len(b) - 1', -5]
+  symbol: '-'
+  note: the minus, on s's row, one left of the work area, as in subtraction's layout
+- at: ['len(a)', -6]
+  grows: left
+  length: len(b) + 2
+  symbol: '-'
+  note: the subtraction's line, from under the minus to the ones column
+- at: ['len(a) - len(b) - 1', -7]
+  symbol: r
+  note: r, left of the remainder, under the minus; beside r's first digit when r fills the work area, so that digit (always 0) drops
+- at: ['len(a) + 3', 0]
+  symbol: '+'
+  note: the addition's +, one left of its top number's widest first digit, as in addition's layout
+- at: ['len(a) + len(b) + 4', -1]
+  grows: left
+  length: len(b) + 2
+  symbol: '-'
+  note: the addition's line, from under the + to the ones column
+- at: ['len(a) + len(b) + 4', -3]
+  symbol: '0'
+  note: m0 = 0, the multiple a quotient digit of 0 takes
+- at: ['len(a) + 2', -3]
+  symbol: '0'
+  note: the label of m0, beside its mark, the quotient digit when m0 is the last multiple that fits
+- at: ['len(a) + 2', -4]
+  symbol: '1'
+  note: the label of m1, beside its mark, the quotient digit when m1 is the last multiple that fits
+- at: ['len(a) + 2', -5]
+  symbol: '2'
+  note: the label of m2, beside its mark, the quotient digit when m2 is the last multiple that fits
+- at: ['len(a) + 2', -6]
+  symbol: '3'
+  note: the label of m3, beside its mark, the quotient digit when m3 is the last multiple that fits
+- at: ['len(a) + 2', -7]
+  symbol: '4'
+  note: the label of m4, beside its mark, the quotient digit when m4 is the last multiple that fits
+- at: ['len(a) + 2', -8]
+  symbol: '5'
+  note: the label of m5, beside its mark, the quotient digit when m5 is the last multiple that fits
+- at: ['len(a) + 2', -9]
+  symbol: '6'
+  note: the label of m6, beside its mark, the quotient digit when m6 is the last multiple that fits
+- at: ['len(a) + 2', -10]
+  symbol: '7'
+  note: the label of m7, beside its mark, the quotient digit when m7 is the last multiple that fits
+- at: ['len(a) + 2', -11]
+  symbol: '8'
+  note: the label of m8, beside its mark, the quotient digit when m8 is the last multiple that fits
+- at: ['len(a) + 2', -12]
+  symbol: '9'
+  note: the label of m9, beside its mark, the quotient digit when m9 is the last multiple that fits
+answer: [quotient, remainder]
+examples:
+- inputs: {a: 987, b: 32}
+  note: the worked example, 030 r 027, a 0 digit, three multiples formed, a remainder with its leading 0
+- inputs: {a: 1234, b: 5}
+  note: a one-digit divisor, the narrowest work area and table, 0246 r 04
+- inputs: {a: 7, b: 9}
+  note: single digits, a < b, the smallest layout
+- inputs: {a: 47, b: 123}
+  note: a < b with b longer, the work area reaching left of the bracket
+- inputs: {a: 9, b: 1}
+  note: a quotient digit of 9, every multiple formed
+- inputs: {a: 1005, b: 5}
+  note: internal quotient zeros
+- inputs: {a: 123456789012, b: 987654}
+  note: the largest main problem, 12 digits by 6
+- inputs: {a: 123456789012, b: 123456789013}
+  note: supplementary a < b at 12 digits, the widest table

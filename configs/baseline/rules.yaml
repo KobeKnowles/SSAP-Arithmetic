@@ -1,0 +1,82 @@
+# The paper's analysis rules, read by `ssap-arithmetic analyse` through analysis.yaml's `rules`:
+# what its tables and its tally of reporting choices are computed by.
+# src/ssap_arithmetic/evidence/rules.py, reporting_choices.py and report.py say what each
+# setting does.
+
+reaching: 0.99            # the runs reaching it: a run's equal-weight accuracy at or above it
+delta: 0.05               # δ: one problem in each twenty-problem length-pair sample
+at_least: 20              # a configuration's mean efficiency or agreement on a collection takes
+                          # the runs with at least 20 correct problems
+
+main: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+by: operation             # every claim is per operation
+variations:               # each with the main configuration's predicted primary effect against
+                          # it
+  D1: {factor: protocol, level: D1, predicted: equal_or_higher}
+  U0: {factor: utterances, level: U0, predicted: higher}
+  5x5 view: {factor: view, level: 5x5, predicted: equal_or_higher}
+  13x13 view: {factor: view, level: 13x13, predicted: equal_or_higher}
+  64 latents: {factor: latents, level: "64", predicted: equal_or_higher}
+  burn-in: {factor: batches, level: burn-in, predicted: equal_or_higher}
+  whole episodes: {factor: batches, level: episodes, predicted: higher}
+
+collections:              # the problems file's tables
+  range: in-range         # the formation range: larger problems are read against it, and
+                          # conclusions fall back to it at floor
+  beyond: longer-length   # read by length
+  holdout: holdout-1      # the first holdout, once its test has run
+group: uniform
+
+accuracy:                 # each collection's primary accuracy in the per-run records
+  in-range: in_range_accuracy
+  longer-length: longer_length_accuracy
+shortest: shortest_accuracy                # the shortest problems' accuracy
+costs:                    # the results tables' costs, by the paper's names
+  training_problems: problems_total
+  supervised_steps: generated_steps_total
+  processed_steps: trained_steps_total
+  updates: updates_total
+seconds: wall_clock_seconds
+device: device
+grouped:                  # division by divisor length (other operations have no such group),
+                          # from the problems tables: at each divisor length, the equal-weight
+                          # mean of its uniform-sample length pairs' accuracies (the per-run
+                          # records' *_by_divisor_length pool the problems). Entry 1 of a
+                          # division pair is the divisor's length.
+  in-range by divisor length: {collection: in-range, entry: 1, levels: [division]}
+  longer-length by divisor length: {collection: longer-length, entry: 1, levels: [division]}
+  # The first holdout's, once its results are in; until then it is left out, and the
+  # grouping is the two above.
+  holdout by divisor length: {collection: holdout-1, entry: 1, levels: [division]}
+
+share:                    # for the U0 comparison: the utterance-only steps, which U0 lacks, as
+  variation: U0           # a share of the main configuration's steps: per seed pair,
+                          # 1 - workspace / steps of the main run
+  training: {steps: generated_steps_total, workspace: workspace_steps_total}    # supervised steps
+  testing: {steps: steps, workspace: workspace steps}     # the comparison figure's U0 measures:
+                                                          # the agent's steps on the problems
+                                                          # both agents solve
+
+comparisons: variations   # figures.yaml's forest: its numbers are the comparisons'
+cost: processed steps     # its panel of the cost ratio each comparison reports
+
+reporting_choices:
+  runs: 3                 # the best of runs 1 to 3
+  double_limit: double-limit          # the problems file's double-limit-<final> tables
+  aggregate: exact_equal  # a stored parameter set's accuracy
+  stopping:               # the declared rule (D0's), and the three stricter rules
+    warm_up: 20000
+    patience: 30000
+    mastery: 1.0
+    cost: trained_steps   # the cost reported with each: processed steps
+    rules:
+      no warm-up: {warm_up: 0}
+      a patience of 8,000: {patience: 8000}
+      a stop at 48,000: {stop: 48000}      # not 50,000, so it falls on an evaluation
+
+diagnostic:               # U0's accuracy at U1's step limit
+  variation: U0
+  step_limit: 1.5         # the step limit, in the main configuration's teacher's steps
+  covered: 3              # the longer record runs to 3 times U0's own teacher's steps
+
+search: records/search    # the selection records: the search cost in the results tables

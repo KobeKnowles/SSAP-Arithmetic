@@ -1,0 +1,422 @@
+[
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "5x5",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 946,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 72,
+   "counted_operations": 16516377600,
+   "operations": 217006850133.33334
+  },
+  "operations_per_step": 229394133.33333334,
+  "size": 16,
+  "span": {
+   "mean": 10.445007847398285,
+   "min": 10,
+   "max": 12,
+   "full_steps": 8283,
+   "steps": 12594,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "5x5",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1151,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 96,
+   "counted_operations": 22021840896,
+   "operations": 264032696576.0
+  },
+  "operations_per_step": 229394176.0,
+  "size": 16,
+  "span": {
+   "mean": 11.555643627140139,
+   "min": 10,
+   "max": 13,
+   "full_steps": 6308,
+   "steps": 9008,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D1",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 531,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 48,
+   "counted_operations": 21839456256,
+   "operations": 241598984832.0
+  },
+  "operations_per_step": 454988672.0,
+  "size": 16,
+  "span": {
+   "mean": 10.322837370242215,
+   "min": 10,
+   "max": 11,
+   "full_steps": 5780,
+   "steps": 10249,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D1",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 659,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 36,
+   "counted_operations": 16379592192,
+   "operations": 299837534848.0
+  },
+  "operations_per_step": 454988672.0,
+  "size": 16,
+  "span": {
+   "mean": 11.650319390067999,
+   "min": 10,
+   "max": 13,
+   "full_steps": 4853,
+   "steps": 7634,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U0",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1333779,
+  "batch": {
+   "steps": 624,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 46,
+   "counted_operations": 16700135168,
+   "operations": 226540964018.08694
+  },
+  "operations_per_step": 363046416.6956522,
+  "size": 16,
+  "span": {
+   "mean": 16.0,
+   "min": 16,
+   "max": 16,
+   "full_steps": 336,
+   "steps": 5597,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U0",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1333779,
+  "batch": {
+   "steps": 548,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 52,
+   "counted_operations": 18878409216,
+   "operations": 198949389430.15384
+  },
+  "operations_per_step": 363046331.0769231,
+  "size": 16,
+  "span": {
+   "mean": 16.0,
+   "min": 16,
+   "max": 16,
+   "full_steps": 150,
+   "steps": 3137,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "13x13",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1008,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 65,
+   "counted_operations": 52584112000,
+   "operations": 815458229169.2307
+  },
+  "operations_per_step": 808986338.4615384,
+  "size": 16,
+  "span": {
+   "mean": 10.256323060573857,
+   "min": 10,
+   "max": 11,
+   "full_steps": 4705,
+   "steps": 9109,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "13x13",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1002,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 79,
+   "counted_operations": 63950542976,
+   "operations": 811119545088.0
+  },
+  "operations_per_step": 809500544.0,
+  "size": 16,
+  "span": {
+   "mean": 11.578316086547508,
+   "min": 10,
+   "max": 12,
+   "full_steps": 4252,
+   "steps": 6994,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "64",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1884053,
+  "batch": {
+   "steps": 832,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 62,
+   "counted_operations": 35415615744,
+   "operations": 475254714500.129
+  },
+  "operations_per_step": 571219608.7741935,
+  "size": 16,
+  "span": {
+   "mean": 10.322837370242215,
+   "min": 10,
+   "max": 11,
+   "full_steps": 5780,
+   "steps": 10249,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "64",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1884053,
+  "batch": {
+   "steps": 1029,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 66,
+   "counted_operations": 37695981312,
+   "operations": 587714617728.0
+  },
+  "operations_per_step": 571151232.0,
+  "size": 16,
+  "span": {
+   "mean": 11.650319390067999,
+   "min": 10,
+   "max": 13,
+   "full_steps": 4853,
+   "steps": 7634,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "burn-in"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1102,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 94,
+   "counted_operations": 42607761664,
+   "operations": 499508014401.3617
+  },
+  "operations_per_step": 453274060.2553192,
+  "size": 16,
+  "span": {
+   "mean": 10.322837370242215,
+   "min": 10,
+   "max": 11,
+   "full_steps": 5780,
+   "steps": 10249,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "burn-in"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1460,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 76,
+   "counted_operations": 38985318912,
+   "operations": 748928494888.421
+  },
+  "operations_per_step": 512964722.5263158,
+  "size": 16,
+  "span": {
+   "mean": 11.650319390067999,
+   "min": 10,
+   "max": 13,
+   "full_steps": 4853,
+   "steps": 7634,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "episodes"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 736,
+   "windows": 32,
+   "counted_windows": 4,
+   "counted_steps": 113,
+   "counted_operations": 51414113152,
+   "operations": 334874223715.6814
+  },
+  "operations_per_step": 454992151.7876106,
+  "size": 16,
+  "span": {
+   "mean": 10.322837370242215,
+   "min": 10,
+   "max": 11,
+   "full_steps": 5780,
+   "steps": 10249,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "episodes"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 934,
+   "windows": 32,
+   "counted_windows": 4,
+   "counted_steps": 134,
+   "counted_operations": 69872825600,
+   "operations": 487024023211.9403
+  },
+  "operations_per_step": 521438997.01492536,
+  "size": 16,
+  "span": {
+   "mean": 11.650319390067999,
+   "min": 10,
+   "max": 13,
+   "full_steps": 4853,
+   "steps": 7634,
+   "problems": 245
+  }
+ }
+]

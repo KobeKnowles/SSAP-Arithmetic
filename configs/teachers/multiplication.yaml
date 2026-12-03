@@ -1,0 +1,40 @@
+# Multiplication's teacher check settings: edge cases the teacher pass
+# (src/ssap_arithmetic/data/verify.py) checks the teacher on, under each view with and
+# without utterances: every check of src/ssap_arithmetic/teachers/checks.py but `context`.
+# A few problems per edge and only four at 12 digits, each cheap: a dense 12 x 12 (twelve rounds,
+# about 12,000 steps at 5x5) would take most of the time, so the 12 x 12 here has two rounds.
+task: ssap_arithmetic.bundles.arithmetic.multiplication:Multiplication
+problems:
+  - {a: 47, b: 6}                # one digit of b: no addition, a final carry
+  - {a: 47, b: 26}               # two rounds, carries in both and in the addition
+  - {a: 3, b: 12}                # an addition with a gap between the + and a shorter total
+  - {a: 5, b: 5}                 # single digits, a carry
+  - {a: 7, b: 1}                 # single digits, no carry
+  - {a: 7, b: 0}                 # b = 0: multiplied, not skipped (0)
+  - {a: 123, b: 0}               # b = 0: 000
+  - {a: 0, b: 26}                # a = 0: 00
+  - {a: 47, b: 20}               # b's ones digit skipped: the first partial product has a zero
+  - {a: 9, b: 1009}              # two zeros skipped between rounds
+  - {a: 305, b: 104}             # zeros inside a and b
+  - {a: 99, b: 99}               # carries everywhere, running-total carries
+  - {a: 999, b: 999}
+  - {a: 1234, b: 567}            # a longer than b
+  - {a: 12, b: 345}              # b longer than a
+  - {a: 999999999999, b: 909000000000}   # 12 x 12: carries everywhere, a zero skipped between rounds
+  - {a: 100000000000, b: 100000000001}   # ten zeros skipped
+  - {a: 7, b: 900000000009}      # 12 digits against one: the longest walks to b's digit
+  - {a: 900000000009, b: 7}      # and along a
+conditions:                      # each view under U0 and U1
+  - {fov: [2, 2], utterances: U0}
+  - {fov: [2, 2], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [4, 4], utterances: U0}                                        # 9x9
+  - {fov: [4, 4], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [6, 6], utterances: U0}                                        # 13x13
+  - {fov: [6, 6], utterances: U1, max_utterance_length: 14, noop: true}
+step_limit: {per_size: 2000, plus: 2000}   # for these checks; the paper's is 1.5x the teacher's
+c_max: 40                        # for these checks: the longest step here is 38 (42 at 12 digits)
+l_u: 14                          # the longest sentence, "mul from right"
+teacher:                         # narrated, at every level
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+perturbations: 20
+seed: 0

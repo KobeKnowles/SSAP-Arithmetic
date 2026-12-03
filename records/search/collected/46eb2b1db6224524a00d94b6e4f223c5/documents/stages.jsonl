@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"stages"}
+{"document":{"stages":[{"unit":"all","reason":"patience","trained":52000,"best":0.025000000000000005}]}}

@@ -1,0 +1,789 @@
+{
+ "part": "redesign",
+ "holdout": false,
+ "holdout_purpose": "holdout-assessment",
+ "seed": 2026,
+ "tasks": {
+  "addition": {
+   "task": "ssap_arithmetic.bundles.arithmetic.addition:Addition",
+   "collections": {
+    "validation-L2": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=2,2": 3,
+       "families=full-length-carry;lengths=2,2": 3,
+       "families=isolated-carry;lengths=2,2": 4
+      }
+     }
+    },
+    "validation-L3": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=1,3": 3,
+       "families=full-length-carry;lengths=1,3": 3,
+       "families=isolated-carry;lengths=1,3": 4,
+       "families=;lengths=2,3": 3,
+       "families=full-length-carry;lengths=2,3": 4,
+       "families=isolated-carry;lengths=2,3": 3,
+       "families=;lengths=3,1": 3,
+       "families=full-length-carry;lengths=3,1": 3,
+       "families=isolated-carry;lengths=3,1": 4,
+       "families=;lengths=3,2": 3,
+       "families=full-length-carry;lengths=3,2": 3,
+       "families=isolated-carry;lengths=3,2": 4,
+       "families=;lengths=3,3": 4,
+       "families=full-length-carry;lengths=3,3": 3,
+       "families=isolated-carry;lengths=3,3": 3
+      }
+     }
+    },
+    "validation-L4": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=1,4": 2,
+       "families=full-length-carry;lengths=1,4": 2,
+       "families=isolated-carry;lengths=1,4": 3,
+       "families=;lengths=2,4": 3,
+       "families=full-length-carry;lengths=2,4": 2,
+       "families=isolated-carry;lengths=2,4": 2,
+       "families=;lengths=3,4": 3,
+       "families=full-length-carry;lengths=3,4": 2,
+       "families=isolated-carry;lengths=3,4": 2,
+       "families=;lengths=4,1": 3,
+       "families=full-length-carry;lengths=4,1": 2,
+       "families=isolated-carry;lengths=4,1": 2,
+       "families=;lengths=4,2": 3,
+       "families=full-length-carry;lengths=4,2": 2,
+       "families=isolated-carry;lengths=4,2": 2,
+       "families=;lengths=4,3": 3,
+       "families=full-length-carry;lengths=4,3": 3,
+       "families=isolated-carry;lengths=4,3": 2,
+       "families=;lengths=4,4": 2,
+       "families=full-length-carry;lengths=4,4": 2,
+       "families=isolated-carry;lengths=4,4": 3
+      }
+     }
+    },
+    "validation-L5": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=1,5": 2,
+       "families=full-length-carry;lengths=1,5": 2,
+       "families=isolated-carry;lengths=1,5": 2,
+       "families=;lengths=2,5": 2,
+       "families=full-length-carry;lengths=2,5": 2,
+       "families=isolated-carry;lengths=2,5": 2,
+       "families=;lengths=3,5": 2,
+       "families=full-length-carry;lengths=3,5": 2,
+       "families=isolated-carry;lengths=3,5": 1,
+       "families=;lengths=4,5": 2,
+       "families=full-length-carry;lengths=4,5": 1,
+       "families=isolated-carry;lengths=4,5": 2,
+       "families=;lengths=5,1": 2,
+       "families=full-length-carry;lengths=5,1": 2,
+       "families=isolated-carry;lengths=5,1": 2,
+       "families=;lengths=5,2": 2,
+       "families=full-length-carry;lengths=5,2": 2,
+       "families=isolated-carry;lengths=5,2": 2,
+       "families=;lengths=5,3": 2,
+       "families=full-length-carry;lengths=5,3": 1,
+       "families=isolated-carry;lengths=5,3": 2,
+       "families=;lengths=5,4": 2,
+       "families=full-length-carry;lengths=5,4": 1,
+       "families=isolated-carry;lengths=5,4": 2,
+       "families=;lengths=5,5": 2,
+       "families=full-length-carry;lengths=5,5": 2,
+       "families=isolated-carry;lengths=5,5": 2
+      }
+     }
+    },
+    "in-range": {
+     "report": [
+      "lengths",
+      "family"
+     ],
+     "groups": {
+      "uniform": {
+       "lengths=1,3": 20,
+       "lengths=1,4": 20,
+       "lengths=1,5": 20,
+       "lengths=2,2": 5,
+       "lengths=2,3": 20,
+       "lengths=2,4": 20,
+       "lengths=2,5": 20,
+       "lengths=3,1": 20,
+       "lengths=3,2": 20,
+       "lengths=3,3": 20,
+       "lengths=3,4": 20,
+       "lengths=3,5": 20,
+       "lengths=4,1": 20,
+       "lengths=4,2": 20,
+       "lengths=4,3": 20,
+       "lengths=4,4": 20,
+       "lengths=4,5": 20,
+       "lengths=5,1": 20,
+       "lengths=5,2": 20,
+       "lengths=5,3": 20,
+       "lengths=5,4": 20,
+       "lengths=5,5": 20
+      },
+      "targeted/isolated-carry": {
+       "lengths=1,3": 2,
+       "lengths=1,4": 3,
+       "lengths=1,5": 2,
+       "lengths=2,3": 3,
+       "lengths=2,4": 2,
+       "lengths=2,5": 3,
+       "lengths=3,1": 2,
+       "lengths=3,2": 3,
+       "lengths=3,3": 2,
+       "lengths=3,4": 3,
+       "lengths=3,5": 2,
+       "lengths=4,1": 2,
+       "lengths=4,2": 2,
+       "lengths=4,3": 2,
+       "lengths=4,4": 3,
+       "lengths=4,5": 3,
+       "lengths=5,1": 2,
+       "lengths=5,2": 2,
+       "lengths=5,3": 2,
+       "lengths=5,4": 2,
+       "lengths=5,5": 3
+      },
+      "targeted/full-length-carry": {
+       "lengths=1,3": 2,
+       "lengths=1,4": 2,
+       "lengths=1,5": 3,
+       "lengths=2,3": 2,
+       "lengths=2,4": 3,
+       "lengths=2,5": 3,
+       "lengths=3,1": 3,
+       "lengths=3,2": 2,
+       "lengths=3,3": 2,
+       "lengths=3,4": 2,
+       "lengths=3,5": 2,
+       "lengths=4,1": 2,
+       "lengths=4,2": 2,
+       "lengths=4,3": 2,
+       "lengths=4,4": 2,
+       "lengths=4,5": 3,
+       "lengths=5,1": 2,
+       "lengths=5,2": 2,
+       "lengths=5,3": 3,
+       "lengths=5,4": 3,
+       "lengths=5,5": 3
+      }
+     }
+    },
+    "longer-length": {
+     "report": [
+      "lengths",
+      "family",
+      "group"
+     ],
+     "groups": {
+      "uniform": {
+       "lengths=1,6": 20,
+       "lengths=1,7": 20,
+       "lengths=1,8": 20,
+       "lengths=2,6": 20,
+       "lengths=2,7": 20,
+       "lengths=2,8": 20,
+       "lengths=3,6": 20,
+       "lengths=3,7": 20,
+       "lengths=3,8": 20,
+       "lengths=4,6": 20,
+       "lengths=4,7": 20,
+       "lengths=4,8": 20,
+       "lengths=5,6": 20,
+       "lengths=5,7": 20,
+       "lengths=5,8": 20,
+       "lengths=6,1": 20,
+       "lengths=6,2": 20,
+       "lengths=6,3": 20,
+       "lengths=6,4": 20,
+       "lengths=6,5": 20,
+       "lengths=6,6": 20,
+       "lengths=6,7": 20,
+       "lengths=6,8": 20,
+       "lengths=7,1": 20,
+       "lengths=7,2": 20,
+       "lengths=7,3": 20,
+       "lengths=7,4": 20,
+       "lengths=7,5": 20,
+       "lengths=7,6": 20,
+       "lengths=7,7": 20,
+       "lengths=7,8": 20,
+       "lengths=8,1": 20,
+       "lengths=8,2": 20,
+       "lengths=8,3": 20,
+       "lengths=8,4": 20,
+       "lengths=8,5": 20,
+       "lengths=8,6": 20,
+       "lengths=8,7": 20,
+       "lengths=8,8": 20
+      },
+      "targeted/isolated-carry": {
+       "lengths=1,6": 2,
+       "lengths=1,7": 2,
+       "lengths=1,8": 2,
+       "lengths=2,6": 1,
+       "lengths=2,7": 1,
+       "lengths=2,8": 2,
+       "lengths=3,6": 1,
+       "lengths=3,7": 1,
+       "lengths=3,8": 1,
+       "lengths=4,6": 2,
+       "lengths=4,7": 1,
+       "lengths=4,8": 1,
+       "lengths=5,6": 2,
+       "lengths=5,7": 1,
+       "lengths=5,8": 1,
+       "lengths=6,1": 2,
+       "lengths=6,2": 1,
+       "lengths=6,3": 1,
+       "lengths=6,4": 1,
+       "lengths=6,5": 2,
+       "lengths=6,6": 2,
+       "lengths=6,7": 1,
+       "lengths=6,8": 1,
+       "lengths=7,1": 1,
+       "lengths=7,2": 1,
+       "lengths=7,3": 2,
+       "lengths=7,4": 1,
+       "lengths=7,5": 1,
+       "lengths=7,6": 1,
+       "lengths=7,7": 1,
+       "lengths=7,8": 1,
+       "lengths=8,1": 1,
+       "lengths=8,2": 1,
+       "lengths=8,3": 1,
+       "lengths=8,4": 1,
+       "lengths=8,5": 2,
+       "lengths=8,6": 1,
+       "lengths=8,7": 1,
+       "lengths=8,8": 1
+      },
+      "targeted/full-length-carry": {
+       "lengths=1,6": 1,
+       "lengths=1,7": 1,
+       "lengths=1,8": 1,
+       "lengths=2,6": 2,
+       "lengths=2,7": 1,
+       "lengths=2,8": 1,
+       "lengths=3,6": 1,
+       "lengths=3,7": 2,
+       "lengths=3,8": 1,
+       "lengths=4,6": 2,
+       "lengths=4,7": 1,
+       "lengths=4,8": 2,
+       "lengths=5,6": 1,
+       "lengths=5,7": 2,
+       "lengths=5,8": 1,
+       "lengths=6,1": 1,
+       "lengths=6,2": 2,
+       "lengths=6,3": 1,
+       "lengths=6,4": 1,
+       "lengths=6,5": 2,
+       "lengths=6,6": 1,
+       "lengths=6,7": 1,
+       "lengths=6,8": 2,
+       "lengths=7,1": 2,
+       "lengths=7,2": 1,
+       "lengths=7,3": 2,
+       "lengths=7,4": 1,
+       "lengths=7,5": 1,
+       "lengths=7,6": 1,
+       "lengths=7,7": 1,
+       "lengths=7,8": 1,
+       "lengths=8,1": 1,
+       "lengths=8,2": 1,
+       "lengths=8,3": 1,
+       "lengths=8,4": 2,
+       "lengths=8,5": 1,
+       "lengths=8,6": 1,
+       "lengths=8,7": 1,
+       "lengths=8,8": 1
+      }
+     }
+    }
+   },
+   "unreserved": {
+    "shortest": [
+     {
+      "lengths": [
+       1,
+       1
+      ]
+     },
+     {
+      "lengths": [
+       1,
+       2
+      ]
+     },
+     {
+      "lengths": [
+       2,
+       1
+      ]
+     }
+    ],
+    "shortest-sample": [
+     {
+      "lengths": [
+       1,
+       1
+      ],
+      "ids": [
+       "add-0-3",
+       "add-0-5",
+       "add-0-7",
+       "add-1-0",
+       "add-1-8",
+       "add-2-2",
+       "add-3-2",
+       "add-3-4",
+       "add-4-0",
+       "add-4-8",
+       "add-5-0",
+       "add-5-2",
+       "add-6-2",
+       "add-6-7",
+       "add-7-0",
+       "add-7-1",
+       "add-7-2",
+       "add-8-0",
+       "add-8-8",
+       "add-8-9",
+       "add-9-1",
+       "add-9-2",
+       "add-9-4",
+       "add-9-7"
+      ]
+     },
+     {
+      "lengths": [
+       1,
+       2
+      ],
+      "ids": [
+       "add-0-16",
+       "add-0-17",
+       "add-0-22",
+       "add-0-34",
+       "add-0-35",
+       "add-0-40",
+       "add-0-64",
+       "add-0-67",
+       "add-1-60",
+       "add-1-64",
+       "add-1-86",
+       "add-2-34",
+       "add-2-88",
+       "add-3-15",
+       "add-4-59",
+       "add-4-92",
+       "add-4-99",
+       "add-5-36",
+       "add-5-95",
+       "add-6-85",
+       "add-6-94",
+       "add-7-71",
+       "add-7-98",
+       "add-8-24",
+       "add-8-53",
+       "add-8-70",
+       "add-8-95",
+       "add-9-37",
+       "add-9-86",
+       "add-9-91",
+       "add-9-95",
+       "add-9-98"
+      ]
+     },
+     {
+      "lengths": [
+       2,
+       1
+      ],
+      "ids": [
+       "add-13-9",
+       "add-15-5",
+       "add-19-7",
+       "add-19-8",
+       "add-21-4",
+       "add-21-9",
+       "add-24-5",
+       "add-25-3",
+       "add-28-0",
+       "add-31-1",
+       "add-53-0",
+       "add-54-0",
+       "add-57-7",
+       "add-58-2",
+       "add-59-9",
+       "add-60-9",
+       "add-61-0",
+       "add-67-1",
+       "add-73-6",
+       "add-81-0",
+       "add-82-0",
+       "add-83-0",
+       "add-90-7",
+       "add-91-0",
+       "add-95-5",
+       "add-95-9",
+       "add-96-5",
+       "add-98-7",
+       "add-98-8",
+       "add-99-1",
+       "add-99-4",
+       "add-99-5"
+      ]
+     }
+    ]
+   }
+  },
+  "subtraction": {
+   "task": "ssap_arithmetic.bundles.arithmetic.subtraction:Subtraction",
+   "collections": {
+    "validation-L2": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=2,2": 5,
+       "families=borrowing-without-crossing-zero;lengths=2,2": 5
+      }
+     }
+    },
+    "validation-L3": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=3,1": 6,
+       "families=borrowing-through-zero;lengths=3,1": 6,
+       "families=borrowing-without-crossing-zero;lengths=3,1": 5,
+       "families=;lengths=3,2": 5,
+       "families=borrowing-through-zero;lengths=3,2": 6,
+       "families=borrowing-without-crossing-zero;lengths=3,2": 6,
+       "families=;lengths=3,3": 5,
+       "families=borrowing-through-zero;lengths=3,3": 5,
+       "families=borrowing-without-crossing-zero;lengths=3,3": 6
+      }
+     }
+    },
+    "validation-L4": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=4,1": 4,
+       "families=borrowing-through-zero;lengths=4,1": 4,
+       "families=borrowing-without-crossing-zero;lengths=4,1": 4,
+       "families=;lengths=4,2": 4,
+       "families=borrowing-through-zero;lengths=4,2": 5,
+       "families=borrowing-without-crossing-zero;lengths=4,2": 4,
+       "families=;lengths=4,3": 5,
+       "families=borrowing-through-zero;lengths=4,3": 4,
+       "families=borrowing-without-crossing-zero;lengths=4,3": 4,
+       "families=;lengths=4,4": 4,
+       "families=borrowing-through-zero;lengths=4,4": 4,
+       "families=borrowing-without-crossing-zero;lengths=4,4": 4
+      }
+     }
+    },
+    "validation-L5": {
+     "report": [
+      "lengths",
+      "band"
+     ],
+     "groups": {
+      "signatures": {
+       "families=;lengths=5,1": 3,
+       "families=borrowing-through-zero;lengths=5,1": 4,
+       "families=borrowing-without-crossing-zero;lengths=5,1": 3,
+       "families=;lengths=5,2": 4,
+       "families=borrowing-through-zero;lengths=5,2": 3,
+       "families=borrowing-without-crossing-zero;lengths=5,2": 3,
+       "families=;lengths=5,3": 3,
+       "families=borrowing-through-zero;lengths=5,3": 4,
+       "families=borrowing-without-crossing-zero;lengths=5,3": 3,
+       "families=;lengths=5,4": 3,
+       "families=borrowing-through-zero;lengths=5,4": 3,
+       "families=borrowing-without-crossing-zero;lengths=5,4": 4,
+       "families=;lengths=5,5": 3,
+       "families=borrowing-through-zero;lengths=5,5": 3,
+       "families=borrowing-without-crossing-zero;lengths=5,5": 4
+      }
+     }
+    },
+    "in-range": {
+     "report": [
+      "lengths",
+      "family"
+     ],
+     "groups": {
+      "uniform": {
+       "lengths=2,2": 5,
+       "lengths=3,1": 20,
+       "lengths=3,2": 20,
+       "lengths=3,3": 20,
+       "lengths=4,1": 20,
+       "lengths=4,2": 20,
+       "lengths=4,3": 20,
+       "lengths=4,4": 20,
+       "lengths=5,1": 20,
+       "lengths=5,2": 20,
+       "lengths=5,3": 20,
+       "lengths=5,4": 20,
+       "lengths=5,5": 20
+      },
+      "targeted/borrowing-without-crossing-zero": {
+       "lengths=3,1": 4,
+       "lengths=3,2": 4,
+       "lengths=3,3": 5,
+       "lengths=4,1": 4,
+       "lengths=4,2": 4,
+       "lengths=4,3": 4,
+       "lengths=4,4": 4,
+       "lengths=5,1": 4,
+       "lengths=5,2": 5,
+       "lengths=5,3": 4,
+       "lengths=5,4": 4,
+       "lengths=5,5": 4
+      },
+      "targeted/borrowing-through-zero": {
+       "lengths=3,1": 4,
+       "lengths=3,2": 4,
+       "lengths=3,3": 4,
+       "lengths=4,1": 4,
+       "lengths=4,2": 4,
+       "lengths=4,3": 4,
+       "lengths=4,4": 4,
+       "lengths=5,1": 4,
+       "lengths=5,2": 5,
+       "lengths=5,3": 5,
+       "lengths=5,4": 4,
+       "lengths=5,5": 4
+      }
+     }
+    },
+    "longer-length": {
+     "report": [
+      "lengths",
+      "family",
+      "group"
+     ],
+     "groups": {
+      "uniform": {
+       "lengths=6,1": 20,
+       "lengths=6,2": 20,
+       "lengths=6,3": 20,
+       "lengths=6,4": 20,
+       "lengths=6,5": 20,
+       "lengths=6,6": 20,
+       "lengths=7,1": 20,
+       "lengths=7,2": 20,
+       "lengths=7,3": 20,
+       "lengths=7,4": 20,
+       "lengths=7,5": 20,
+       "lengths=7,6": 20,
+       "lengths=7,7": 20,
+       "lengths=8,1": 20,
+       "lengths=8,2": 20,
+       "lengths=8,3": 20,
+       "lengths=8,4": 20,
+       "lengths=8,5": 20,
+       "lengths=8,6": 20,
+       "lengths=8,7": 20,
+       "lengths=8,8": 20
+      },
+      "targeted/borrowing-without-crossing-zero": {
+       "lengths=6,1": 2,
+       "lengths=6,2": 2,
+       "lengths=6,3": 3,
+       "lengths=6,4": 3,
+       "lengths=6,5": 2,
+       "lengths=6,6": 2,
+       "lengths=7,1": 3,
+       "lengths=7,2": 3,
+       "lengths=7,3": 3,
+       "lengths=7,4": 2,
+       "lengths=7,5": 2,
+       "lengths=7,6": 2,
+       "lengths=7,7": 2,
+       "lengths=8,1": 3,
+       "lengths=8,2": 2,
+       "lengths=8,3": 3,
+       "lengths=8,4": 2,
+       "lengths=8,5": 2,
+       "lengths=8,6": 2,
+       "lengths=8,7": 3,
+       "lengths=8,8": 2
+      },
+      "targeted/borrowing-through-zero": {
+       "lengths=6,1": 3,
+       "lengths=6,2": 3,
+       "lengths=6,3": 3,
+       "lengths=6,4": 2,
+       "lengths=6,5": 2,
+       "lengths=6,6": 2,
+       "lengths=7,1": 2,
+       "lengths=7,2": 2,
+       "lengths=7,3": 2,
+       "lengths=7,4": 2,
+       "lengths=7,5": 2,
+       "lengths=7,6": 2,
+       "lengths=7,7": 2,
+       "lengths=8,1": 2,
+       "lengths=8,2": 3,
+       "lengths=8,3": 3,
+       "lengths=8,4": 3,
+       "lengths=8,5": 3,
+       "lengths=8,6": 3,
+       "lengths=8,7": 2,
+       "lengths=8,8": 2
+      }
+     }
+    }
+   },
+   "unreserved": {
+    "shortest": [
+     {
+      "lengths": [
+       1,
+       1
+      ]
+     },
+     {
+      "lengths": [
+       1,
+       2
+      ]
+     },
+     {
+      "lengths": [
+       2,
+       1
+      ]
+     }
+    ],
+    "shortest-sample": [
+     {
+      "lengths": [
+       1,
+       1
+      ],
+      "ids": [
+       "sub-1-0",
+       "sub-2-1",
+       "sub-3-3",
+       "sub-4-0",
+       "sub-4-1",
+       "sub-5-1",
+       "sub-6-6",
+       "sub-7-0",
+       "sub-7-5",
+       "sub-7-6",
+       "sub-8-5",
+       "sub-8-8",
+       "sub-9-0",
+       "sub-9-5",
+       "sub-9-6",
+       "sub-9-9"
+      ]
+     },
+     {
+      "lengths": [
+       1,
+       2
+      ],
+      "ids": []
+     },
+     {
+      "lengths": [
+       2,
+       1
+      ],
+      "ids": [
+       "sub-10-6",
+       "sub-11-2",
+       "sub-12-5",
+       "sub-12-6",
+       "sub-12-9",
+       "sub-13-5",
+       "sub-13-7",
+       "sub-14-5",
+       "sub-20-4",
+       "sub-26-5",
+       "sub-28-0",
+       "sub-35-2",
+       "sub-36-2",
+       "sub-40-8",
+       "sub-41-0",
+       "sub-42-3",
+       "sub-42-7",
+       "sub-43-0",
+       "sub-44-8",
+       "sub-49-0",
+       "sub-51-5",
+       "sub-57-1",
+       "sub-60-0",
+       "sub-63-8",
+       "sub-68-0",
+       "sub-68-1",
+       "sub-69-7",
+       "sub-71-0",
+       "sub-71-8",
+       "sub-76-6",
+       "sub-78-0",
+       "sub-89-3"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "files": {
+  "addition/collections/in-range.jsonl": "863d802c2e7ad988be13c2d1e74ebb9f87c84c2b19d1e6e52a120478dca5a5ce",
+  "addition/collections/longer-length.jsonl": "922329013b9fd4640898b5e37274c3b7b47c6d334f5cea085ccc3ad45f8305e7",
+  "addition/collections/validation-L2.jsonl": "cb1e3017b356a58bddda2a0e43563999fa0c114b5fa6964d4d53a8c861499bfd",
+  "addition/collections/validation-L3.jsonl": "b49a97ad9e0d942fd2dee1fec428eb7ad977d8b0245ce5e835b992d646dd0c76",
+  "addition/collections/validation-L4.jsonl": "32b0137c87147a3b045c88e7f60c3da00066c794f5cdd39c4a2ed63812faddeb",
+  "addition/collections/validation-L5.jsonl": "6f2ab416f544201bcedd7679501c4885649e01052e9fb50d3db99d59440d8a31",
+  "addition/manifest.json": "5fa0c56027c8d13606360cb7e2735f97ae17628461c7852bce8afb87d4e34922",
+  "reserved.txt": "cc999b2f2919d52a0842e2c8a747fcee908ee61762fc6c1b7b6c06d6cc6931a4",
+  "subtraction/collections/in-range.jsonl": "1e5b344b8a3ff29aafa02808aba54c4db1c667819d34c22d8451f7a7ee9bc450",
+  "subtraction/collections/longer-length.jsonl": "d987fa92e70b44d2b6c9ed967cfa395c416765d18d487876e6c00a33c345c8d9",
+  "subtraction/collections/validation-L2.jsonl": "23e0a6b7cd9e6c58087f110d4d12b9c191cacd250904c0be1eb1e5975843b10d",
+  "subtraction/collections/validation-L3.jsonl": "2e0fa1de67ad666919dc288e407046e0da13e9f96fb485f84735daf65219028d",
+  "subtraction/collections/validation-L4.jsonl": "aeda5a3cac422ca85ce43c024b4281c7b8d546511d95fc60b077a1c06f864528",
+  "subtraction/collections/validation-L5.jsonl": "e1d094a4065b225dc30872fc94b2564b5e34af852c2f4f8a19c87bbd7d04af60",
+  "subtraction/manifest.json": "5fa0c56027c8d13606360cb7e2735f97ae17628461c7852bce8afb87d4e34922"
+ }
+}

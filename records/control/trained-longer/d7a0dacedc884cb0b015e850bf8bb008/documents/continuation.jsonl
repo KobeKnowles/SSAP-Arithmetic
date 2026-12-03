@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"continuation"}
+{"document":{"source":"d7a0dacedc884cb0b015e850bf8bb008","part":"baseline","start":1063504,"target":1738997,"final":1750349,"steps_added":686845,"overshoot":11352,"problems_added":31000,"updates_added":741,"stream":{"part":"baseline","seed":924513802,"reserved":"edc11e8cb99f180465a857c52780adcd08f3294d29b6d315134c46cb61bd041b"},"device":"NVIDIA GB10","wall_clock_seconds":465.7078230009647,"peak_memory_bytes":12188676608}}

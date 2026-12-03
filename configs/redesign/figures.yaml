@@ -1,0 +1,199 @@
+# The redesign's figures, drawn by `ssap-arithmetic analyse configs/redesign/analysis.yaml` from
+# the per-run records over both rounds: accuracy against L for the main configuration and each of
+# the seven variations, on addition and subtraction, and the 14 comparisons' forest.
+#
+# At L <= 5 each configuration is drawn on its own draw: each variation on the redesign's, the
+# main configuration on the baseline's (its agents are tested on the redesign's draw only at L = 6
+# to 8). At L = 6 to 8 both are on the redesign's draw: the main configuration's longer-length
+# accuracy is its result on the redesign's draw. L = 9 to 12, the first holdout's, join once each
+# round's holdout test has run.
+
+delta: 0.05
+main: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+
+# Every text the figure shows, spelled as the baseline's figures file spells it (keep every name
+# the two share equal).
+labels:
+  main: Main
+  D1: Staged curriculum
+  U0: No utterances
+  5x5 view: $5\times5$ view
+  13x13 view: $13\times13$ view
+  64 latents: 64 latents
+  burn-in: Burn-in
+  whole episodes: Whole episodes
+  longer-length accuracy: Longer-length accuracy
+  processed steps: Processed steps
+  efficiency: Efficiency
+  teacher agreement: Teacher agreement
+  difference: main − variation       # U+2212, a minus sign
+  ratio: main / variation
+  addition: Addition
+  subtraction: Subtraction
+  multiplication: Multiplication       # the baseline's operations, in the figures of both
+  division: Division
+  in-range accuracy: In-range accuracy
+  redesign: Redesign
+  baseline: Baseline
+  L: $L$
+  mean: Mean
+  shade: formation range
+  exact-answer accuracy: exact-answer accuracy
+
+figures:
+  # The baseline's `length-by-variation` layout, a row per variation with the main configuration
+  # as the reference in each, L = 2 to 12.
+  length-redesign: &lengths3
+    kind: lengths
+    panels: operation
+    where: {operation: [addition, subtraction]}
+    series: configuration
+    configurations:
+      main: {}
+      D1: {protocol: D1}
+      U0: {utterances: U0}
+      5x5 view: {view: 5x5}
+      13x13 view: {view: 13x13}
+      64 latents: {latents: "64"}
+      burn-in: {batches: burn-in}
+      whole episodes: {batches: episodes}
+    regions:
+      in-range: {field: in_range_accuracy_by_lengths}
+      longer-length:
+        field: longer_length_accuracy_by_lengths
+        fields: {main: longer_length_redesign_accuracy_by_lengths}
+      holdout: {field: holdout_accuracy_by_lengths}
+    bounds: [0, 1]
+    shade: [1, 5]
+    x: [2, 12]
+    x_ticks: [2, 4, 6, 8, 10, 12]
+    reference: main
+    y_label: exact-answer accuracy
+    size: [6.05, 7.5]
+
+  # The 14 comparisons, each variation against the baseline's main-configuration agents on
+  # addition and subtraction, over seed pairs, at the redesign's longer-length set: the main
+  # side's accuracy and problems from its result on the redesign's draw (`fields`, `finals`). No
+  # comparison falls back to the in-range set (the main agents have none on the redesign's
+  # draw): the report flags one at floor; teacher agreement, efficiency and steps count a pair
+  # only if both agents solve 20 of the same uniform-sample problems, and with fewer than two
+  # such pairs, or at floor, the report gives each configuration's value without a comparison.
+  # U0's extra measures and what is drawn are the baseline's (`variations`), less the in-range
+  # panel the redesign doesn't have.
+  variations-redesign: &forest3
+    kind: forest
+    marker: operation
+    where: {operation: [addition, subtraction]}
+    rows:
+      D1: {factor: protocol, level: D1}
+      U0: {factor: utterances, level: U0}
+      5x5 view: {factor: view, level: 5x5}
+      13x13 view: {factor: view, level: 13x13}
+      64 latents: {factor: latents, level: "64"}
+      burn-in: {factor: batches, level: burn-in}
+      whole episodes: {factor: batches, level: episodes}
+    panels:
+      longer-length accuracy: {field: longer_length_accuracy, method: difference,
+                               limits: [-0.5, 0.5]}
+      processed steps: {field: trained_steps_total, method: ratio}
+      efficiency: {problems: efficiency, method: ratio}
+      teacher agreement: {problems: agreement, method: difference, limits: [-0.35, 0.35]}
+    primary: {panel: longer-length accuracy}
+    both_solve: {final: longer-length, group: uniform, at_least: 20}
+    fields: {main: {longer_length_accuracy: longer_length_redesign_accuracy}}
+    finals: {main: {longer-length: longer-length-redesign}}
+    drawn:
+      panels: [longer-length accuracy, processed steps, teacher agreement]
+      extra: false
+    size: [6.05, 4.2]
+    extra:
+      U0:
+        processed steps:
+          workspace steps (supervised): {field: workspace_steps_total, method: ratio}
+        efficiency:
+          steps: {problems: steps, method: ratio}
+          workspace steps: {problems: workspace_steps, method: ratio}
+
+  # Both rounds in one figure, the baseline's multiplication and division, then the redesign's
+  # addition and subtraction. The redesign's parts are its figures above; the baseline's are
+  # copies of its figures file's `variations` and `length-by-variation` (keep them equal). Every
+  # number is each part's own, from the per-run records over both rounds: rerun this analysis
+  # whenever the baseline's is. The forest, drawn together: each row's four markers, the
+  # baseline's multiplication and division first; in-range accuracy only for the baseline's
+  # operations (the main agents have no in-range results on the redesign's draw).
+  variations-baseline-and-redesign:
+    kind: combined
+    arrange: together
+    size: [6.05, 5.0]
+    parts:
+      baseline:
+        kind: forest
+        marker: operation
+        where: {operation: [multiplication, division]}
+        rows:
+          D1: {factor: protocol, level: D1}
+          U0: {factor: utterances, level: U0}
+          5x5 view: {factor: view, level: 5x5}
+          13x13 view: {factor: view, level: 13x13}
+          64 latents: {factor: latents, level: "64"}
+          burn-in: {factor: batches, level: burn-in}
+          whole episodes: {factor: batches, level: episodes}
+        panels:
+          in-range accuracy: {field: in_range_accuracy, method: difference,
+                                   limits: [-0.5, 0.5]}
+          longer-length accuracy: {field: longer_length_accuracy, method: difference,
+                                   limits: [-0.5, 0.5]}
+          processed steps: {field: trained_steps_total, method: ratio}
+          efficiency: {problems: efficiency, method: ratio}
+          teacher agreement: {problems: agreement, method: difference, limits: [-0.35, 0.35]}
+        primary: {panel: longer-length accuracy, at_floor: in-range accuracy}
+        both_solve: {final: longer-length, fallback: in-range, group: uniform, at_least: 20}
+        drawn:
+          panels: [in-range accuracy, longer-length accuracy, processed steps,
+                   teacher agreement]
+          extra: false
+        size: [6.05, 4.2]
+        extra:
+          U0:
+            processed steps:
+              workspace steps (supervised): {field: workspace_steps_total, method: ratio}
+            efficiency:
+              steps: {problems: steps, method: ratio}
+              workspace steps: {problems: workspace_steps, method: ratio}
+      redesign: *forest3
+
+  # Accuracy against L, the two rounds' small multiples side by side: the baseline, then the
+  # redesign. 7.0 in tall to fit its page with its caption; the second block reads its rows off
+  # the first, so it is narrower (equal panels).
+  results-length-by-variation:
+    kind: combined
+    arrange: columns
+    size: [6.05, 7.0]
+    widths: [1.18, 1]
+    parts:
+      baseline:
+        kind: lengths
+        panels: operation
+        where: {operation: [multiplication, division]}
+        series: configuration
+        configurations:
+          main: {}
+          D1: {protocol: D1}
+          U0: {utterances: U0}
+          5x5 view: {view: 5x5}
+          13x13 view: {view: 13x13}
+          64 latents: {latents: "64"}
+          burn-in: {batches: burn-in}
+          whole episodes: {batches: episodes}
+        regions:
+          in-range: {field: in_range_accuracy_by_lengths}
+          longer-length: {field: longer_length_accuracy_by_lengths}
+          holdout: {field: holdout_accuracy_by_lengths}
+        bounds: [0, 1]
+        shade: [1, 5]
+        x: [2, 12]
+        x_ticks: [2, 4, 6, 8, 10, 12]
+        reference: main
+        y_label: exact-answer accuracy
+        size: [6.05, 7.5]
+      redesign: *lengths3

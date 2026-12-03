@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ssap-arithmetic"
+version = "1.0.0"
+description = "The System–Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Kobe Knowles" }]
+# Checking the paper needs these alone: the records are plain JSON and the analysis builds no
+# model. Training, testing agents and the model-cost counts need PyTorch: the `torch` extra.
+dependencies = ["ssapling[yaml]==0.1.0", "numpy>=2.3.2", "matplotlib>=3.10"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2"]
+
+[project.scripts]
+ssap-arithmetic = "ssap_arithmetic.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11", "types-PyYAML"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ssap_arithmetic"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+markers = ["torch: needs PyTorch (uv sync --extra torch)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "analysis"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "N", "PT"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["ssapling.core.setting", "ssapling.core.settings.setting"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src", "tests", "analysis"]
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["torch", "torch.*"]
+ignore_missing_imports = true

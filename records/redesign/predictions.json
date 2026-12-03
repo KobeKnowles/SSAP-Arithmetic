@@ -1,0 +1,8 @@
+{
+ "recorded": "2026-11-26T04:18:27+00:00",
+ "predictions": [
+  {"configuration": "5x5 view", "split": 8, "expected": "variation", "kind": "higher"},
+  {"configuration": "13x13 view", "split": 7, "expected": "main", "kind": "higher"},
+  {"configuration": "13x13 view", "split": 8, "expected": "main", "kind": "equal_or_higher"}
+ ]
+}

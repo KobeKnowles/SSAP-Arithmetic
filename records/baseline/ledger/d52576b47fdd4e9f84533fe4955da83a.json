@@ -1,0 +1,43 @@
+{
+ "id": "d52576b47fdd4e9f84533fe4955da83a",
+ "configuration": {
+  "operation": "multiplication",
+  "protocol": "D0",
+  "utterances": "U0",
+  "view": "9x9",
+  "latents": "16",
+  "batches": "windows"
+ },
+ "run": 3,
+ "wave": 1,
+ "seed": 103,
+ "sub_seeds": {
+  "initialisation": 3242533414,
+  "training_stream": 4231901418,
+  "window_offsets": 1851967815,
+  "batch_order": 1056668846
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-23T18:08:45.695375+00:00",
+ "status": "failed",
+ "interruptions": [],
+ "ended": "2026-11-23T18:08:48.359008+00:00",
+ "stage": null,
+ "outcome": "GuardError: guard no-learning-in-assessment says problem: The check itself failed: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.; guard order-independence says problem: The check itself failed: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+ "checkpoint": null,
+ "phase": null,
+ "resources": null,
+ "invalidation": null,
+ "restart": {
+  "by": "9cad23e685d8414c9f57ed871aa373b8",
+  "reason": "stopped before first evaluation; restarted with the same seed",
+  "at": "2026-12-01T23:45:29.824844+00:00",
+  "was": {
+   "fault": "no-c-compiler",
+   "reason": "Before training, guard no-learning-in-assessment could not run: Triton found no C compiler on the machine (RuntimeError: Failed to find C compiler), a fault of the machine, found from the entry's error, not from any result. The run was started again with the same seed once a compiler was installed.",
+   "at": "2026-11-27T05:42:01.683367+00:00"
+  }
+ }
+}

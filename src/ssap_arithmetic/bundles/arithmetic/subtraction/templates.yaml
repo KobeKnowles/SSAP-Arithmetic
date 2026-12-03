@@ -1,0 +1,17 @@
+# Subtraction's utterance templates, as addition's: short, lowercase, no full stops, in a compact
+# style. The column differences ("12-7=5"), borrows and the plan are written in procedure.py.
+goto: "to {field}"            # the body walking toward a target out of view ("to answer")
+need: "find {what}"           # a look: what is needed ("find next")
+found: "{what} {value}"       # a look: what it is ("next 0")
+undo: "erase {found}"         # repair: a cell that shouldn't hold what it does ("erase 7")
+restore: "restore {value}"    # repair: an edited operand ("restore 4")
+wrong: "{found} should be {value}"  # before a repair, what is wrong: "4 should be 3"
+missing: "{value} missing"    # an operand or earlier digit erased ("9 missing")
+early: "{found} too early"    # a digit written before its turn ("1 too early")
+stray: "{found} not needed"   # where subtraction never writes ("x not needed")
+step:                         # the step level, when it speaks (moves narrated: "move E")
+  move_body: "move {direction}"
+  move_arm: "move arm {dx} {dy}"   # the offset from the body, the view's centre
+  write: "write {symbol}"
+  erase: "erase"
+  submit: "submit"

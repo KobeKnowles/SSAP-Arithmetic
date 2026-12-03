@@ -1,0 +1,21 @@
+# The redesign's launch file: its design and run settings, with a ledger of its own, so no
+# command on the baseline's launch file reaches a redesign run. As the baseline's
+# (configs/baseline/launch.yaml):
+#
+#   ssap-arithmetic train configs/redesign/launch.yaml
+#   ssap-arithmetic train configs/redesign/launch.yaml --configuration 5x5-view \
+#       --operation addition --run 3
+run: ssap_arithmetic.study.run:paper_run
+settings: configs/redesign/run.yaml
+design: configs/redesign/design.yaml
+ledger: outputs/redesign/ledger           # your runs, one entry per run started; the paper's
+                                          # are in records/redesign/ledger
+outputs: outputs/redesign                 # each run's whole output, by its entry's id
+collected: outputs/collected              # what the analysis reads of each of your runs, by id
+problems:                                 # the baseline's block (keep them equal)
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]
+  double_limit: [in-range, longer-length]
+  later: [longer-length-redesign, longer-length-control]

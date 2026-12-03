@@ -1,0 +1,6896 @@
+{
+ "runs": [
+  1,
+  10
+ ],
+ "contrasts": [
+  {
+   "contrast": "D0-D1",
+   "factor": "protocol",
+   "levels": [
+    "D0",
+    "D1"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": 0.022973484848484826,
+   "low": -0.3695231046344874,
+   "high": 0.41547007433145705,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.85,
+     "second": 0.8579166666666668,
+     "difference": -0.007916666666666794
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.985909090909091,
+     "second": 0.9320454545454545,
+     "difference": 0.05386363636363645
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "D0-D1",
+   "factor": "protocol",
+   "levels": [
+    "D0",
+    "D1"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.05283653846153846,
+   "low": 0.041229909135225146,
+   "high": 0.06444316778785178,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.034583333333333334,
+     "difference": 0.05375
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.05269230769230769,
+     "difference": 0.05192307692307693
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "D0-D1",
+   "factor": "protocol",
+   "levels": [
+    "D0",
+    "D1"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.7115587108727235,
+   "low": 0.17788576531337602,
+   "high": 2.8462974433445574,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 158400.0,
+     "second": 199600.0,
+     "ratio": 0.7935871743486974
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 112800.0,
+     "second": 176800.0,
+     "ratio": 0.6380090497737556
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "D0-D1",
+   "factor": "protocol",
+   "levels": [
+    "D0",
+    "D1"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 1.1627943547853752,
+   "low": 1.0833476790116587,
+   "high": 1.2480672066000578,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74475490.1,
+     "second": 64406449.2,
+     "ratio": 1.1563359108454
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42779389.0,
+     "second": 36585817.3,
+     "ratio": 1.1692888708543352
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "D0-D1",
+   "factor": "protocol",
+   "levels": [
+    "D0",
+    "D1"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 1.162802410657924,
+   "low": 1.0833972372105625,
+   "high": 1.248027408407625,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74474465.3,
+     "second": 64404920.0,
+     "ratio": 1.156347454511239
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42778127.8,
+     "second": 36584597.0,
+     "ratio": 1.1692933996238908
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "D1"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "U1-U0",
+   "factor": "utterances",
+   "levels": [
+    "U1",
+    "U0"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": 0.1417992424242424,
+   "low": -0.9524263813520104,
+   "high": 1.2360248662004953,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.85,
+     "second": 0.6220833333333333,
+     "difference": 0.22791666666666666
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.985909090909091,
+     "second": 0.9302272727272728,
+     "difference": 0.055681818181818166
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "U1-U0",
+   "factor": "utterances",
+   "levels": [
+    "U1",
+    "U0"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.0020032051282051315,
+   "low": -0.7613872044217753,
+   "high": 0.7653936146781857,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.026250000000000002,
+     "difference": 0.06208333333333333
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.1626923076923077,
+     "difference": -0.05807692307692307
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "U1-U0",
+   "factor": "utterances",
+   "levels": [
+    "U1",
+    "U0"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.8823267368518483,
+   "low": 0.16323827829081916,
+   "high": 4.76910488590601,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 158400.0,
+     "second": 157200.0,
+     "ratio": 1.0076335877862594
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 112800.0,
+     "second": 146000.0,
+     "ratio": 0.7726027397260274
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "U1-U0",
+   "factor": "utterances",
+   "levels": [
+    "U1",
+    "U0"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 1.328895784841152,
+   "low": 0.06560468252305333,
+   "high": 26.91826160957377,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74475490.1,
+     "second": 44227689.5,
+     "ratio": 1.6839109377395804
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42779389.0,
+     "second": 40791704.0,
+     "ratio": 1.048727677568949
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "U1-U0",
+   "factor": "utterances",
+   "levels": [
+    "U1",
+    "U0"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 1.3289013506318381,
+   "low": 0.06560244900375395,
+   "high": 26.91940356693193,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74474465.3,
+     "second": 44226762.6,
+     "ratio": 1.6839230574837507
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42778127.8,
+     "second": 40790453.3,
+     "ratio": 1.0487289142236622
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "view": "13x13",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "9x9",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "view": "5x5",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "view": "9x9",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "U0"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-5x5",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "5x5"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": 0.15710227272727273,
+   "low": -0.1814892057537446,
+   "high": 0.49569375120829007,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.85,
+     "second": 0.66625,
+     "difference": 0.18374999999999997
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.985909090909091,
+     "second": 0.8554545454545455,
+     "difference": 0.1304545454545455
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-5x5",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "5x5"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.08897435897435899,
+   "low": 0.08082935593834953,
+   "high": 0.09711936201036844,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.0,
+     "difference": 0.08833333333333333
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.015,
+     "difference": 0.08961538461538462
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-5x5",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "5x5"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.8814975255130605,
+   "low": 0.4907763049113907,
+   "high": 1.5832832182595742,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 158400.0,
+     "second": 171600.0,
+     "ratio": 0.9230769230769231
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 112800.0,
+     "second": 134000.0,
+     "ratio": 0.8417910447761194
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-5x5",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "5x5"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 0.5241201743904195,
+   "low": 0.3323693831380097,
+   "high": 0.8264959744772258,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74475490.1,
+     "second": 137092759.7,
+     "ratio": 0.5432488941281411
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42779389.0,
+     "second": 84600255.5,
+     "ratio": 0.5056650094868803
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-5x5",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "5x5"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 0.5241145098730837,
+   "low": 0.33233827037112146,
+   "high": 0.8265554826194117,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74474465.3,
+     "second": 137091461.5,
+     "ratio": 0.5432465631712592
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42778127.8,
+     "second": 84599227.0,
+     "ratio": 0.5056562490813302
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "5x5"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-13x13",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "13x13"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": 0.028977272727272685,
+   "low": -0.30167282779363563,
+   "high": 0.359627373248181,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.85,
+     "second": 0.795,
+     "difference": 0.05499999999999994
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.985909090909091,
+     "second": 0.9829545454545455,
+     "difference": 0.002954545454545432
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-13x13",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "13x13"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": -0.012291666666666659,
+   "low": -1.2326167465367739,
+   "high": 1.2080334132034407,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.004583333333333333,
+     "difference": 0.08375
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.21294871794871795,
+     "difference": -0.10833333333333332
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-13x13",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "13x13"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.9537429165347492,
+   "low": 0.8496493939307197,
+   "high": 1.0705893011139842,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 158400.0,
+     "second": 167600.0,
+     "ratio": 0.9451073985680191
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 112800.0,
+     "second": 117200.0,
+     "ratio": 0.962457337883959
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-13x13",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "13x13"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 1.1827793193788971,
+   "low": 0.22743654079042627,
+   "high": 6.151020911101085,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74475490.1,
+     "second": 55303905.7,
+     "ratio": 1.3466587785679662
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42779389.0,
+     "second": 41179844.2,
+     "ratio": 1.03884290557855
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "9x9-13x13",
+   "factor": "view",
+   "levels": [
+    "9x9",
+    "13x13"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 1.1827817486292722,
+   "low": 0.22743121700612812,
+   "high": 6.151190163366288,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 74474465.3,
+     "second": 55302920.3,
+     "ratio": 1.3466642429730786
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "first": 42778127.8,
+     "second": 41178628.1,
+     "ratio": 1.038842957470941
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "episodes"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "latents": "64",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "latents": "16",
+      "batches": "windows"
+     },
+     "missing": [
+      "13x13"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "16-64",
+   "factor": "latents",
+   "levels": [
+    "16",
+    "64"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": -0.018068181818181817,
+   "low": -0.23320733019204853,
+   "high": 0.1970709665556849,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 0.85,
+     "second": 0.885,
+     "difference": -0.03500000000000003
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 0.985909090909091,
+     "second": 0.9870454545454546,
+     "difference": -0.001136363636363602
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "16-64",
+   "factor": "latents",
+   "levels": [
+    "16",
+    "64"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.009342948717948728,
+   "low": -0.48078260897391645,
+   "high": 0.4994685064098139,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.04041666666666666,
+     "difference": 0.04791666666666667
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.13384615384615384,
+     "difference": -0.029230769230769213
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "16-64",
+   "factor": "latents",
+   "levels": [
+    "16",
+    "64"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.9890646450801478,
+   "low": 0.8329058221416866,
+   "high": 1.1745011814566324,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 158400.0,
+     "second": 158000.0,
+     "ratio": 1.0025316455696203
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 112800.0,
+     "second": 115600.0,
+     "ratio": 0.9757785467128027
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "16-64",
+   "factor": "latents",
+   "levels": [
+    "16",
+    "64"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 0.989654669846944,
+   "low": 0.8310819582597676,
+   "high": 1.1784834886810667,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 74475490.1,
+     "second": 74226839.3,
+     "ratio": 1.0033498772458171
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 42779389.0,
+     "second": 43824767.7,
+     "ratio": 0.9761463949528247
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "16-64",
+   "factor": "latents",
+   "levels": [
+    "16",
+    "64"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 0.9896514712655919,
+   "low": 0.8310155930120354,
+   "high": 1.1785699845032465,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 74474465.3,
+     "second": 74225610.2,
+     "ratio": 1.0033526851356218
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "first": 42778127.8,
+     "second": 43823881.6,
+     "ratio": 0.9761373533831379
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "episodes"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "burn-in"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "batches": "windows"
+     },
+     "missing": [
+      "64"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-burn-in",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "burn-in"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": -0.014791666666666647,
+   "low": -0.6792202893291324,
+   "high": 0.6496369559957991,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.85,
+     "second": 0.9170833333333333,
+     "difference": -0.06708333333333327
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.985909090909091,
+     "second": 0.948409090909091,
+     "difference": 0.03749999999999998
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-burn-in",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "burn-in"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.05822115384615385,
+   "low": -0.1044752817981338,
+   "high": 0.2209175894904415,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.042916666666666665,
+     "difference": 0.04541666666666667
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.03358974358974359,
+     "difference": 0.07102564102564103
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-burn-in",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "burn-in"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.9580722054280373,
+   "low": 0.5383787667921844,
+   "high": 1.7049378753974076,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 158400.0,
+     "second": 158000.0,
+     "ratio": 1.0025316455696203
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 112800.0,
+     "second": 123200.0,
+     "ratio": 0.9155844155844156
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-burn-in",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "burn-in"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 0.9581491378635429,
+   "low": 0.5372645373148514,
+   "high": 1.7087481242981217,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 74475490.1,
+     "second": 74268876.0,
+     "ratio": 1.0027819742418076
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 42779389.0,
+     "second": 46727750.0,
+     "ratio": 0.9155028649999197
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-burn-in",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "burn-in"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 0.4903380180765958,
+   "low": 0.28787266516348037,
+   "high": 0.8352004238913935,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 74474465.3,
+     "second": 145649334.4,
+     "ratio": 0.5113271928553351
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 42778127.8,
+     "second": 90976563.6,
+     "ratio": 0.4702104158174644
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "burn-in"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-episodes",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "episodes"
+   ],
+   "value": "in_range_accuracy",
+   "method": "difference",
+   "estimate": 0.08080965909090915,
+   "low": -0.2511038424691085,
+   "high": 0.4127231606509268,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.985909090909091,
+     "second": 0.8789772727272727,
+     "difference": 0.1069318181818183
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.85,
+     "second": 0.7953125,
+     "difference": 0.0546875
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-episodes",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "episodes"
+   ],
+   "value": "longer_length_accuracy",
+   "method": "difference",
+   "estimate": 0.08501602564102564,
+   "low": -0.00518988298277849,
+   "high": 0.1752219342648298,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.10461538461538462,
+     "second": 0.0125,
+     "difference": 0.09211538461538463
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 0.08833333333333333,
+     "second": 0.010416666666666666,
+     "difference": 0.07791666666666666
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-episodes",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "episodes"
+   ],
+   "value": "problems_total",
+   "method": "ratio",
+   "estimate": 0.7315271216280629,
+   "low": 0.16956412071164695,
+   "high": 3.155926663208779,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 112800.0,
+     "second": 173000.0,
+     "ratio": 0.6520231213872832
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 158400.0,
+     "second": 193000.0,
+     "ratio": 0.8207253886010363
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-episodes",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "episodes"
+   ],
+   "value": "generated_steps_total",
+   "method": "ratio",
+   "estimate": 0.7314861129837896,
+   "low": 0.16955544835260616,
+   "high": 3.1557342373062642,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 42779389.0,
+     "second": 65613886.0,
+     "ratio": 0.6519868218139069
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 74475490.1,
+     "second": 90748617.25,
+     "ratio": 0.8206790621925426
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    }
+   ]
+  },
+  {
+   "contrast": "windows-episodes",
+   "factor": "batches",
+   "levels": [
+    "windows",
+    "episodes"
+   ],
+   "value": "trained_steps_total",
+   "method": "ratio",
+   "estimate": 0.7314702976028292,
+   "low": 0.16953484827333454,
+   "high": 3.1559812140364976,
+   "n": 2,
+   "pairs": [
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 42778127.8,
+     "second": 65613886.0,
+     "ratio": 0.6519676002729056
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "first": 74474465.3,
+     "second": 90748617.25,
+     "ratio": 0.8206677694584927
+    }
+   ],
+   "left_out": [
+    {
+     "matched": {
+      "operation": "addition",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "subtraction",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "13x13",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "64"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "division",
+      "protocol": "D0",
+      "utterances": "U0",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D0",
+      "utterances": "U1",
+      "view": "5x5",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    },
+    {
+     "matched": {
+      "operation": "multiplication",
+      "protocol": "D1",
+      "utterances": "U1",
+      "view": "9x9",
+      "latents": "16"
+     },
+     "missing": [
+      "episodes"
+     ]
+    }
+   ]
+  }
+ ],
+ "variability": [
+  {
+   "value": "in_range_accuracy",
+   "sd": 0.11297942826665482,
+   "low": 0.10177718853414419,
+   "high": 0.12697448710974557,
+   "runs": 176,
+   "configurations": 18
+  },
+  {
+   "value": "longer_length_accuracy",
+   "sd": 0.039445061137484694,
+   "low": 0.03553396831372982,
+   "high": 0.044331224575889526,
+   "runs": 176,
+   "configurations": 18
+  }
+ ]
+}

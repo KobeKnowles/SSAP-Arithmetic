@@ -1,0 +1,40 @@
+# The control's design: the view (5x5, 9x9) crossed with the learning rate (1e-4, 3e-4) on
+# addition and subtraction. Two of the four cells are new and run here, each from its
+# configuration file:
+# - the 5x5 view at 3e-4 (the redesign's 5x5 view but for the rate);
+# - the 9x9 view at 1e-4 (the baseline's main configuration but for the rate).
+# The other two cells are made already: the redesign's 5x5 view (1e-4) and the baseline's main
+# configuration (3e-4), tested again on the control's draw of the longer-length set only.
+#
+# The rate isn't a factor identifier, so each run's configuration, key and seed are those of its
+# counterpart in the baseline or the redesign: run k of the 5x5 view at 3e-4 is the redesign's
+# 5x5 view run k with another rate, run k of the 9x9 view at 1e-4 the baseline's main run k with
+# another rate. They never meet: the control has its own ledger (launch.yaml), and every ledger
+# entry has its own id.
+#
+# Ten runs of each cell on each operation, seeds as in the baseline and the redesign: run k uses
+# seed 100 + k (`first_seed: 101`), so run k of every cell is one seed pair. 40 runs.
+factors:
+  operation: [addition, subtraction, multiplication, division]
+  protocol: [D0, D1]
+  utterances: [U0, U1]
+  view: [5x5, 9x9, 13x13]
+  latents: ["16", "64"]
+  batches: [windows, burn-in, episodes]
+runs: 10                            # the most runs any configuration has
+first_seed: 101                     # run k uses seed 100 + k, as the baseline and the redesign
+configurations:
+  - {file: configs/control-5x5-view-3e-4.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/control-9x9-view-1e-4.yaml, operations: [addition, subtraction], runs: 10}
+waves: [[1, 10]]
+continuation: >-
+  Compute only, never results: the control's runs are one wave, and all of them finish before
+  any test output on the control's draw is opened.
+seeds:                              # the baseline's and the redesign's: derive_seed(100 + k, name)
+  sources:
+    - initialisation
+    - training_stream
+    - window_offsets
+    - batch_order
+  uncontrolled: [hardware nondeterminism]
+  fixed: [sets, teacher, hyperparameters, code commit]

@@ -1,0 +1,14 @@
+# The paper's guards: the diagnostic checks whose problem stops a run. The run's `diagnose`
+# stages run them (src/ssap_arithmetic/study/run.py): collection-access after training, the
+# others before it.
+# - collection-access: each role opened only its own collections, and a holdout only for its
+#   own test;
+# - protected-sources: no source reserved for the round's sets or the holdouts is drawn in
+#   training;
+# - no-learning-in-assessment, order-independence: testing never changes the agent, and a
+#   test's results don't depend on the order of its problems.
+guards:
+  - collection-access
+  - protected-sources
+  - no-learning-in-assessment
+  - order-independence

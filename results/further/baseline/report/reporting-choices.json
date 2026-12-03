@@ -1,0 +1,181 @@
+[
+ {
+  "choice": "one run in place of all: the first run",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 12,
+    "narrowed": 6,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "unchanged": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.5628205128205128,
+    "ssap": 0.5164102564102564,
+    "why": null
+   },
+   "narrowed": {
+    "kind": "accuracy",
+    "configuration": "D1",
+    "level": "multiplication",
+    "collection": "longer-length",
+    "value": 0.15256410256410258,
+    "ssap": 0.05269230769230769,
+    "why": null
+   }
+  }
+ },
+ {
+  "choice": "one run in place of all: the best of the first 3 runs",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 7,
+    "narrowed": 11,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "narrowed": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.5756410256410256,
+    "ssap": 0.5164102564102564,
+    "why": null
+   },
+   "unchanged": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "subtraction",
+    "collection": "longer-length",
+    "value": 0.530952380952381,
+    "ssap": 0.5085714285714286,
+    "why": null
+   }
+  }
+ },
+ {
+  "choice": "checkpoint selection: selected on the test set",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 4,
+    "narrowed": 0,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "unchanged": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.5208974358974359,
+    "ssap": 0.5164102564102564,
+    "why": null
+   }
+  }
+ },
+ {
+  "choice": "step limit: doubled",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 18,
+    "narrowed": 0,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "unchanged": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.5164102564102564,
+    "ssap": 0.5164102564102564,
+    "why": null
+   }
+  }
+ },
+ {
+  "choice": "stricter stopping rule: no warm-up",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 4,
+    "narrowed": 0,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "unchanged": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.5164102564102564,
+    "ssap": 0.5164102564102564,
+    "why": "mean cost 1169117"
+   }
+  }
+ },
+ {
+  "choice": "stricter stopping rule: a patience of 8,000",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 0,
+    "narrowed": 4,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "narrowed": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.4574358974358974,
+    "ssap": 0.5164102564102564,
+    "why": "mean cost 1018308"
+   }
+  }
+ },
+ {
+  "choice": "stricter stopping rule: a stop at 48,000",
+  "by_kind": {
+   "accuracy": {
+    "unchanged": 0,
+    "narrowed": 4,
+    "reversed": 0,
+    "tied": 0,
+    "unresolved": 0
+   }
+  },
+  "examples": {
+   "narrowed": {
+    "kind": "accuracy",
+    "configuration": "main",
+    "level": "addition",
+    "collection": "longer-length",
+    "value": 0.44423076923076926,
+    "ssap": 0.5164102564102564,
+    "why": "mean cost 1045048"
+   }
+  }
+ }
+]

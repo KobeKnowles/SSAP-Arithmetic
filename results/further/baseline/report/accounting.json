@@ -1,0 +1,213 @@
+[
+ {
+  "configuration": "main",
+  "level": "addition",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "main",
+  "level": "subtraction",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "main",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "main",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "D1",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "D1",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "U0",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": [
+   {
+    "id": "d52576b47fdd4e9f84533fe4955da83a",
+    "run": 3,
+    "reason": "stopped before first evaluation; restarted with the same seed"
+   }
+  ]
+ },
+ {
+  "configuration": "U0",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "5x5 view",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "5x5 view",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "13x13 view",
+  "level": "multiplication",
+  "started": 11,
+  "done": 10,
+  "counted": 10,
+  "failed": 1,
+  "running": 0,
+  "invalidated": [
+   {
+    "id": "c37f1fef6a8540dcbea7dc7fa605e620",
+    "run": 3,
+    "fault": "out-of-memory",
+    "reason": "CUDA out of memory 6 minutes in on an RTX 4090 (23.52 GiB; this process held 22.81 GiB): the configuration needs more than a 24 GB card. Identified from the entry's error, not from outcomes; the run was started again with the same seed on a larger GPU."
+   }
+  ],
+  "restarts": []
+ },
+ {
+  "configuration": "13x13 view",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "64 latents",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "64 latents",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "burn-in",
+  "level": "multiplication",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "burn-in",
+  "level": "division",
+  "started": 10,
+  "done": 10,
+  "counted": 10,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "whole episodes",
+  "level": "multiplication",
+  "started": 8,
+  "done": 8,
+  "counted": 8,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ },
+ {
+  "configuration": "whole episodes",
+  "level": "division",
+  "started": 8,
+  "done": 8,
+  "counted": 8,
+  "failed": 0,
+  "running": 0,
+  "invalidated": [],
+  "restarts": []
+ }
+]

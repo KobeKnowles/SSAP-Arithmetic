@@ -1,0 +1,8 @@
+# The control's 5x5 view at 3e-4: the 5x5 view at the main configuration's rate. Its
+# identifiers are the 5x5 view's, so its run k has the 5x5 view's key and seeds: only the
+# rate and the round differ.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: 5x5 view at 3e-4
+factors: {protocol: D0, utterances: U1, view: 5x5, latents: "16", batches: windows}
+learning_rate: 3.0e-4

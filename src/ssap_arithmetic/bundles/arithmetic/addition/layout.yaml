@@ -1,0 +1,48 @@
+fields:
+  carries:
+    at: ['max(len(a), len(b)) - 1', 2]
+    grows: left
+    length: max(len(a), len(b))
+    note: the carries, above a, over every column but the ones; the leftmost, over the +, takes a final carry
+  a:
+    at: ['max(len(a), len(b))', 1]
+    grows: left
+    holds: a
+    note: a, right-aligned so its ones digit is in the ones column
+  b:
+    at: ['max(len(a), len(b))', 0]
+    grows: left
+    holds: b
+    note: b, under a, right-aligned the same way
+  answer:
+    at: ['max(len(a), len(b))', -2]
+    grows: left
+    length: max(len(a), len(b)) + 1
+    note: the answer, under the line, from under the + to the ones column
+marks:
+- at: [0, 0]
+  symbol: +
+  note: the +, on b's row where the body starts, one left of the longer operand's first digit
+- at: ['max(len(a), len(b))', -1]
+  grows: left
+  length: max(len(a), len(b)) + 1
+  symbol: '-'
+  note: the line under b, from under the + to the ones column
+answer: [answer]
+examples:
+- inputs: {a: 47, b: 5}
+  note: a longer
+- inputs: {a: 5, b: 47}
+  note: b longer
+- inputs: {a: 12, b: 34}
+  note: the same length, no carry
+- inputs: {a: 7, b: 2}
+  note: single digits
+- inputs: {a: 5, b: 5}
+  note: single digits with a final carry
+- inputs: {a: 99, b: 99}
+  note: a final carry, so the answer fills its leftmost cell
+- inputs: {a: 999, b: 1}
+  note: lengths two apart, carrying all the way
+- inputs: {a: 123456789012, b: 987654321098}
+  note: 12 digits

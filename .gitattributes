@@ -1,0 +1,11 @@
+# Text files are stored with LF line endings on every platform.
+* text=auto eol=lf
+
+# The sets are checksummed by their part manifests: their bytes stay exactly as they are.
+data/** -text
+data/specifications/** text eol=lf
+
+# Packed records and figures are binary.
+*.xz binary
+*.pdf binary
+*.png binary

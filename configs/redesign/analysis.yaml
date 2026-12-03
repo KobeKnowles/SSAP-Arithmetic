@@ -1,0 +1,37 @@
+# The redesign's analysis file: the per-run records over both rounds' ledgers, each row with its
+# round, so the redesign's report can pair its runs with the main configuration's; its own
+# results folder, so the baseline's are never touched.
+#
+#   ssap-arithmetic records configs/redesign/analysis.yaml      # per-run-records.json, problems.json
+#   ssap-arithmetic analyse configs/redesign/analysis.yaml      # its figure
+#   python -m ssap_arithmetic.study.redesign analyse configs/redesign/analysis.yaml
+#
+# Run all three together, after the main agents are tested on the redesign's draw
+# (`python -m ssap_arithmetic.study.redesign test-main-agents`): the third refuses until every
+# seed pair has both sides.
+# The report has the redesign's seven variations: the 14 comparisons from the forest
+# `variations-redesign` (run `analyse` before the third command), and the by-length tests of the
+# predictions in records/redesign/predictions.json.
+design: configs/redesign/design.yaml
+ledgers: [records/baseline/ledger, records/redesign/ledger]
+rounds:
+  records/baseline/ledger: 2
+  records/redesign/ledger: 3
+runs: records/collected               # both rounds' collected runs, by entry id
+per_run_records: configs/per-run-records.yaml
+results: outputs/analysis/redesign
+figures: configs/redesign/figures.yaml
+# The ratio of floating-point operations needs both sides' operations per step: the main
+# configuration's on addition and subtraction from the baseline's model costs, the variations'
+# from the redesign's (`python -m ssap_arithmetic.study.model_costs
+# configs/redesign/launch.yaml --out records/redesign/model-costs.json`).
+model_costs:
+  - records/baseline/model-costs.json
+  - records/redesign/model-costs.json
+problems:                                         # launch.yaml's block (keep them equal)
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]
+  double_limit: [in-range, longer-length]
+  later: [longer-length-redesign, longer-length-control]   # reused agents' tests on later draws

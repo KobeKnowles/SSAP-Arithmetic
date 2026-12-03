@@ -1,0 +1,40 @@
+{
+ "id": "bc331936276b40c0a640b1f9d82bf34e",
+ "configuration": {
+  "operation": "division",
+  "protocol": "D1",
+  "utterances": "U1",
+  "view": "9x9",
+  "latents": "16",
+  "batches": "windows",
+  "width": "selected",
+  "blocks": "selected",
+  "learning_rate": "1e-3"
+ },
+ "run": 1,
+ "wave": 1,
+ "seed": 11,
+ "sub_seeds": {
+  "initialisation": 1875586785,
+  "training_stream": 1055356815,
+  "window_offsets": 1471600764,
+  "batch_order": 3711986858
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-21T19:20:42.656037+00:00",
+ "status": "phase_budget",
+ "interruptions": [],
+ "ended": "2026-11-21T20:31:54.744500+00:00",
+ "stage": "L2",
+ "outcome": "budget",
+ "checkpoint": "best/best-L2/160",
+ "phase": "L2",
+ "resources": {
+  "device": "NVIDIA A100-SXM4-80GB",
+  "wall_clock_seconds": 4263.814368808642,
+  "peak_memory_bytes": 13415773696
+ },
+ "invalidation": null
+}

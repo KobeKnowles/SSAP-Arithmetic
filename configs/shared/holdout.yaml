@@ -1,0 +1,91 @@
+# The holdout tests' settings: one workspace assessment per holdout collection, keyed by its
+# name, over that collection alone. A holdout collection opens only for its own purpose,
+# holdout-assessment (the specification's holdout_purpose; data/collections.py's load refuses any
+# other before a file is opened).
+#
+# It measures as the longer-length test does in configs/shared/testing.yaml, so test and holdout
+# values compare like with like (keep every line equal to that test's), with the same step limit,
+# 1.5 times the teacher's steps. The holdout declares no grouping beyond the longer-length
+# test's, so it adds none.
+
+holdout:
+  collections: [holdout]
+  measurements: [exact, submitted, malformed, truncated, non_canonical, steps, steps_noop,
+                 agreement, steps_if_correct, steps_noop_if_correct, agreement_if_correct,
+                 agreement_if_incorrect, efficiency_if_correct, t_teach]
+  step_limit: {times_teacher_steps: 1.5}
+  lanes: 32
+  aggregations:
+    # Accuracy: exact_equal is the primary accuracy, equal weight over uniform-sample length
+    # pairs.
+    exact_equal: {measurement: exact, aggregator: mean, where: {group: uniform}, group_by: lengths,
+                  weighting: equal}
+    exact_pooled: {measurement: exact, aggregator: mean, where: {group: uniform}}
+    exact_by_family: {measurement: exact, aggregator: mean, where: {group: targeted},
+                      group_by: family}
+    exact_by_divisor_length: {measurement: exact, aggregator: mean, where: {group: uniform},
+                              group_by: divisor_length}
+    exact_by_group: {measurement: exact, aggregator: mean, group_by: group}
+    exact_by_equal_lengths: {measurement: exact, aggregator: mean, group_by: equal_lengths}
+
+    # Agreement, aggregated as accuracy is, for correct and incorrect problems apart.
+    agreement_if_correct_equal: {measurement: agreement_if_correct, aggregator: mean,
+                                 where: {group: uniform}, group_by: lengths, weighting: equal}
+    agreement_if_correct_pooled: {measurement: agreement_if_correct, aggregator: mean,
+                                  where: {group: uniform}}
+    agreement_if_correct_by_family: {measurement: agreement_if_correct, aggregator: mean,
+                                     where: {group: targeted}, group_by: family}
+    agreement_if_correct_by_divisor_length: {measurement: agreement_if_correct, aggregator: mean,
+                                             where: {group: uniform}, group_by: divisor_length}
+    agreement_if_correct_by_group: {measurement: agreement_if_correct, aggregator: mean,
+                                    group_by: group}
+    agreement_if_correct_by_equal_lengths: {measurement: agreement_if_correct, aggregator: mean,
+                                            group_by: equal_lengths}
+    agreement_if_incorrect_equal: {measurement: agreement_if_incorrect, aggregator: mean,
+                                   where: {group: uniform}, group_by: lengths, weighting: equal}
+    agreement_if_incorrect_pooled: {measurement: agreement_if_incorrect, aggregator: mean,
+                                    where: {group: uniform}}
+    agreement_if_incorrect_by_family: {measurement: agreement_if_incorrect, aggregator: mean,
+                                       where: {group: targeted}, group_by: family}
+    agreement_if_incorrect_by_divisor_length: {measurement: agreement_if_incorrect,
+                                               aggregator: mean, where: {group: uniform},
+                                               group_by: divisor_length}
+    agreement_if_incorrect_by_group: {measurement: agreement_if_incorrect, aggregator: mean,
+                                      group_by: group}
+    agreement_if_incorrect_by_equal_lengths: {measurement: agreement_if_incorrect,
+                                              aggregator: mean, group_by: equal_lengths}
+
+    # Reaching the step limit (`truncated`) and malformed, by any descriptor, as accuracy is.
+    truncated_equal: {measurement: truncated, aggregator: mean, where: {group: uniform},
+                      group_by: lengths, weighting: equal}
+    truncated_pooled: {measurement: truncated, aggregator: mean, where: {group: uniform}}
+    truncated_by_family: {measurement: truncated, aggregator: mean, where: {group: targeted},
+                          group_by: family}
+    truncated_by_divisor_length: {measurement: truncated, aggregator: mean, where: {group: uniform},
+                                  group_by: divisor_length}
+    truncated_by_group: {measurement: truncated, aggregator: mean, group_by: group}
+    truncated_by_equal_lengths: {measurement: truncated, aggregator: mean, group_by: equal_lengths}
+    malformed_equal: {measurement: malformed, aggregator: mean, where: {group: uniform},
+                      group_by: lengths, weighting: equal}
+    malformed_pooled: {measurement: malformed, aggregator: mean, where: {group: uniform}}
+    malformed_by_family: {measurement: malformed, aggregator: mean, where: {group: targeted},
+                          group_by: family}
+    malformed_by_divisor_length: {measurement: malformed, aggregator: mean, where: {group: uniform},
+                                  group_by: divisor_length}
+    malformed_by_group: {measurement: malformed, aggregator: mean, group_by: group}
+    malformed_by_equal_lengths: {measurement: malformed, aggregator: mean, group_by: equal_lengths}
+
+    # The agent's steps on correct problems and their NoOp part, per length pair and pooled over
+    # uniform-sample problems (the Submit counted).
+    steps_if_correct_by_lengths: {measurement: steps_if_correct, aggregator: mean,
+                                  where: {group: uniform}, group_by: lengths}
+    steps_noop_if_correct_by_lengths: {measurement: steps_noop_if_correct, aggregator: mean,
+                                       where: {group: uniform}, group_by: lengths}
+    # Efficiency: the mean ratio of the agent's steps to the teacher's over correct problems, as
+    # the steps above.
+    efficiency_if_correct_by_lengths: {measurement: efficiency_if_correct, aggregator: mean,
+                                       where: {group: uniform}, group_by: lengths}
+
+    # Over every item: how often the model submits, and correct answers with a leading zero.
+    submitted_pooled: {measurement: submitted, aggregator: mean}
+    non_canonical_pooled: {measurement: non_canonical, aggregator: mean}

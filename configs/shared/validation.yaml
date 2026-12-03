@@ -1,0 +1,40 @@
+# The paper's validation settings: one workspace assessment per role the curricula validate on
+# (`monitor` in configs/shared/curricula.yaml), keyed by the role. Each entry is a full
+# WorkspaceAssessmentSettings (src/ssap_arithmetic/evaluate/assessment.py); the workspace comes
+# from the condition the collections are loaded for. Validation runs autonomously under the
+# test step limit, 1.5 times the teacher's steps, and progression reads `exact_equal`: exact's
+# mean with equal weight over length pairs.
+#
+# Validation measures `exact` alone; each validation collection declares `lengths` and `band`, so
+# each is reported; `validation` is the whole set, validation-L2 to validation-L5. Lanes are
+# each test's whole set at once (the shortest problems 1,800, each band 50, `validation` 200; a
+# larger set would be served in turns). Lanes change only the speed: every instance, aggregate
+# and action is the same with any number; the provenance's lanes field records it.
+
+shortest: &shortest
+  collections: [shortest]
+  measurements: [exact]
+  step_limit: {times_teacher_steps: 1.5}
+  lanes: 1800
+  aggregations:
+    exact_equal: {measurement: exact, aggregator: mean, group_by: lengths, weighting: equal}
+
+# The shortest problems' validation on their fixed stratified sample (the specification's
+# `samples`), for validation only: every curriculum validates on it during training
+# (curricula.yaml), the shortest problems' mastery confirmed on the full set (`shortest` above);
+# the final test of the shortest problems stays the full set.
+shortest-sample: {<<: *shortest, collections: [shortest-sample]}
+
+validation-L2: &band
+  collections: [validation-L2]
+  measurements: [exact]
+  step_limit: {times_teacher_steps: 1.5}
+  lanes: 50
+  aggregations:
+    exact_equal: {measurement: exact, aggregator: mean, group_by: lengths, weighting: equal}
+    exact_by_band: {measurement: exact, aggregator: mean, group_by: band}
+
+validation-L3: {<<: *band, collections: [validation-L3]}
+validation-L4: {<<: *band, collections: [validation-L4]}
+validation-L5: {<<: *band, collections: [validation-L5]}
+validation: {<<: *band, lanes: 200, collections: [validation-L2, validation-L3, validation-L4, validation-L5]}

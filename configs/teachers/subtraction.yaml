@@ -1,0 +1,41 @@
+# Subtraction's teacher check settings: edge cases the teacher pass
+# (src/ssap_arithmetic/data/verify.py) checks the teacher on, under each view with and
+# without utterances: every check of src/ssap_arithmetic/teachers/checks.py but `context`.
+task: ssap_arithmetic.bundles.arithmetic.subtraction:Subtraction
+problems:                        # each borrowing edge, leading zeros (kept) and 12-digit problems
+  - {a: 47, b: 23}               # no borrow
+  - {a: 42, b: 17}               # a borrow from the next column
+  - {a: 402, b: 7}               # a borrow through a zero
+  - {a: 312, b: 15}              # a digit that lent, then borrows
+  - {a: 10000, b: 1}             # through three zeros, then a leading zero, kept
+  - {a: 10010, b: 11}            # a digit that lent, then borrows through zeros
+  - {a: 1000, b: 999}            # three leading zeros, kept
+  - {a: 52, b: 48}               # one leading zero, kept
+  - {a: 55, b: 55}               # a zero result: 00
+  - {a: 5, b: 5}                 # a zero result, single digits
+  - {a: 0, b: 0}                 # zero minus zero
+  - {a: 7, b: 0}                 # b is 0
+  - {a: 15, b: 5}                # a 0, then a digit
+  - {a: 505, b: 5}               # zeros inside the answer
+  - {a: 50005, b: 5}             # a longer run of them
+  - {a: 1000000, b: 999990}      # a zero, then a borrow, then leading zeros, kept
+  - {a: 123456789012, b: 98765432109}    # 12 digits, b one shorter
+  - {a: 100000000000, b: 1}              # a borrow through ten zeros
+  - {a: 100000000000, b: 99999999999}    # eleven leading zeros, kept
+  - {a: 500000000005, b: 5}              # a long run of zeros between two 5s
+  - {a: 2299, b: 1}              # the column past a's first digit, out of view, and
+  - {a: 12299, b: 1}             # one more digit there: the same view, so the same look
+conditions:                      # each view under U0 and U1
+  - {fov: [2, 2], utterances: U0}
+  - {fov: [2, 2], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [4, 4], utterances: U0}                                        # 9x9
+  - {fov: [4, 4], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [6, 6], utterances: U0}                                        # 13x13
+  - {fov: [6, 6], utterances: U1, max_utterance_length: 14, noop: true}
+step_limit: {per_size: 20, plus: 20}
+c_max: 40                        # in interaction steps; the teacher pass skips `context`
+l_u: 14                          # the longest sentence, "sub from right"
+teacher:                         # narrated, at every level
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+perturbations: 20
+seed: 0

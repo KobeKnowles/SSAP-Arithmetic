@@ -1,0 +1,47 @@
+# The search's variations: each of the seven variations at the three rates, 1e-4, 3e-4 and
+# 1e-3, at the main configuration's selected width and blocks (the level `selected`, read from
+# its selection record), once on multiplication and once on division: 7 x 6 = 42 runs, all on
+# seed 11. They can't run until the main configuration's selection is recorded.
+#
+#   python -m ssap_arithmetic.study.search train
+factors:                            # the paper's design's factors, then the three searched
+  operation: [multiplication, division]
+  protocol: [D0, D1]
+  utterances: [U0, U1]
+  view: [5x5, 9x9, 13x13]
+  latents: ["16", "64"]
+  batches: [windows, burn-in, episodes]
+  width: ["128", "256", selected]   # d; `selected`: the main configuration's selected width
+  blocks: ["1", "2", "4", selected] # working-memory blocks; `selected`: as width
+  learning_rate: ["3e-5", "1e-4", "3e-4", "1e-3", "3e-3"]   # 3e-5 and 3e-3: the edge rates
+runs: 1                             # each setting once on each operation
+first_seed: 11                      # all with seed 11
+groups:
+  - factors: {protocol: [D1], utterances: [U1], view: [9x9], latents: ["16"], batches: [windows],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # D1: 6
+  - factors: {protocol: [D0], utterances: [U0], view: [9x9], latents: ["16"], batches: [windows],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # U0: 6
+  - factors: {protocol: [D0], utterances: [U1], view: [5x5], latents: ["16"], batches: [windows],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # 5x5: 6
+  - factors: {protocol: [D0], utterances: [U1], view: [13x13], latents: ["16"], batches: [windows],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # 13x13: 6
+  - factors: {protocol: [D0], utterances: [U1], view: [9x9], latents: ["64"], batches: [windows],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # 64 latents: 6
+  - factors: {protocol: [D0], utterances: [U1], view: [9x9], latents: ["16"], batches: [burn-in],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # burn-in: 6
+  - factors: {protocol: [D0], utterances: [U1], view: [9x9], latents: ["16"], batches: [episodes],
+              width: [selected], blocks: [selected], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # whole episodes: 6
+waves: [[1, 1]]
+continuation: >-
+  Compute only: every run of a step finishes before its selection is recorded.
+seeds:                              # the paper's four sources, each derive_seed(11, name)
+  sources: [initialisation, training_stream, window_offsets, batch_order]
+  uncontrolled: [hardware nondeterminism]
+  fixed: [collections, teacher, code commit]

@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"continuation"}
+{"document":{"source":"6c38d5af892143f68de334147f25cbef","part":"baseline","start":2290296,"target":5923007,"final":5947863,"steps_added":3657567,"overshoot":24856,"problems_added":134000,"updates_added":3472,"stream":{"part":"baseline","seed":924513802,"reserved":"edc11e8cb99f180465a857c52780adcd08f3294d29b6d315134c46cb61bd041b"},"device":"NVIDIA A100-SXM4-80GB","wall_clock_seconds":1735.6775548364967,"peak_memory_bytes":12352302592}}

@@ -1,0 +1,38 @@
+# The redesign's design: the baseline's seven variations on addition and subtraction, ten runs
+# each, each with its baseline settings and learning rate (its configuration file); 140 runs. The
+# runs use the redesign's own draw of the sets (run.yaml beside this file: the baseline's, with
+# `part: redesign`).
+#
+# The 5x5 view's group comes first, as its runs were made first; the order changes no key. Run k
+# uses seed 100 + k (`first_seed: 101`), the main configuration's run k's seed, so they are a seed
+# pair. The factors are the baseline's, level for level, so the figures place the redesign's
+# configurations beside the baseline's.
+factors:
+  operation: [addition, subtraction, multiplication, division]
+  protocol: [D0, D1]
+  utterances: [U0, U1]
+  view: [5x5, 9x9, 13x13]
+  latents: ["16", "64"]
+  batches: [windows, burn-in, episodes]
+runs: 10                            # the most runs any configuration has
+first_seed: 101                     # run k uses seed 100 + k, as the baseline's
+configurations:                     # the baseline's seven variations, on addition and subtraction
+  - {file: configs/5x5-view.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/staged-curriculum.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/no-utterances.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/13x13-view.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/64-latents.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/burn-in.yaml, operations: [addition, subtraction], runs: 10}
+  - {file: configs/whole-episodes.yaml, operations: [addition, subtraction], runs: 10}
+waves: [[1, 10]]
+continuation: >-
+  Compute only, never results: the redesign's runs are one wave, and all of them finish before
+  its holdout test runs.
+seeds:                              # the baseline's: derive_seed(100 + k, name)
+  sources:
+    - initialisation
+    - training_stream
+    - window_offsets
+    - batch_order
+  uncontrolled: [hardware nondeterminism]
+  fixed: [sets, teacher, hyperparameters, code commit]

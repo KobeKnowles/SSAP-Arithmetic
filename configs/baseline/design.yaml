@@ -1,0 +1,51 @@
+# The baseline's design: the main configuration on all four operations, ten runs each (40), and
+# seven variations, each changing one choice, on multiplication and division: the staged
+# curriculum, no utterances, the 5x5 view, the 13x13 view, 64 latents and burn-in ten runs each
+# (120), and whole episodes eight (16). 176 runs in all.
+#
+# Each entry of `configurations` names a configuration file (configs/<name>.yaml: its paper name,
+# its factor identifiers and its learning rate), the operations it runs on and its runs. A run's
+# configuration is its operation and the file's factor identifiers; its key and seed come from
+# that configuration and its run number alone, so adding runs never changes a run already made.
+#
+# Run k uses seed 100 + k (the paper's Reproducibility section): `first_seed: 101`, so run k of
+# every configuration has seed 100 + k, and a variation's run k pairs with the main
+# configuration's run k.
+#
+# The paper's run function (src/ssap_arithmetic/study/run.py) maps a view and utterances to the
+# specification's condition ("9x9" and "U1" give "9x9 U1"), `latents` to the model's setting and
+# `batches` to the training stage (run.yaml's `levels` and `batches`).
+factors:                            # each factor's levels, in the figures' and tables' order
+  operation: [addition, subtraction, multiplication, division]   # by task name
+  protocol: [D0, D1]                # all lengths from the start; the staged curriculum
+  utterances: [U0, U1]
+  view: [5x5, 9x9, 13x13]           # fov [2, 2], [4, 4] and [6, 6]
+  latents: ["16", "64"]             # the working memory's latent vectors
+  batches: [windows, burn-in, episodes]   # batch construction
+runs: 10                            # the most runs any configuration has
+first_seed: 101                     # run k uses seed 100 + k
+configurations:                     # in training order
+  - {file: configs/main.yaml, operations: [addition, subtraction, multiplication, division],
+     runs: 10}
+  - {file: configs/staged-curriculum.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/no-utterances.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/5x5-view.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/13x13-view.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/64-latents.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/burn-in.yaml, operations: [multiplication, division], runs: 10}
+  - {file: configs/whole-episodes.yaml, operations: [multiplication, division], runs: 8}
+waves: [[1, 10]]                    # one wave: every setting is fixed before the runs, so
+                                    # nothing waits on a wave
+continuation: >-
+  Compute only, never results: the 176 runs are one wave, and all of them finish before the
+  holdout test runs.
+seeds:                              # the named sub-seeds: each is derive_seed(100 + k, name),
+                                    # a seed for each source of randomness (the paper's
+                                    # Reproducibility section)
+  sources:
+    - initialisation                # the model's initial parameters
+    - training_stream               # the training problems drawn
+    - window_offsets                # each problem's first window's end
+    - batch_order                   # each block's shuffle of its windows
+  uncontrolled: [hardware nondeterminism]
+  fixed: [sets, teacher, hyperparameters, code commit]

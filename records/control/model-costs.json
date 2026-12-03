@@ -1,0 +1,122 @@
+[
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "5x5",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 918,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 72,
+   "counted_operations": 16516377600,
+   "operations": 210583814400.0
+  },
+  "operations_per_step": 229394133.33333334,
+  "size": 16,
+  "span": {
+   "mean": 10.445007847398285,
+   "min": 10,
+   "max": 12,
+   "full_steps": 8283,
+   "steps": 12594,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "5x5",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1151,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 96,
+   "counted_operations": 22021840896,
+   "operations": 264032696576.0
+  },
+  "operations_per_step": 229394176.0,
+  "size": 16,
+  "span": {
+   "mean": 11.555643627140139,
+   "min": 10,
+   "max": 13,
+   "full_steps": 6308,
+   "steps": 9008,
+   "problems": 245
+  }
+ },
+ {
+  "configuration": {
+   "operation": "addition",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "addition",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 832,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 62,
+   "counted_operations": 28193220864,
+   "operations": 378334834820.129
+  },
+  "operations_per_step": 454729368.7741935,
+  "size": 16,
+  "span": {
+   "mean": 10.322837370242215,
+   "min": 10,
+   "max": 11,
+   "full_steps": 5780,
+   "steps": 10249,
+   "problems": 425
+  }
+ },
+ {
+  "configuration": {
+   "operation": "subtraction",
+   "protocol": "D0",
+   "utterances": "U1",
+   "view": "9x9",
+   "latents": "16",
+   "batches": "windows"
+  },
+  "operation": "subtraction",
+  "parameters": 1877909,
+  "batch": {
+   "steps": 1029,
+   "windows": 64,
+   "counted_windows": 4,
+   "counted_steps": 66,
+   "counted_operations": 30007625472,
+   "operations": 467846160768.0
+  },
+  "operations_per_step": 454660992.0,
+  "size": 16,
+  "span": {
+   "mean": 11.650319390067999,
+   "min": 10,
+   "max": 13,
+   "full_steps": 4853,
+   "steps": 7634,
+   "problems": 245
+  }
+ }
+]

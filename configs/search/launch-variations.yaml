@@ -1,0 +1,11 @@
+# The search's launch file for the variations. The three search launch files share their
+# folders, so one ledger and one set of collected runs hold the whole search.
+# `python -m ssap_arithmetic.study.search train` trains what `plan` says is due, one run after
+# another; `ssap-arithmetic train configs/search/launch-variations.yaml` trains every run of this
+# file not yet done, once the main configuration's selection is recorded.
+run: ssap_arithmetic.study.search.search:search_run
+settings: {}                              # run.yaml and search.yaml, the factory's defaults
+design: configs/search/variations.yaml
+ledger: outputs/search/ledger             # your runs, one entry per run started
+outputs: outputs/search                   # each run's whole output, by its entry's id
+collected: outputs/search/collected       # the validation curves the scores read

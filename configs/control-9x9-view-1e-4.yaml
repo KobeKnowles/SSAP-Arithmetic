@@ -1,0 +1,8 @@
+# The control's 9x9 view at 1e-4: the main configuration at the 5x5 view's rate. Its
+# identifiers are the main configuration's, so its run k has the main configuration's key
+# and seeds: only the rate and the round differ.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: 9x9 view at 1e-4
+factors: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+learning_rate: 1.0e-4

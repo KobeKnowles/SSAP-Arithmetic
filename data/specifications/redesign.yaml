@@ -1,0 +1,71 @@
+# The redesign's sets, the third draw (data/redesign/): baseline.yaml but for three entries, so
+# every range, count, condition, teacher and sampling setting is the baseline's:
+# - addition and subtraction only (operations and teacher checks), the redesign's operations;
+# - the in-range and longer-length sets drawn again with a new seed: salt 2; division's holdout
+#   reseed goes with division;
+# - report groupings without divisor_length, which only division's problems carry;
+# - `against`: no problem in common with the earlier draws. The build starts from the in-range
+#   and longer-length sets of the first draw (pilot/, the pilot runs') and the second (baseline/),
+#   so it draws none of their sources, in either operand order.
+# The validation set, the shortest problems and their sample come out byte for byte as
+# baseline/'s: their seeds are unchanged and nothing the build starts from is one of their
+# sources.
+#
+#   uv run python -m ssap_arithmetic.study.sets build --part redesign \
+#       --specification data/specifications/redesign.yaml
+#   uv run python -m ssap_arithmetic.study.sets verify --part redesign --workers 6 \
+#       --specification data/specifications/redesign.yaml
+seed: 2026                          # every group's seed is derived from it by name
+reseed:                             # these collections' group seeds take "#reseed2":
+  in-range: {"+": 2, "-": 2}        # the first draw had none, the second salt 1
+  longer-length: {"+": 2, "-": 2}
+against:                            # the earlier draws, avoided
+  baseline: [in-range, longer-length]        # the second draw, the baseline's
+  pilot: [in-range, longer-length]           # the first draw, the pilot runs'
+operations:                         # built in this order
+  "+": ssap_arithmetic.bundles.arithmetic.addition:Addition
+  "-": ssap_arithmetic.bundles.arithmetic.subtraction:Subtraction
+conditions:                         # the teacher pass runs each, storing the teacher's steps
+  "5x5 U0":   {fov: [2, 2], utterances: U0}
+  "5x5 U1":   {fov: [2, 2], utterances: U1, noop: true}    # max_utterance_length: l_u, added
+  "9x9 U0":   {fov: [4, 4], utterances: U0}                # by the expansion; the paper's three
+  "9x9 U1":   {fov: [4, 4], utterances: U1, noop: true}    # fields of view, with and without
+  "13x13 U0": {fov: [6, 6], utterances: U0}                # utterances
+  "13x13 U1": {fov: [6, 6], utterances: U1, noop: true}
+# L_u: the longest sentence the teacher can say at L <= 12, fixed by the templates ("add from
+# right"), not by any holdout problem; the teacher passes check it.
+l_u: 14
+teacher:                            # the paper's teacher (TeacherSettings)
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+pass_budget: {per_size: 4000, plus: 4000}   # the pass's step limit: generous, since a
+                                            # demonstration that runs out fails
+teacher_checks:                     # edge-case check settings, run by the pass
+  "+": configs/teachers/addition.yaml
+  "-": configs/teachers/subtraction.yaml
+holdout_purpose: holdout-assessment # the one purpose that opens a holdout
+proposal_limit: 100000              # proposals a sampler may make for one problem
+ranges:                             # the paper's table of ranges and sets
+  formation:     {"+-*": {L: [1, 5]},  "/": {a: [1, 5],  b: [1, 3]}}
+  longer-length: {"+-*": {L: [6, 8]},  "/": {a: [6, 8],  b: [1, 4]}}
+  holdout:       {"+-*": {L: [9, 12]}, "/": {a: [9, 12], b: [1, 6]}}
+unreserved:                         # enumerated, open to training, excluded from the others
+  shortest: {lengths: [[1, 1], [1, 2], [2, 1]]}
+# A fixed stratified sample of the shortest problems, for validation only (the validation role
+# shortest-sample): 8 of each kind (expand.py's `kind`: length pair, families, answer digits,
+# special case), all of a smaller one: 88, 48, 110 and 120 problems for + - * /. Unreserved, as
+# the shortest problems are; the final test on the shortest problems uses the full set.
+samples:
+  shortest-sample: {of: shortest, each: 8}
+# The validation set, stratified by structure: each band's count split evenly over its pairs, then
+# each pair's share evenly over the signatures (sets of families) found there.
+build:                              # in this order; the holdout last
+  validation:    {ranges: formation, bands: {2: 10, 3: 50, 4: 50, 5: 50}, stratified: true,
+                  report: [lengths, band]}
+  in-range:      {ranges: formation, uniform: {each: 20, "2x2": 5},
+                  targeted: {each: 50, min_L: 3},
+                  report: [lengths, family]}
+  longer-length: {ranges: longer-length, uniform: {each: 20}, targeted: {each: 50, min_L: 3},
+                  report: [lengths, family, group]}
+  holdout:       {holdout: true, ranges: holdout, uniform: {each: 20},
+                  targeted: {each: 50, min_L: 3},
+                  report: [lengths, family, group]}

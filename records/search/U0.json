@@ -1,0 +1,112 @@
+{
+ "configuration": "U0",
+ "rule": {
+  "score": "validation.exact_equal",
+  "evaluations": 3,
+  "delta": 0.05,
+  "rates": [
+   "1e-4",
+   "3e-4",
+   "1e-3"
+  ]
+ },
+ "settings": [
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "1e-4",
+   "score": 0.23487156226126815,
+   "executions": {
+    "multiplication": {
+     "entry": "509daf9961df4ae1938b0626134a64ee",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.2174963924963925,
+     "seconds": 5326.060272238683
+    },
+    "division": {
+     "entry": "ba995040994f4006b58656d1fe3b66c6",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.2522467320261438,
+     "seconds": 5801.637145946734
+    }
+   }
+  },
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "3e-4",
+   "score": 0.587493235930736,
+   "executions": {
+    "multiplication": {
+     "entry": "6085c7344a1a429692a930ae99c20207",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.7718614718614719,
+     "seconds": 5293.630448163021
+    },
+    "division": {
+     "entry": "3063a5b8b3c7411cb6e3f2b317445a79",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.403125,
+     "seconds": 5693.432021720801
+    }
+   }
+  },
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "1e-3",
+   "score": 0.43048260971055086,
+   "executions": {
+    "multiplication": {
+     "entry": "214ee9cb32584fd5a79e87484f8c02bc",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.5438492063492063,
+     "seconds": 5234.492917846888
+    },
+    "division": {
+     "entry": "df0a6e6684944a2889c1484edaa0e192",
+     "outcome": "budget",
+     "stage": "all",
+     "evaluations": 15,
+     "score": 0.31711601307189546,
+     "seconds": 5750.35993854329
+    }
+   }
+  }
+ ],
+ "best": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ },
+ "edge_rates": null,
+ "eligible": [
+  {
+   "width": "selected",
+   "blocks": "selected",
+   "learning_rate": "3e-4"
+  }
+ ],
+ "selected": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ },
+ "executions": 6,
+ "gpu_hours": 9.19433687346095,
+ "main": {
+  "width": "128",
+  "blocks": "1",
+  "learning_rate": "3e-4"
+ }
+}

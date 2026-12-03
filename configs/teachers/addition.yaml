@@ -1,0 +1,26 @@
+# Addition's teacher check settings: edge cases the teacher pass
+# (src/ssap_arithmetic/data/verify.py) checks the teacher on, under each view with and
+# without utterances: every check of src/ssap_arithmetic/teachers/checks.py but `context`.
+task: ssap_arithmetic.bundles.arithmetic.addition:Addition
+problems:                        # a first set, to grow with your procedure
+  - {a: 12, b: 34}               # no carry
+  - {a: 47, b: 35}               # one carry
+  - {a: 5, b: 5}                 # a carry out of a single column
+  - {a: 99, b: 99}               # a full-length carry chain
+  - {a: 999, b: 1}               # operands of different lengths, carrying all the way
+  - {a: 505, b: 505}             # two separate carries
+  - {a: 123456789012, b: 987654321098}   # 12 digits
+conditions:                      # each view under U0 and U1
+  - {fov: [2, 2], utterances: U0}
+  - {fov: [2, 2], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [4, 4], utterances: U0}                                        # 9x9
+  - {fov: [4, 4], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [6, 6], utterances: U0}                                        # 13x13
+  - {fov: [6, 6], utterances: U1, max_utterance_length: 14, noop: true}
+step_limit: {per_size: 20, plus: 20}
+c_max: 40                        # in interaction steps; the teacher pass skips `context`
+l_u: 14                          # the longest sentence, "add from right"
+teacher:                         # narrated, at every level
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+perturbations: 20
+seed: 0

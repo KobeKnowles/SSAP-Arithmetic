@@ -1,0 +1,30 @@
+# The baseline's launch file: what `train`, `status`, `test-holdout` and `test-stored-checkpoints`
+# read. On this machine, from the repository's root:
+#
+#   ssap-arithmetic train configs/baseline/launch.yaml       # every run not yet done, in order
+#   ssap-arithmetic train configs/baseline/launch.yaml --configuration 5x5-view \
+#       --operation multiplication --run 3                    # one run
+#   ssap-arithmetic status configs/baseline/launch.yaml
+#
+# `train` trains, tests and records each run: it writes the run's ledger entry before it starts,
+# its whole output (checkpoints included) in `outputs`, and, when it ends, what the analysis
+# reads of it in `collected`. Training again is safe: done runs are skipped, and a run that was
+# stopped resumes from its last checkpoint.
+run: ssap_arithmetic.study.run:paper_run
+settings: configs/baseline/run.yaml
+design: configs/baseline/design.yaml
+ledger: outputs/baseline/ledger           # your runs, one entry per run started; the paper's
+                                          # are in records/baseline/ledger
+outputs: outputs/baseline                 # each run's whole output, by its entry's id
+collected: outputs/collected              # what the analysis reads of each of your runs, by id
+# What is kept of each problem of these tests (ids, descriptors, measurements), in
+# problems/final-<name>: what the analysis reads per problem. `family` is a targeted problem's
+# family (None on a uniform problem); a division problem's divisor length is its `lengths`'
+# second entry. analysis.yaml repeats the block (keep the two equal).
+problems:
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]   # the holdout tests' tables too, once a run is tested
+  double_limit: [in-range, longer-length]   # the problems run again at 3x the teacher's steps
+  later: [longer-length-redesign, longer-length-control]   # the agents' tests on later draws

@@ -1,0 +1,37 @@
+{
+ "id": "58a13dc70f2042c7b09ac29c90366a12",
+ "configuration": {
+  "operation": "multiplication",
+  "protocol": "D0",
+  "utterances": "U0",
+  "view": "9x9",
+  "latents": "16",
+  "batches": "windows"
+ },
+ "run": 10,
+ "wave": 1,
+ "seed": 110,
+ "sub_seeds": {
+  "initialisation": 3411052673,
+  "training_stream": 227181912,
+  "window_offsets": 3809883417,
+  "batch_order": 2918416671
+ },
+ "machine": {
+  "python": "3.12.16"
+ },
+ "started": "2026-11-26T00:20:47.589727+00:00",
+ "status": "completed",
+ "interruptions": [],
+ "ended": "2026-11-26T03:55:54.240010+00:00",
+ "stage": "all",
+ "outcome": "patience",
+ "checkpoint": "best/best-all/254",
+ "phase": null,
+ "resources": {
+  "device": "Quadro RTX 8000",
+  "wall_clock_seconds": 12903.332508424763,
+  "peak_memory_bytes": 10575914496
+ },
+ "invalidation": null
+}

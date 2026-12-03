@@ -1,0 +1,86 @@
+# The paper's curricula, D0 (the main curriculum, all lengths) and D1 (the staged curriculum):
+# two configurations of the curriculum controller (src/ssap_arithmetic/train/curriculum.py,
+# CurriculumSettings). Each unit validates on the tests of configs/shared/validation.yaml, by
+# role (its `monitor`). Neither sets anything beyond the paper's settings.
+#
+# - D0, the main curriculum: one stage over every length pair of the formation range.
+# - One stopping rule ends every stage (the paper's stopping rule):
+#     the agent is evaluated every 4,000 new training problems (`interval`);
+#     mastery: every problem of the stage's validation collection solved (`mastery: 1.0`);
+#     patience: the best above zero, and no higher accuracy for the patience, counted from the
+#       later of that best and the end of the warm-up;
+#     the training cap (`cap`): outcome "budget" if the best is above zero, "without progress"
+#       otherwise (`progress_limit`, equal to the cap, gives the second).
+#   D0: warm-up 20,000, patience 30,000, cap 200,000. D1: no warm-up, no patience, cap 40,000 a
+#   stage, the share 50 %.
+# - Patience is in evaluations here (the controller's unit), and the paper's is in problems.
+#   They are the same rule: evaluations, bests and the warm-up all fall on multiples of 4,000,
+#   so n - max(n_best, warm-up) >= 30,000 first holds at 32,000, the 8th evaluation after the
+#   later of the best and the warm-up's end. Hence `patience: 8`.
+# - `chunk` is the block, 1,000 problems: a training call spends whole blocks, so every
+#   evaluation and cap falls at a block's end. Whole episodes draw the same blocks: a block's
+#   problems left over after its batches of 32 join the next block.
+# - `training` names the stage only; the run puts the configuration's batch construction in its
+#   place (run.yaml's `batches`: windows, burn-in or whole episodes) and adds the task, the
+#   condition, the teacher and the seeds, which differ by run.
+#
+# The shortest problems are validated on their stratified sample (`shortest-sample`), their
+# mastery confirmed on the full set (`confirm`); every unit validates on the sample, D0's
+# included (the common set D0 and D1 are compared on); each band validates on every earlier band
+# too (the agent is evaluated on the current and all previous bands). `checkpoint` only sets how
+# often a run can resume after a crash.
+
+D0:
+  training:
+    imitation: {stage: learn_from_teacher}   # the run puts the batch construction here
+  chunk: &chunk 1000                # the block: problems drawn at a time
+  interval: &interval 4000          # the validation interval, in new training problems
+  checkpoint: &checkpoint 1000      # training problems between resumable checkpoints
+  units:
+    - name: all                     # every length pair, the shortest problems' included
+      train: [{training: imitation}]
+      monitor: [shortest-sample, validation]      # the shortest problems' sample, the whole set
+      select: validation.exact_equal
+      mastery: 1.0                  # every validation problem solved
+      warm_up: 20000
+      patience: 8                   # evaluations: the paper's 30,000 problems (header)
+      cap: &cap 200000              # the cap: five times D1's stage cap
+      progress_limit: *cap          # at the cap with the best at zero: without progress
+
+D1:
+  training:
+    imitation: {stage: learn_from_teacher}
+  chunk: *chunk
+  interval: *interval
+  checkpoint: *checkpoint
+  share: 0.5                        # 50 % the band, 50 % split evenly over the earlier bands
+                                    # and the shortest problems
+  units:
+    - name: shortest
+      train: [{training: imitation}]
+      monitor: [shortest-sample]              # validated on the fixed sample,
+      select: shortest-sample.exact_equal
+      mastery: 1.0                  # until 100 % on the sample,
+      confirm: shortest.exact_equal           # confirmed on the full collection
+      cap: &stage_cap 40000         # the cap per stage; no warm-up, no patience
+      progress_limit: *stage_cap
+    - &L2
+      name: L2
+      train: [{training: imitation}]
+      monitor: [shortest-sample, validation-L2]
+      select: validation-L2.exact_equal       # the current band
+      mastery: 1.0
+      cap: *stage_cap
+      progress_limit: *stage_cap
+    - <<: *L2
+      name: L3
+      monitor: [shortest-sample, validation-L2, validation-L3]
+      select: validation-L3.exact_equal
+    - <<: *L2
+      name: L4
+      monitor: [shortest-sample, validation-L2, validation-L3, validation-L4]
+      select: validation-L4.exact_equal
+    - <<: *L2
+      name: L5
+      monitor: [shortest-sample, validation]      # band 5: the whole validation set, as D0
+      select: validation.exact_equal

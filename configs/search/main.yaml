@@ -1,0 +1,31 @@
+# The search's main grid: the main configuration's three rates crossed with widths 128 and 256
+# and with 1, 2 and 4 working-memory blocks, 3 rates x 2 widths x 3 depths, once on
+# multiplication and once on division: 36 runs, all on seed 11.
+#
+#   python -m ssap_arithmetic.study.search train
+#
+# The three search designs (this, variations.yaml, edge-rates.yaml) declare the same factors,
+# so one run has one key whichever file names it.
+factors:                            # the paper's design's factors, then the three searched
+  operation: [multiplication, division]
+  protocol: [D0, D1]
+  utterances: [U0, U1]
+  view: [5x5, 9x9, 13x13]
+  latents: ["16", "64"]
+  batches: [windows, burn-in, episodes]
+  width: ["128", "256", selected]   # d; `selected`: the main configuration's selected width
+  blocks: ["1", "2", "4", selected] # working-memory blocks; `selected`: as width
+  learning_rate: ["3e-5", "1e-4", "3e-4", "1e-3", "3e-3"]   # 3e-5 and 3e-3: the edge rates
+runs: 1                             # each setting once on each operation
+first_seed: 11                      # all with seed 11
+groups:
+  - factors: {protocol: [D0], utterances: [U1], view: [9x9], latents: ["16"], batches: [windows],
+              width: ["128", "256"], blocks: ["1", "2", "4"], learning_rate: ["1e-4", "3e-4", "1e-3"]}
+    runs: 1                         # the main configuration: 2 x 18 = 36
+waves: [[1, 1]]
+continuation: >-
+  Compute only: every run of a step finishes before its selection is recorded.
+seeds:                              # the paper's four sources, each derive_seed(11, name)
+  sources: [initialisation, training_stream, window_offsets, batch_order]
+  uncontrolled: [hardware nondeterminism]
+  fixed: [collections, teacher, code commit]

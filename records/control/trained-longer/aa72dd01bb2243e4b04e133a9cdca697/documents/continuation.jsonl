@@ -1,0 +1,2 @@
+{"kind":"document","codec":"json","name":"continuation"}
+{"document":{"source":"aa72dd01bb2243e4b04e133a9cdca697","part":"baseline","start":1062864,"target":1629632,"final":1637112,"steps_added":574248,"overshoot":7480,"problems_added":26000,"updates_added":618,"stream":{"part":"baseline","seed":2493935510,"reserved":"edc11e8cb99f180465a857c52780adcd08f3294d29b6d315134c46cb61bd041b"},"device":"Quadro RTX 8000","wall_clock_seconds":405.02039329893887,"peak_memory_bytes":12466339840}}

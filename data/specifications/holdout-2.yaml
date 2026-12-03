@@ -1,0 +1,67 @@
+# The second holdout (data/holdout-2/): control.yaml but for two entries, so it follows the first
+# holdout's rules (the holdout range, L = 9 to 12, drawn by the longer-length set's rules, at the
+# same counts):
+# - conditions: 5x5 U1 and 9x9 U1, the conditions of the agents it tests (with utterances); the
+#   teacher pass runs each;
+# - reseed: the holdout drawn with a new seed, salt 1 for + and -, so each group's seed is derived
+#   from its name with "#reseed1" added: every cell's count is the first holdout's, and only the
+#   problems that fill the cells change. The root seed stays.
+# It is built as the part holdout-2, then checked by digest against every other part's
+# reserved.txt and the shortest problems; had a source been shared, the salt would have gone to 2.
+# Salt 1 shares none.
+#
+#   uv run python -m ssap_arithmetic.study.sets build-holdout --part holdout-2 --workers 6 \
+#       --specification data/specifications/holdout-2.yaml
+seed: 2026                          # every group's seed is derived from it by name
+reseed:                             # these collections' group seeds take "#reseed<salt>":
+  in-range: {"+": 3, "-": 3}        # the first draw had none, the second salt 1, the third salt 2
+  longer-length: {"+": 3, "-": 3}
+  holdout: {"+": 1, "-": 1}         # the first holdout had none for + -
+against:                            # the earlier draws, avoided
+  baseline: [in-range, longer-length]        # the second draw, the baseline's
+  pilot: [in-range, longer-length]           # the first draw, the pilot runs'
+  redesign: [in-range, longer-length]        # the third draw, the redesign's
+operations:                         # built in this order
+  "+": ssap_arithmetic.bundles.arithmetic.addition:Addition
+  "-": ssap_arithmetic.bundles.arithmetic.subtraction:Subtraction
+conditions:                         # the teacher pass runs each, storing the teacher's steps
+  "5x5 U1":   {fov: [2, 2], utterances: U1, noop: true}    # the redesign's and control's 5x5
+  "9x9 U1":   {fov: [4, 4], utterances: U1, noop: true}    # the main configuration's and the
+                                                           # control's 9x9 view
+# L_u: the longest sentence the teacher can say at L <= 12, fixed by the templates ("add from
+# right"), not by any holdout problem; the teacher passes check it.
+l_u: 14
+teacher:                            # the paper's teacher (TeacherSettings)
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+pass_budget: {per_size: 4000, plus: 4000}   # the pass's step limit: generous, since a
+                                            # demonstration that runs out fails
+teacher_checks:                     # edge-case check settings, run by the pass
+  "+": configs/teachers/addition.yaml
+  "-": configs/teachers/subtraction.yaml
+holdout_purpose: holdout-assessment # the one purpose that opens a holdout
+proposal_limit: 100000              # proposals a sampler may make for one problem
+ranges:                             # the paper's table of ranges and sets
+  formation:     {"+-*": {L: [1, 5]},  "/": {a: [1, 5],  b: [1, 3]}}
+  longer-length: {"+-*": {L: [6, 8]},  "/": {a: [6, 8],  b: [1, 4]}}
+  holdout:       {"+-*": {L: [9, 12]}, "/": {a: [9, 12], b: [1, 6]}}
+unreserved:                         # enumerated, open to training, excluded from the others
+  shortest: {lengths: [[1, 1], [1, 2], [2, 1]]}
+# A fixed stratified sample of the shortest problems, for validation only (the validation role
+# shortest-sample): 8 of each kind (expand.py's `kind`: length pair, families, answer digits,
+# special case), all of a smaller one: 88, 48, 110 and 120 problems for + - * /. Unreserved, as
+# the shortest problems are; the final test on the shortest problems uses the full set.
+samples:
+  shortest-sample: {of: shortest, each: 8}
+# The validation set, stratified by structure: each band's count split evenly over its pairs, then
+# each pair's share evenly over the signatures (sets of families) found there.
+build:                              # in this order; the holdout last
+  validation:    {ranges: formation, bands: {2: 10, 3: 50, 4: 50, 5: 50}, stratified: true,
+                  report: [lengths, band]}
+  in-range:      {ranges: formation, uniform: {each: 20, "2x2": 5},
+                  targeted: {each: 50, min_L: 3},
+                  report: [lengths, family]}
+  longer-length: {ranges: longer-length, uniform: {each: 20}, targeted: {each: 50, min_L: 3},
+                  report: [lengths, family, group]}
+  holdout:       {holdout: true, ranges: holdout, uniform: {each: 20},
+                  targeted: {each: 50, min_L: 3},
+                  report: [lengths, family, group]}

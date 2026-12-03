@@ -1,0 +1,6 @@
+# 64 latents: the main configuration, with 64 working-memory latents.
+# Its factor identifiers are stored values: a run's key and seeds come from them, its operation
+# and its run number, so they never change. Each round's design names the files it runs.
+name: 64 latents
+factors: {protocol: D0, utterances: U1, view: 9x9, latents: "64", batches: windows}
+learning_rate: 3.0e-4

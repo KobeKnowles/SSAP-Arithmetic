@@ -1,0 +1,147 @@
+{
+ "comparisons": [
+  {
+   "variation": "D1",
+   "level": "multiplication",
+   "full": 0.05192307692307692,
+   "n": 5,
+   "estimate": 0.0582051282051282,
+   "low": -0.02515664963428757,
+   "high": 0.14156690604454397,
+   "unpaired": []
+  },
+  {
+   "variation": "D1",
+   "level": "division",
+   "full": 0.05375,
+   "n": 5,
+   "estimate": 0.06583333333333334,
+   "low": 0.018784852803271947,
+   "high": 0.11288181386339474,
+   "unpaired": []
+  },
+  {
+   "variation": "U0",
+   "level": "multiplication",
+   "full": -0.05807692307692308,
+   "n": 5,
+   "estimate": -0.0358974358974359,
+   "low": -0.10707053608040726,
+   "high": 0.03527566428553545,
+   "unpaired": []
+  },
+  {
+   "variation": "U0",
+   "level": "division",
+   "full": 0.06208333333333334,
+   "n": 5,
+   "estimate": 0.07666666666666667,
+   "low": 0.034382178449888064,
+   "high": 0.11895115488344529,
+   "unpaired": []
+  },
+  {
+   "variation": "5x5 view",
+   "level": "multiplication",
+   "full": 0.08961538461538461,
+   "n": 5,
+   "estimate": 0.11384615384615385,
+   "low": 0.059309556408935454,
+   "high": 0.16838275128337224,
+   "unpaired": []
+  },
+  {
+   "variation": "5x5 view",
+   "level": "division",
+   "full": 0.08833333333333333,
+   "n": 5,
+   "estimate": 0.10833333333333335,
+   "low": 0.06743243413588429,
+   "high": 0.1492342325307824,
+   "unpaired": []
+  },
+  {
+   "variation": "13x13 view",
+   "level": "multiplication",
+   "full": -0.10833333333333332,
+   "n": 5,
+   "estimate": -0.045641025641025644,
+   "low": -0.16323322267746762,
+   "high": 0.07195117139541635,
+   "unpaired": []
+  },
+  {
+   "variation": "13x13 view",
+   "level": "division",
+   "full": 0.08375,
+   "n": 5,
+   "estimate": 0.10166666666666666,
+   "low": 0.06964881160730985,
+   "high": 0.13368452172602346,
+   "unpaired": []
+  },
+  {
+   "variation": "64 latents",
+   "level": "multiplication",
+   "full": -0.029230769230769234,
+   "n": 5,
+   "estimate": -0.0005128205128205193,
+   "low": -0.053148369913443405,
+   "high": 0.052122728887802366,
+   "unpaired": []
+  },
+  {
+   "variation": "64 latents",
+   "level": "division",
+   "full": 0.04791666666666668,
+   "n": 5,
+   "estimate": 0.07,
+   "low": 0.015321142204854414,
+   "high": 0.12467885779514559,
+   "unpaired": []
+  },
+  {
+   "variation": "burn-in",
+   "level": "multiplication",
+   "full": 0.07102564102564102,
+   "n": 5,
+   "estimate": 0.06794871794871794,
+   "low": 0.01717058886558103,
+   "high": 0.11872684703185485,
+   "unpaired": []
+  },
+  {
+   "variation": "burn-in",
+   "level": "division",
+   "full": 0.04541666666666667,
+   "n": 5,
+   "estimate": 0.057499999999999996,
+   "low": -0.02343005433806404,
+   "high": 0.13843005433806405,
+   "unpaired": []
+  },
+  {
+   "variation": "whole episodes",
+   "level": "multiplication",
+   "full": 0.08237179487179487,
+   "n": 5,
+   "estimate": 0.06333333333333332,
+   "low": -0.012540938109382463,
+   "high": 0.1392076047760491,
+   "unpaired": []
+  },
+  {
+   "variation": "whole episodes",
+   "level": "division",
+   "full": 0.07916666666666666,
+   "n": 5,
+   "estimate": 0.095,
+   "low": 0.03385076188133343,
+   "high": 0.15614923811866657,
+   "unpaired": []
+  }
+ ],
+ "agree": 14,
+ "disagree": [],
+ "neither": []
+}

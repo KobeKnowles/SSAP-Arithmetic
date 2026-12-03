@@ -1,0 +1,63 @@
+# The paper's hyperparameter search's settings, read by
+# src/ssap_arithmetic/study/search/search.py's load_search, which says what each does.
+#
+# The steps, from the repository's root:
+#
+#   python -m ssap_arithmetic.study.search plan      # what is due: runs to train, or a selection
+#   python -m ssap_arithmetic.study.search train     # train what is due, one run after another
+#   python -m ssap_arithmetic.study.search select    # <records>/main.json, once
+#   ... then the variations, and any edge rate `plan` names
+
+# Over the paper's run settings (configs/baseline/run.yaml): as declared, but for at most 60,000
+# problems; D1 is scored on the whole validation set, so every unit also validates on
+# `validation`; one test, the same set (a search run opens no test set); and the rate is the
+# design's learning_rate level, since a search design names no configuration file.
+run:
+  limit: 60000
+  monitor_also: [validation]
+  finals: {validation: configs/shared/validation.yaml}
+  parameters: null                  # a search run stores no parameters, and runs no
+  double_limit: null                      # final again
+
+# The searched factors' levels, as model settings. `selected` (width, blocks) is added by the
+# search's run from the main configuration's selection record (<records>/main.json).
+levels:
+  width: {"128": {d: 128}, "256": {d: 256}}
+  blocks: {"1": {wm_layers: 1}, "2": {wm_layers: 2}, "4": {wm_layers: 4}}
+  learning_rate:
+    "3e-5": {learning_rate: 3.0e-5}
+    "1e-4": {learning_rate: 1.0e-4}
+    "3e-4": {learning_rate: 3.0e-4}
+    "1e-3": {learning_rate: 1.0e-3}
+    "3e-3": {learning_rate: 3.0e-3}
+
+# The eight searched configurations, in the paper's table's order: the levels that set each
+# apart (the three searched factors and the operation aside).
+configurations:
+  main: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: windows}
+  D1: {protocol: D1, utterances: U1, view: 9x9, latents: "16", batches: windows}
+  U0: {protocol: D0, utterances: U0, view: 9x9, latents: "16", batches: windows}
+  5x5 view: {protocol: D0, utterances: U1, view: 5x5, latents: "16", batches: windows}
+  13x13 view: {protocol: D0, utterances: U1, view: 13x13, latents: "16", batches: windows}
+  64 latents: {protocol: D0, utterances: U1, view: 9x9, latents: "64", batches: windows}
+  burn-in: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: burn-in}
+  whole episodes: {protocol: D0, utterances: U1, view: 9x9, latents: "16", batches: episodes}
+
+rates: ["1e-4", "3e-4", "1e-3"]     # the range every configuration searches, lowest first
+edge_rates: {"1e-4": "3e-5", "1e-3": "3e-3"}   # the rate run once more when the best is at an end
+delta: 0.05                         # the paper's delta
+evaluations: 3                      # its last three evaluations
+score: validation.exact_equal       # equal-weight accuracy on the whole validation set
+staged: [D1]                        # scored on the furthest stage its rates reach
+
+designs:
+  main: configs/search/main.yaml
+  variations: configs/search/variations.yaml
+  edge_rates: configs/search/edge-rates.yaml
+launch:                             # the launch file of each design's runs
+  main: configs/search/launch-main.yaml
+  variations: configs/search/launch-variations.yaml
+  edge_rates: configs/search/launch-edge-rates.yaml
+ledger: outputs/search/ledger
+collected: outputs/search/collected
+records: outputs/search

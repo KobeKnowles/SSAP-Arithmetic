@@ -1,0 +1,29 @@
+# Division's teacher check settings: edge cases the teacher pass
+# (src/ssap_arithmetic/data/verify.py) checks the teacher on, under each view with and
+# without utterances: every check of src/ssap_arithmetic/teachers/checks.py but `context`.
+# A few problems per edge, and only two at 12 digits, both cheap, so the checks stay quick.
+task: ssap_arithmetic.bundles.arithmetic.division:Division
+problems:
+  - {a: 987, b: 32}              # the worked example: a 0 digit, three multiples formed, r = 027
+  - {a: 123, b: 5}               # a one-digit divisor: r fills the work area ("0 drops"), 024 r 03
+  - {a: 7, b: 9}                 # a < b, single digits
+  - {a: 0, b: 5}                 # a = 0
+  - {a: 47, b: 123}              # a < b, b longer
+  - {a: 9, b: 1}                 # d = 9: every multiple formed
+  - {a: 1005, b: 5}              # an internal quotient zero, r = 0
+  - {a: 900000000000, b: 9}      # 12 digits: the longest walks along the quotient; trailing zeros
+  - {a: 123456789012, b: 123456789013}   # a < b at 12 digits, a shared prefix
+conditions:                      # each view under U0 and U1
+  - {fov: [2, 2], utterances: U0}
+  - {fov: [2, 2], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [4, 4], utterances: U0}                                        # 9x9
+  - {fov: [4, 4], utterances: U1, max_utterance_length: 14, noop: true}
+  - {fov: [6, 6], utterances: U0}                                        # 13x13
+  - {fov: [6, 6], utterances: U1, max_utterance_length: 14, noop: true}
+c_max: 100                       # for these checks: the longest step here is 91
+step_limit: {per_size: 4000, plus: 4000}   # for these checks; the paper's is 1.5x the teacher's
+l_u: 14                          # the longest sentence, the look "multiple empty"
+teacher:                         # narrated, at every level
+  {levels: [plan, semantic, subgoal, step], hand_back: after_next_step, off_problem: move_back}
+perturbations: 20
+seed: 0

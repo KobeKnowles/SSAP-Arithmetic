@@ -1,0 +1,32 @@
+# The paper's analysis file: what the `records` and `analyse` commands read.
+#
+#   ssap-arithmetic records configs/baseline/analysis.yaml   # per-run-records.json, curves.json, problems.json
+#   ssap-arithmetic analyse configs/baseline/analysis.yaml   # tables.json, figures/, report/
+#
+# It reads the paper's ledger and collected runs, in records/. To analyse your own runs, set
+# `ledgers` and `runs` to your launch file's `ledger` and `collected` (outputs/baseline/ledger,
+# outputs/collected). `analyse` reads only what `records` wrote.
+design: configs/baseline/design.yaml
+ledgers: [records/baseline/ledger]
+rounds: {records/baseline/ledger: 2}   # the per-run records' `round` column (the pilot runs: 1)
+runs: records/collected
+per_run_records: configs/per-run-records.yaml
+results: outputs/analysis/baseline
+tables: configs/baseline/tables.yaml
+figures: configs/baseline/figures.yaml   # the paper's figures
+rules: configs/baseline/rules.yaml       # the paper's tables and its tally of reporting choices
+# The model costs for the ratio of floating-point operations (`python -m
+# ssap_arithmetic.study.model_costs configs/baseline/launch.yaml` writes them), and the
+# baseline's second stage, the five runs added to each variation (from run 6, or run 4 for whole
+# episodes), for its check.
+model_costs: records/baseline/model-costs.json
+second_stage: {D1: 6, U0: 6, 5x5 view: 6, 13x13 view: 6, 64 latents: 6, burn-in: 6, whole episodes: 4}
+# The per-problem tables `records` gathers into problems.json: launch.yaml's block, repeated
+# (keep the two equal), so a run read whole gives the table its collected run holds.
+problems:
+  finals: [in-range, longer-length]
+  descriptors: [lengths, L, group, family, families]
+  measurements: [exact, steps, steps_noop, t_teach, agreement_if_correct, efficiency_if_correct]
+  holdouts: [holdout-1, holdout-2]   # the holdouts' tables too, once a run is tested on them
+  double_limit: [in-range, longer-length]   # the problems run again at 3x the teacher's steps
+  later: [longer-length-redesign, longer-length-control]   # reused agents' tests on later draws
